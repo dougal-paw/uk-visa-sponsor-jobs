@@ -18,7 +18,8 @@ COMMON = {w.strip() for w in open(os.path.join(HERE, "common-words.txt"), encodi
 SUFFIX = re.compile(r"\b(limited|ltd|plc|llp|lp|llc|inc|incorporated|corp|corporation|co|company|group|holdings?|uk|gb|great britain|united kingdom|europe|emea|international|global|technologies|technology|tech|services|solutions|the|t a|trading as|bv|gmbh|sa|sas|ag|ab|pty|pte)\b")
 # Generic one-word names that collide with unrelated registered sponsors.
 BLOCK = {"titan", "grand", "healthcare", "wing", "bubble", "nexus", "astra", "affinity", "elite", "enable", "apex", "metron",
-         "arcturus", "jellyfish", "harmony", "pulse", "summit", "vertex", "zenith", "horizon", "phoenix", "atlas", "orbit", "nova"}
+         "arcturus", "jellyfish", "harmony", "pulse", "summit", "vertex", "zenith", "horizon", "phoenix", "atlas", "orbit", "nova",
+         "odyssey", "toast", "evergreen", "tudor", "amity", "hercules", "armada", "zeta", "laurel", "wasabi", "ramp", "nucleus", "duvo"}
 
 def get(url, raw=False):
     for attempt in range(3):
