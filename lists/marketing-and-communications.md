@@ -1,4 +1,4 @@
-# Marketing and communications: 220 open UK roles at licensed visa sponsors
+# Marketing and communications: 216 open UK roles at licensed visa sponsors
 
 Updated 2026-12-31. Newest first. Being a licensed sponsor doesn't guarantee a role is sponsored; see the [README](../README.md). 
 
@@ -19,9 +19,6 @@ Updated 2026-12-31. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [Kraken](https://jobs.ashbyhq.com/kraken.com) | [Performance Marketing Manager](https://jobs.ashbyhq.com/kraken.com/f1c78f81-b125-4c76-bc53-6ee828806d2f) | Senior | United Kingdom +4 |  | 10d |
 | [iwoca](https://jobs.ashbyhq.com/iwoca.co.uk) | [Acquisition Marketing Manager, iwocaPay](https://jobs.ashbyhq.com/iwoca.co.uk/68d8ef5f-308d-4f41-b13d-df161af34401) | Senior | London +1 |  | 10d |
 | [Appian Corporation](https://job-boards.greenhouse.io/appian) | [Director, Field Marketing](https://job-boards.greenhouse.io/appian/jobs/8505981) | Senior | London, United Kingdom +1 |  | 10d |
-| [Ramp](https://jobs.ashbyhq.com/ramp) | [Paid Growth Lead, International](https://jobs.ashbyhq.com/ramp/a6f959cb-1076-40d5-bfd1-7293cc77826b) | Senior | London, UK +1 |  | 12d |
-| [Ramp](https://jobs.ashbyhq.com/ramp) | [Organic Growth Lead, International](https://jobs.ashbyhq.com/ramp/085e48b9-793b-4d35-840f-bd3f36640648) | Senior | London, UK +1 |  | 12d |
-| [Ramp](https://jobs.ashbyhq.com/ramp) | [Field and Events Marketing Manager, UK](https://jobs.ashbyhq.com/ramp/e963a548-bf8f-4788-8a5f-25f25926def1) | Senior | London, UK +1 |  | 12d |
 | [TRM Labs](https://jobs.ashbyhq.com/trm-labs) | [Content Marketing Lead, Insights](https://jobs.ashbyhq.com/trm-labs/f2300b8e-f935-447c-94f1-eb578e077f17) | Senior | London, United Kingdom +1 |  | 13d |
 | [Supercell](https://jobs.ashbyhq.com/supercell) | [Games and Brand Communications Lead](https://jobs.ashbyhq.com/supercell/1c784550-6c75-446d-b9d2-427a6ac54750) | Senior | London +2 |  | 13d |
 | [Sigma Computing](https://job-boards.greenhouse.io/sigmacomputing) | [Marketing Manager, EMEA](https://job-boards.greenhouse.io/sigmacomputing/jobs/8238350003) | Senior | London,UK +1 |  | 13d |
@@ -149,7 +146,6 @@ Updated 2026-12-31. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [Dotmatics](https://job-boards.greenhouse.io/dotmatics) | [Director, Market Growth Strategy, Molecule to Market (Lab Automation)](https://www.dotmatics.com/jobs/apply?gh_jid=4743668005) | Senior | Remote - United Kingdom |  | 2mo |
 | [Searchable](https://jobs.ashbyhq.com/searchable) | [Head of Growth](https://jobs.ashbyhq.com/searchable/f48aad84-bf3d-445b-8efc-1a7912ccfe1b) | Senior | London +1 |  | 2mo |
 | [Juicebox](https://jobs.ashbyhq.com/juicebox) | [Field Marketing Lead](https://jobs.ashbyhq.com/Juicebox/9acb8546-4e45-499c-a940-b888e329dfe9) | Senior | London, UK +1 |  | 2mo |
-| [Armada](https://job-boards.greenhouse.io/armada) | [Senior Field Marketing Manager EMEA](https://job-boards.greenhouse.io/armada/jobs/5446182008) | Senior | United Kingdom (Remote) +1 |  | 2mo |
 | [Kwalee](https://jobs.eu.lever.co/kwalee) | [Lead Social Media Manager](https://jobs.eu.lever.co/kwalee/f45a1e78-68b8-4e32-aa34-e475b081e82f) | Senior | Leamington Spa, England +1 |  | 2mo |
 | [Kwalee](https://jobs.eu.lever.co/kwalee) | [Senior Social Media Manager](https://jobs.eu.lever.co/kwalee/c367c902-788a-49fd-aa28-178e4a924acb) | Senior | Leamington Spa, England +1 |  | 2mo |
 | [Point72](https://job-boards.greenhouse.io/point72) | [Manager, International Communications](https://boards.greenhouse.io/point72/jobs/8874857002?gh_jid=8874857002) | Senior | United Kingdom +1 |  | 2mo |

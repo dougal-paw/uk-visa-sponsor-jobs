@@ -1,4 +1,4 @@
-# Sales and customer success: 998 open UK roles at licensed visa sponsors
+# Sales and customer success: 977 open UK roles at licensed visa sponsors
 
 Updated 2026-12-31. Newest first. Being a licensed sponsor doesn't guarantee a role is sponsored; see the [README](../README.md). 
 
@@ -54,11 +54,11 @@ Updated 2026-12-31. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [WPP Media](https://job-boards.greenhouse.io/wppmedia) | [Associate Director, Implementational Planning, Global Client Solutions](https://job-boards.greenhouse.io/wppmedia/jobs/5513512008) | Senior | London, United Kingdom +1 |  | 10d |
 | [WPP Media](https://job-boards.greenhouse.io/wppmedia) | [Associate Director, Search - Paid, Global Client Solutions](https://job-boards.greenhouse.io/wppmedia/jobs/5514897008) | Senior | London, United Kingdom +1 |  | 10d |
 | [WPP Media](https://job-boards.greenhouse.io/wppmedia) | [Director, Performance, Global Client Solutions](https://job-boards.greenhouse.io/wppmedia/jobs/5513484008) | Senior | London, United Kingdom +1 |  | 10d |
-| [WPP Media](https://job-boards.greenhouse.io/wppmedia) | [Director, Search - Paid, Global Client Solutions](https://job-boards.greenhouse.io/wppmedia/jobs/5514885008) | Senior | London, United Kingdom +1 |  | 10d |
 | [WPP Media](https://job-boards.greenhouse.io/wppmedia) | [Director, Search - Paid, Global Client Solutions](https://job-boards.greenhouse.io/wppmedia/jobs/5514920008) | Senior | London, United Kingdom +1 |  | 10d |
+| [WPP Media](https://job-boards.greenhouse.io/wppmedia) | [Director, Search - Paid, Global Client Solutions](https://job-boards.greenhouse.io/wppmedia/jobs/5514885008) | Senior | London, United Kingdom +1 |  | 10d |
 | [WPP Media](https://job-boards.greenhouse.io/wppmedia) | [Manager, Publishing, Global Client Solutions](https://job-boards.greenhouse.io/wppmedia/jobs/5513459008) | Senior | London, United Kingdom +1 |  | 10d |
-| [WPP Media](https://job-boards.greenhouse.io/wppmedia) | [Manager, Social - Paid, Global Client Solutions](https://job-boards.greenhouse.io/wppmedia/jobs/5513501008) | Senior | London, United Kingdom +1 |  | 10d |
 | [WPP Media](https://job-boards.greenhouse.io/wppmedia) | [Manager, Social - Paid, Global Client Solutions](https://job-boards.greenhouse.io/wppmedia/jobs/5513553008) | Senior | London, United Kingdom +1 |  | 10d |
+| [WPP Media](https://job-boards.greenhouse.io/wppmedia) | [Manager, Social - Paid, Global Client Solutions](https://job-boards.greenhouse.io/wppmedia/jobs/5513501008) | Senior | London, United Kingdom +1 |  | 10d |
 | [Ultralytics](https://jobs.ashbyhq.com/ultralytics) | [Head of Pre-Sales](https://jobs.ashbyhq.com/ultralytics/acdb0bde-09b7-44d9-951f-68b9af8fe93a) | Senior | London +1 |  | 10d |
 | [Reddit](https://job-boards.greenhouse.io/reddit) | [Senior Client Partner, Large Customer Sales - UK](https://job-boards.greenhouse.io/reddit/jobs/8506000) | Senior | London, United Kingdom +1 |  | 10d |
 | [Mollie](https://jobs.ashbyhq.com/mollie) | [Account Executive](https://jobs.ashbyhq.com/mollie/0a6257ce-9f0f-437c-b3b5-db2e7eabebcd) |  | London +1 |  | 10d |
@@ -74,8 +74,8 @@ Updated 2026-12-31. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [Xero](https://jobs.ashbyhq.com/xero) | [Customer Experience Specialist](https://jobs.ashbyhq.com/xero/6dd2c88f-896f-41f7-a5cb-41721fa9131c) |  | UK: Milton Keynes (100 Avebury) +1 |  | 13d |
 | [Xero](https://jobs.ashbyhq.com/xero) | [Customer Experience Specialist](https://jobs.ashbyhq.com/xero/3d99b1a6-4c3b-4835-b3d2-807bb1672f9c) |  | UK: Manchester (Landmark, St Peter's Squ +1 |  | 13d |
 | [WPP Media](https://job-boards.greenhouse.io/wppmedia) | [Associate Director, Client Operations, Global Client Solutions](https://job-boards.greenhouse.io/wppmedia/jobs/5512370008) | Senior | London, United Kingdom +1 |  | 13d |
-| [WPP Media](https://job-boards.greenhouse.io/wppmedia) | [Associate Director, Clients, UK](https://job-boards.greenhouse.io/wppmedia/jobs/5509678008) | Senior | London, United Kingdom +1 |  | 13d |
 | [WPP Media](https://job-boards.greenhouse.io/wppmedia) | [Associate Director, Clients, UK](https://job-boards.greenhouse.io/wppmedia/jobs/5509669008) | Senior | London, United Kingdom +1 |  | 13d |
+| [WPP Media](https://job-boards.greenhouse.io/wppmedia) | [Associate Director, Clients, UK](https://job-boards.greenhouse.io/wppmedia/jobs/5509678008) | Senior | London, United Kingdom +1 |  | 13d |
 | [WPP Media](https://job-boards.greenhouse.io/wppmedia) | [Associate Director, Comms Strategy & Planning, Global Client Solutions](https://job-boards.greenhouse.io/wppmedia/jobs/5506244008) | Senior | London, United Kingdom +1 |  | 13d |
 | [WPP Media](https://job-boards.greenhouse.io/wppmedia) | [Manager, Clients, Global Client Solutions](https://job-boards.greenhouse.io/wppmedia/jobs/5506246008) | Senior | London, United Kingdom +1 |  | 13d |
 | [WPP Media](https://job-boards.greenhouse.io/wppmedia) | [Senior Associate, Clients, UK](https://job-boards.greenhouse.io/wppmedia/jobs/5509674008) | Senior | London, United Kingdom +1 |  | 13d |
@@ -117,7 +117,6 @@ Updated 2026-12-31. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [WPP Media](https://job-boards.greenhouse.io/wppmedia) | [Manager, Clients, Global Client Solutions](https://job-boards.greenhouse.io/wppmedia/jobs/5506262008) | Senior | London, United Kingdom +1 |  | 15d |
 | [Wgsn](https://jobs.lever.co/wgsn) | [Client Success Specialist - Italian Speaking](https://jobs.lever.co/wgsn/11501bdd-5358-411f-b94d-489a068991f4) |  | London, UK +1 |  | 15d |
 | [Trustpilot](https://job-boards.greenhouse.io/trustpilot) | [Senior Sales Enablement Partner](https://corporate.trustpilot.com/careers/job/8477220?gh_jid=8477220) | Senior | London +1 |  | 15d |
-| [Toast](https://job-boards.greenhouse.io/toast) | [Territory Account Executive, SMB - New London, CT](https://careers.toasttab.com/jobs?gh_jid=8473370) |  | New London, CT +1 |  | 15d |
 | [Prima](https://jobs.eu.lever.co/prima) | [Validation Specialist - Customer Team](https://jobs.eu.lever.co/prima/132d7cd6-492d-40de-aa7c-8bbd5e49383d) |  | Manchester +1 |  | 15d |
 | [PagerDuty](https://job-boards.greenhouse.io/pagerduty) | [Principal Customer Success Manager](https://job-boards.greenhouse.io/pagerduty/jobs/6292129004) | Senior | London +1 |  | 15d |
 | [Multiverse](https://jobs.ashbyhq.com/multiverse) | [Customer Value Partner, Enterprise (12-Month FTC)](https://jobs.ashbyhq.com/multiverse/1b808a4f-28e2-4f1c-ad82-658d41ce9c97) | Senior | London +1 |  | 15d |
@@ -151,7 +150,6 @@ Updated 2026-12-31. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [GoCardless](https://job-boards.greenhouse.io/gocardless) | [Customer Success Manager - Strategic](https://job-boards.greenhouse.io/gocardless/jobs/8456597) | Senior | Leeds, UK +1 |  | 16d |
 | [Funding Circle](https://jobs.ashbyhq.com/fundingcircle) | [Account Manager (Outbound)](https://jobs.ashbyhq.com/fundingcircle/377d0b65-ad15-499a-b61c-2ae743d2eb47) | Senior | London +1 |  | 16d |
 | [Five9](https://job-boards.greenhouse.io/five9) | [VP, Sales](https://www.five9.com/about/careers/job-detail?gh_jid=6293023004) | Senior | Remote, United Kingdom +1 |  | 16d |
-| [Duvo Inc](https://jobs.ashbyhq.com/duvo) | [Senior Account Executive (UK & Nordics - Remote)](https://jobs.ashbyhq.com/duvo/b9bc57c1-ce2c-4adb-8665-bc826f8c83f4) | Senior | EU/UK - Remote +1 |  | 16d |
 | [Dataiku](https://job-boards.greenhouse.io/dataiku) | [Enterprise Account Executive](https://job-boards.greenhouse.io/dataiku/jobs/6281801004) |  | United Kingdom, London |  | 16d |
 | [commercetools](https://job-boards.greenhouse.io/commercetools) | [Senior Account Manager - Enterprise (Nordics) - London-based](https://job-boards.greenhouse.io/commercetools/jobs/8235586003) | Senior | London, England, United Kingdom (Hybrid) |  | 16d |
 | [Cohere](https://jobs.ashbyhq.com/cohere) | [Solutions Architect, UK](https://jobs.ashbyhq.com/cohere/a9420178-61fd-465c-adc2-3d66371af177) | Senior | United Kingdom |  | 16d |
@@ -163,7 +161,6 @@ Updated 2026-12-31. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [Axle Energy](https://jobs.ashbyhq.com/axle-careers) | [Customer Support (Part-time)](https://jobs.ashbyhq.com/axle-careers/d5fc7660-b5e5-4a1d-88eb-55c2e7a0001d) |  | London +1 |  | 16d |
 | [AlphaSense](https://job-boards.greenhouse.io/alphasense) | [Sales Development Representative](https://job-boards.greenhouse.io/alphasense/jobs/8986896002) |  | London, Greater London, England, United  |  | 16d |
 | [WPP Media](https://job-boards.greenhouse.io/wppmedia) | [Director, Search, Global Client Solutions](https://job-boards.greenhouse.io/wppmedia/jobs/5508579008) | Senior | London, United Kingdom +1 |  | 17d |
-| [Toast](https://job-boards.greenhouse.io/toast) | [BDR](https://careers.toasttab.com/jobs?gh_jid=8486426) |  | London, UK +1 |  | 17d |
 | [SharkNinja](https://job-boards.greenhouse.io/sharkninjaoperatingllc) | [VP Sales - UKI](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4734640006) | Senior | London, United Kingdom |  | 17d |
 | [Modo Energy](https://job-boards.greenhouse.io/modoenergy) | [Customer Success Manager](https://job-boards.eu.greenhouse.io/modoenergy/jobs/5078435101) | Senior | Sydney, New South Wales, Australia +1 |  | 17d |
 | [IRIS](https://jobs.ashbyhq.com/irissoftwaregroup) | [Client Pensions Team Lead](https://jobs.ashbyhq.com/irissoftwaregroup/2928bd24-192a-4283-a665-e19aaac1c379) | Senior | IRIS Software Group, Manchester +1 |  | 17d |
@@ -181,7 +178,6 @@ Updated 2026-12-31. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [WPP Media](https://job-boards.greenhouse.io/wppmedia) | [Associate Director, Search - Organic, Global Client Solutions](https://job-boards.greenhouse.io/wppmedia/jobs/5505059008) | Senior | London, United Kingdom +1 |  | 20d |
 | [WPP Media](https://job-boards.greenhouse.io/wppmedia) | [Director, Client Management & Operations, Global Client Solutions](https://job-boards.greenhouse.io/wppmedia/jobs/5507507008) | Senior | London, United Kingdom +1 |  | 20d |
 | [WPP Media](https://job-boards.greenhouse.io/wppmedia) | [Manager, Clients, UK](https://job-boards.greenhouse.io/wppmedia/jobs/5385807008) | Senior | Edinburgh, United Kingdom +1 |  | 20d |
-| [Wasabi Technologies](https://job-boards.greenhouse.io/wasabi) | [Commercial Account Executive, New Business Hunter (UK Based)](https://job-boards.greenhouse.io/wasabi/jobs/5507854008) |  | United Kingdom |  | 20d |
 | [Tanium](https://job-boards.greenhouse.io/tanium) | [Sales Development Representative with Dutch](https://job-boards.greenhouse.io/tanium/jobs/8457912) |  | Munich, Germany; Paris, France (Hybrid); +1 |  | 20d |
 | [Klaviyo](https://job-boards.greenhouse.io/klaviyo) | [Commercial Account Executive - ANZ](https://www.klaviyo.com/careers/jobs/8208755003?gh_jid=8208755003) |  | Sydney, New South Wales, Australia +1 |  | 20d |
 | [Funding Circle](https://jobs.ashbyhq.com/fundingcircle) | [Account Executive (FlexiPay)](https://jobs.ashbyhq.com/fundingcircle/dee42bb7-3fcf-4f47-92b4-984d3752ae48) |  | London +1 |  | 20d |
@@ -196,7 +192,6 @@ Updated 2026-12-31. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [Rogo](https://jobs.ashbyhq.com/rogo) | [Client Strategy, Commercial (EMEA)](https://jobs.ashbyhq.com/Rogo/902fbf79-091f-49a5-896d-2624dbfbfc0c) |  | London +1 |  | 21d |
 | [Planful](https://job-boards.greenhouse.io/hostanalytics) | [Sales Development Representative, London](https://planful.com/jobs/careers-list/?gh_jid=8981157002) |  | Remote, London +1 |  | 21d |
 | [OakNorth](https://jobs.ashbyhq.com/oaknorth) | [Sales Enablement Lead](https://jobs.ashbyhq.com/oaknorth/5ced880b-f8a5-4ad8-8e96-ac579252bbd6) | Senior | London +1 |  | 21d |
-| [Nucleus Global](https://job-boards.greenhouse.io/nucleus) | [Account Manager](https://job-boards.greenhouse.io/nucleus/jobs/8413469) | Senior | London, United Kingdom; Manchester, Unit +1 |  | 21d |
 | [Molton Brown](https://job-boards.greenhouse.io/moltonbrown) | [Senior National Account Manager – Amazon, Pureplay & Bricks](https://molton-brown.voyse.io/gh-job/4734367006?gh_jid=4734367006) | Senior | London +1 |  | 21d |
 | [Mapbox](https://jobs.ashbyhq.com/mapbox) | [Sales Development Representative](https://jobs.ashbyhq.com/Mapbox/4ffd8f15-4643-42f3-ba5b-f3b9c76bd62d) |  | Mapbox UK +1 |  | 21d |
 | [GoCardless](https://job-boards.greenhouse.io/gocardless) | [Customer Success Manager - Scale](https://job-boards.greenhouse.io/gocardless/jobs/8437951) | Senior | Leeds, UK +1 |  | 21d |
@@ -242,8 +237,8 @@ Updated 2026-12-31. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [Firstup](https://jobs.lever.co/firstup) | [Sales Development Representative - London (Hybrid)](https://jobs.lever.co/firstup/cc55125d-dc99-4d0a-bbc5-8259ca01567f) |  | Hybrid- London, UK +1 |  | 23d |
 | [Euphoric Global](https://jobs.ashbyhq.com/euphoric) | [Founding Commercial Account Executive](https://jobs.ashbyhq.com/euphoric/728dbbc6-167f-4968-aeea-519c0be2eaa0) |  | United Kingdom |  | 23d |
 | [Coveo](https://job-boards.greenhouse.io/coveoen) | [Senior Enterprise Account Executive](https://www.coveo.com/en/company/careers/open-positions?gh_jid=8972337002) | Senior | London (United Kingdom) +1 |  | 23d |
-| [Boomi](https://job-boards.greenhouse.io/boomilp) | [Enterprise Account Executive - UKI](https://job-boards.greenhouse.io/boomilp/jobs/6281664004) |  | United Kingdom |  | 23d |
 | [Boomi](https://job-boards.greenhouse.io/boomilp) | [Enterprise Account Executive - UKI](https://job-boards.greenhouse.io/boomilp/jobs/6281656004) |  | United Kingdom |  | 23d |
+| [Boomi](https://job-boards.greenhouse.io/boomilp) | [Enterprise Account Executive - UKI](https://job-boards.greenhouse.io/boomilp/jobs/6281664004) |  | United Kingdom |  | 23d |
 | [AlphaSense](https://job-boards.greenhouse.io/alphasense) | [Pre-Sales Consultant, Corporate](https://job-boards.greenhouse.io/alphasense/jobs/8976037002) |  | London, Greater London, England, United  |  | 23d |
 | [AlphaSense](https://job-boards.greenhouse.io/alphasense) | [Strategic Customer Success Manager, Corporate - Life Sciences](https://job-boards.greenhouse.io/alphasense/jobs/8976035002) | Senior | London, Greater London, England, United  |  | 23d |
 | [WPP Media](https://job-boards.greenhouse.io/wppmedia) | [Manager, Planning, Global Client Solutions- MGM Theatrical](https://job-boards.greenhouse.io/wppmedia/jobs/5498887008) | Senior | London, United Kingdom +1 |  | 24d |
@@ -252,7 +247,6 @@ Updated 2026-12-31. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [Ultralytics](https://jobs.ashbyhq.com/ultralytics) | [SDR Team Lead](https://jobs.ashbyhq.com/ultralytics/81fc9194-a4d7-4e5a-806c-f1507b9c23cf) | Senior | London +1 |  | 24d |
 | [Teya](https://jobs.ashbyhq.com/teya) | [Customer Complaints Manager](https://jobs.ashbyhq.com/teya/a4a63983-45bb-4139-a0f7-43f0924df0d9) | Senior | London +1 |  | 24d |
 | [Reddit](https://job-boards.greenhouse.io/reddit) | [Senior Client Account Executive, Mid-Market - UK](https://job-boards.greenhouse.io/reddit/jobs/8456318) | Senior | London, United Kingdom +1 |  | 24d |
-| [Ramp](https://jobs.ashbyhq.com/ramp) | [Customer Experience Associate - London](https://jobs.ashbyhq.com/ramp/0d731586-3626-48fb-9dc5-3061ae5fd240) | Junior/grad | London, UK +1 |  | 24d |
 | [Megaport](https://jobs.lever.co/megaport) | [Sales Strategy & Planning Manager](https://jobs.lever.co/megaport/5c4a50f4-092d-40c1-a2bf-6b6a3b64986e) | Senior | United Kingdom +6 |  | 24d |
 | [Intropic](https://jobs.lever.co/intropic) | [Equity L/S Client & Growth Intern](https://jobs.lever.co/intropic/04c2808b-f2ca-459c-8cde-2ac2c6a09196) | Junior/grad | London UK +1 |  | 24d |
 | [Coder](https://jobs.ashbyhq.com/coder) | [Director of Sales (EMEA)](https://jobs.ashbyhq.com/coder/6b98655d-3f68-4210-9cf4-14d2508ba76e) | Senior | United Kingdom |  | 24d |
@@ -358,7 +352,6 @@ Updated 2026-12-31. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [Attio](https://jobs.ashbyhq.com/attio) | [Sales Development Representative](https://jobs.ashbyhq.com/attio/ecb92574-646c-4cf3-8156-f2899c540eca) |  | London +1 |  | 35d |
 | [Wheely](https://job-boards.greenhouse.io/wheely) | [Account Executive](https://boards.greenhouse.io/wheely/jobs/8216987003?gh_jid=8216987003) |  | London, England, United Kingdom |  | 36d |
 | [Vanta](https://jobs.ashbyhq.com/vanta) | [Customer Success Manager, Upmarket - EMEA](https://jobs.ashbyhq.com/vanta/00e1dec2-f1a9-40ca-88d2-ff175a63b54d) | Senior | London, UK +1 |  | 36d |
-| [Toast](https://job-boards.greenhouse.io/toast) | [Inside Account Executive](https://careers.toasttab.com/jobs?gh_jid=8402957) |  | London, UK +1 |  | 36d |
 | [Envoy](https://jobs.ashbyhq.com/Envoy) | [EMEA Outbound BDR](https://jobs.ashbyhq.com/Envoy/50fb0d1e-fa3a-4f05-b40f-df0149882eec) |  | London, United Kingdom +1 |  | 36d |
 | [Bottomline](https://job-boards.greenhouse.io/bottomlinetechnologies) | [Sales Development Manager](https://job-boards.greenhouse.io/bottomlinetechnologies/jobs/8948606002) | Senior | EMEA; UK, Theale (Reading) +1 |  | 36d |
 | [Anaplan](https://job-boards.greenhouse.io/anaplan) | [Enterprise Account Executive](https://job-boards.greenhouse.io/anaplan/jobs/8893765002) |  | London, United Kingdom +1 |  | 36d |
@@ -369,7 +362,6 @@ Updated 2026-12-31. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [Veracode](https://job-boards.greenhouse.io/veracode) | [Senior Account Executive - DACH](https://www.veracode.com/career/job?gh_jid=8944199002) | Senior | London, England, United Kingdom +2 |  | 37d |
 | [Redpanda Data](https://jobs.ashbyhq.com/redpanda-data) | [Enterprise Account Executive](https://jobs.ashbyhq.com/redpanda-data/4c7f758f-3927-450e-8aa5-e10a9e81d7a7) |  | UK - Remote +2 |  | 37d |
 | [Orennia](https://job-boards.greenhouse.io/orennia) | [Business Development Representative](https://boards.greenhouse.io/orennia/jobs/5494035008?gh_jid=5494035008) |  | London, UK +1 |  | 37d |
-| [Nucleus Global](https://job-boards.greenhouse.io/nucleus) | [Senior Account Executive](https://job-boards.greenhouse.io/nucleus/jobs/8395243) | Senior | London, United Kingdom; Manchester, Unit +1 |  | 37d |
 | [Mixpanel](https://job-boards.greenhouse.io/mixpanel) | [Sr. Account Executive, Select (DACH)](https://job-boards.greenhouse.io/mixpanel/jobs/8401127) | Senior | London, England, United Kingdom +1 |  | 37d |
 | [Kpler](https://jobs.lever.co/kpler) | [Account Manager - SME - EMEA](https://jobs.lever.co/kpler/9db34ae0-d835-4654-8f41-6ec5f6ea3e19) | Senior | London +3 |  | 37d |
 | [Kpler](https://jobs.lever.co/kpler) | [Senior Account Manager - Physicals - Europe](https://jobs.lever.co/kpler/0706ffe4-e52f-473b-9a0d-c3921cd7a639) | Senior | London +1 |  | 37d |
@@ -433,9 +425,6 @@ Updated 2026-12-31. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [AKQA](https://job-boards.greenhouse.io/akqa) | [Account Manager](https://www.akqa.com/jobs/8381840/?gh_jid=8381840) | Senior | Sydney, New South Wales, Australia +1 |  | 43d |
 | [Twilio](https://job-boards.greenhouse.io/twilio) | [New Business Account Executive (Benelux)](https://job-boards.greenhouse.io/twilio/jobs/8385420) |  | Remote - United Kingdom |  | 44d |
 | [Trilitech](https://jobs.ashbyhq.com/trilitech) | [Project & Account Manager (PR)](https://jobs.ashbyhq.com/trilitech/ed7bce35-46bb-448a-a4e3-25df7bddc8d5) | Senior | London +1 |  | 44d |
-| [Toast](https://job-boards.greenhouse.io/toast) | [Territory Account Executive](https://careers.toasttab.com/jobs?gh_jid=8360049) |  | Edinburgh, Scotland +1 |  | 44d |
-| [Toast](https://job-boards.greenhouse.io/toast) | [Territory Account Executive](https://careers.toasttab.com/jobs?gh_jid=8379259) |  | Glasgow, UK +1 |  | 44d |
-| [Toast](https://job-boards.greenhouse.io/toast) | [Territory Account Executive](https://careers.toasttab.com/jobs?gh_jid=8379261) |  | Manchester, UK +1 |  | 44d |
 | [Teton.ai](https://jobs.ashbyhq.com/teton) | [Business Development Manager UK](https://jobs.ashbyhq.com/teton/75101083-b971-481d-a767-0db5fd65f052) | Senior | United Kingdom |  | 44d |
 | [Teton.ai](https://jobs.ashbyhq.com/teton) | [Business Development Director UK](https://jobs.ashbyhq.com/teton/b30153f1-414a-42b5-84b6-d99c80636f25) | Senior | United Kingdom |  | 44d |
 | [Metaview](https://jobs.ashbyhq.com/metaview) | [Sales Manager, SMB](https://jobs.ashbyhq.com/metaview/bfb5ab3f-ba86-4a91-a796-6287802b2a7a) | Senior | London +1 |  | 44d |
@@ -484,8 +473,6 @@ Updated 2026-12-31. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [Ripple](https://job-boards.greenhouse.io/ripple) | [Account Executive](https://ripple.com/careers/all-jobs/job/8304345?gh_jid=8304345) |  | London, UK |  | 50d |
 | [Pigment](https://jobs.lever.co/pigment) | [Strategic Account Executive - UK&I](https://jobs.lever.co/pigment/47d2957b-b4a4-49b7-9332-f55dc1b80028) |  | London +1 |  | 50d |
 | [Omnea](https://jobs.ashbyhq.com/omnea) | [Strategic Account Manager](https://jobs.ashbyhq.com/Omnea/51b3505e-2bb1-4c5b-86ec-41a80ebd8865) | Senior | London +1 |  | 50d |
-| [Nucleus Global](https://job-boards.greenhouse.io/nucleus) | [Client Services Director](https://job-boards.greenhouse.io/nucleus/jobs/8377809) | Senior | London, United Kingdom; Macclesfield, Un +1 |  | 50d |
-| [Nucleus Global](https://job-boards.greenhouse.io/nucleus) | [Client Services Director](https://job-boards.greenhouse.io/nucleus/jobs/8330384) | Senior | London, United Kingdom; Macclesfield, Un +1 |  | 50d |
 | [Carwow](https://jobs.ashbyhq.com/Carwow) | [Partner Account Director](https://jobs.ashbyhq.com/carwow/c91d2e71-9173-4d96-9d4b-07eed697dcfe) | Senior | Manchester +1 |  | 50d |
 | [Carwow](https://jobs.ashbyhq.com/Carwow) | [Senior Business Development Manager - Manchester](https://jobs.ashbyhq.com/carwow/6f9511d9-9c24-47b8-b0d1-ec3be89a67bd) | Senior | Manchester +1 |  | 50d |
 | [Bisnow](https://jobs.lever.co/bisnow) | [Entry Level Business Development Representative](https://jobs.lever.co/bisnow/d81e17e1-197c-42ef-b38b-3a38d16abba4) | Junior/grad | London +1 |  | 50d |
@@ -552,8 +539,8 @@ Updated 2026-12-31. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [Rimes Technologies](https://job-boards.greenhouse.io/rimestechnologies) | [Senior Solution Consultant](https://job-boards.greenhouse.io/rimestechnologies/jobs/6239236004) | Senior | London, England +1 |  | 2mo |
 | [Equativ](https://jobs.lever.co/equativ) | [Senior Director, Brand Partnerships EMEA](https://jobs.lever.co/equativ/fc19f3db-108f-4912-bafe-7c5cb8e2c931) | Senior | London +1 |  | 2mo |
 | [Anaplan](https://job-boards.greenhouse.io/anaplan) | [Sales Development Representative - Arabic Speaker](https://job-boards.greenhouse.io/anaplan/jobs/8901810002) |  | London, United Kingdom +1 |  | 2mo |
-| [WPP Media](https://job-boards.greenhouse.io/wppmedia) | [Manager, Client Operations, UK](https://job-boards.greenhouse.io/wppmedia/jobs/5460885008) | Senior | Manchester, United Kingdom +1 |  | 2mo |
 | [WPP Media](https://job-boards.greenhouse.io/wppmedia) | [Manager, Client Operations, UK](https://job-boards.greenhouse.io/wppmedia/jobs/5461032008) | Senior | London, United Kingdom +1 |  | 2mo |
+| [WPP Media](https://job-boards.greenhouse.io/wppmedia) | [Manager, Client Operations, UK](https://job-boards.greenhouse.io/wppmedia/jobs/5460885008) | Senior | Manchester, United Kingdom +1 |  | 2mo |
 | [Wordsmith AI](https://jobs.ashbyhq.com/wordsmith) | [Sales Manager - Enterprise](https://jobs.ashbyhq.com/wordsmith/3a6d08aa-4c39-4de3-ad53-05c7db6da9ad) | Senior | London +1 |  | 2mo |
 | [Sonatype](https://jobs.lever.co/sonatype) | [Strategic Account Executive, IBERIA (100% hunting role)](https://jobs.lever.co/sonatype/9a740c75-a2da-4c16-b653-ab8861d7d77c) |  | UK - Remote +1 |  | 2mo |
 | [Healthtech-1](https://jobs.ashbyhq.com/Healthtech-1) | [Account Executive](https://jobs.ashbyhq.com/Healthtech-1/395fde30-a1f2-485e-a95c-5d39d20600fc) |  | Stratford, East London +1 |  | 2mo |
@@ -701,7 +688,6 @@ Updated 2026-12-31. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [Vertice](https://jobs.ashbyhq.com/vertice) | [Business Development Representative - French Speaking](https://jobs.ashbyhq.com/vertice/3add241e-7323-4fff-ae9b-c4d162474462) |  | London +1 |  | 3mo |
 | [Nexcade AI](https://jobs.ashbyhq.com/nexcade) | [Founding Sales](https://jobs.ashbyhq.com/Nexcade/1a104e56-90cc-4004-8350-48f45099844b) |  | London +1 |  | 3mo |
 | [Peregrine Technologies](https://job-boards.greenhouse.io/peregrinetechnologies) | [Founding Enterprise Account Executive, UK Public Sector/Public Safety](https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4737376005) |  | London, United Kingdom +1 |  | 3mo |
-| [Nucleus Global](https://job-boards.greenhouse.io/nucleus) | [Account Manager](https://job-boards.greenhouse.io/nucleus/jobs/8055043) | Senior | London, United Kingdom; Manchester, Unit +1 |  | 3mo |
 | [Lupa Pets](https://jobs.ashbyhq.com/lupapets) | [Customer Success Manager](https://jobs.ashbyhq.com/lupapets/2d7b5130-aed5-4006-8531-9bcf18c8e843) | Senior | London +1 |  | 3mo |
 | [Ideals](https://jobs.ashbyhq.com/ideals) | [Enterprise Account Executive (London)](https://jobs.ashbyhq.com/ideals/2d2f3d80-2147-4559-abfd-2a214ddfc1ca) |  | London, United Kingdom +1 |  | 3mo |
 | [dmg events](https://job-boards.greenhouse.io/dmgevents) | [Commercial Sales Manager](https://job-boards.greenhouse.io/dmgevents/jobs/8236494) | Senior | London |  | 3mo |
@@ -709,7 +695,6 @@ Updated 2026-12-31. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [Conga](https://job-boards.greenhouse.io/conga) | [Sales Development Representative with German](https://job-boards.greenhouse.io/conga/jobs/5248481007) |  | United Kingdom +1 |  | 3mo |
 | [Scarlet](https://jobs.ashbyhq.com/scarlet) | [Account Executive, Europe](https://jobs.ashbyhq.com/scarlet/b4d5401b-6759-4d78-98ed-5a8e5b60575d) |  | UK - London Office +1 |  | 3mo |
 | [Trustpilot](https://job-boards.greenhouse.io/trustpilot) | [Enterprise Sales Manager (UK Markets)](https://corporate.trustpilot.com/careers/job/8213136?gh_jid=8213136) | Senior | London +1 |  | 3mo |
-| [Nucleus Global](https://job-boards.greenhouse.io/nucleus) | [Client Services Director/Associate Vice President](https://job-boards.greenhouse.io/nucleus/jobs/8055042) | Senior | London, United Kingdom; Macclesfield, Un +1 |  | 3mo |
 | [AvePoint](https://job-boards.greenhouse.io/avepoint) | [Customer Lifecycle Marketing Manager](https://www.avepoint.com/careers/job-detail?gh_jid=8230578) | Senior | London, United Kingdom |  | 3mo |
 | [AvePoint](https://job-boards.greenhouse.io/avepoint) | [Customer Success Specialist](https://www.avepoint.com/careers/job-detail?gh_jid=8210588) |  | Sydney, New South Wales, Australia +1 |  | 3mo |
 | [Airwallex](https://jobs.ashbyhq.com/airwallex) | [Account Executive, Mid-Market (Spend)](https://jobs.ashbyhq.com/airwallex/0e651e5d-bb16-4c54-b521-543876d23e28) |  | UK - London +1 |  | 3mo |
@@ -740,7 +725,6 @@ Updated 2026-12-31. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [Taptap Send](https://jobs.ashbyhq.com/TaptapSend) | [Global Business Development Lead](https://jobs.ashbyhq.com/TaptapSend/2c3018d1-6fcf-431a-9ffc-0ac84bbc6786) | Senior | London +3 |  | 3mo |
 | [Payoneer](https://job-boards.greenhouse.io/payoneer) | [Partnerships & Business Development Manager - German/French/Italian/Spanish Speaker](https://www.payoneer.com/careers/position/8127636/?gh_jid=8127636) | Senior | London, UK +1 |  | 3mo |
 | [Figma](https://job-boards.greenhouse.io/figma) | [Manager, Technical Support (London, United Kingdom)](https://boards.greenhouse.io/figma/jobs/6189444004?gh_jid=6189444004) | Senior | London, England +1 |  | 3mo |
-| [Zeta Global](https://job-boards.greenhouse.io/zetaglobal) | [Enterprise Sales - CRM](https://job-boards.greenhouse.io/zetaglobal/jobs/6190959004) |  | London, UK +1 |  | 3mo |
 | [Telnyx](https://job-boards.greenhouse.io/telnyx54) | [Founding Account Executive, UKI](https://job-boards.greenhouse.io/telnyx54/jobs/7992601003) |  | London, UK +1 |  | 3mo |
 | [Pigment](https://jobs.lever.co/pigment) | [Solution Consultant - London](https://jobs.lever.co/pigment/0b9e12ed-41e2-467b-b4b2-ed372c61ef4b) |  | London +1 |  | 3mo |
 | [Contentful](https://job-boards.greenhouse.io/contentful) | [Enterprise Account Executive - German Speaking (f/m/d)](https://job-boards.greenhouse.io/contentful/jobs/8197219) |  | London, England, United Kingdom |  | 3mo |
@@ -774,7 +758,6 @@ Updated 2026-12-31. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [Arcesium LLC](https://job-boards.greenhouse.io/arcesiumllc) | [Sales Executive](https://job-boards.greenhouse.io/arcesiumllc/jobs/5220497007) |  | London +1 |  | 3mo |
 | [AKQA](https://job-boards.greenhouse.io/akqa) | [Senior Account Manager](https://www.akqa.com/jobs/8168918/?gh_jid=8168918) | Senior | Sydney, New South Wales, Australia +1 |  | 3mo |
 | [Wintermute Trading](https://jobs.lever.co/wintermute-trading) | [Institutional Business Development - Manager/Director](https://jobs.lever.co/wintermute-trading/3db29d6b-7f7e-4251-a151-82933382473b) | Senior | London/New York |  | 4mo |
-| [Nucleus Global](https://job-boards.greenhouse.io/nucleus) | [Senior Account Executive](https://job-boards.greenhouse.io/nucleus/jobs/8143706) | Senior | London, United Kingdom; Manchester, Unit +1 |  | 4mo |
 | [Mirakl](https://job-boards.greenhouse.io/mirakl) | [Future Enterprise Account Executive Opportunities](https://job-boards.greenhouse.io/mirakl/jobs/6164521004) |  | Barcelona, Barcelona, Spain; Bordeaux, F |  | 4mo |
 | [Kpler](https://jobs.lever.co/kpler) | [Senior Account Executive - Energy/Commodities](https://jobs.lever.co/kpler/05f76103-21ef-40af-b6f8-05413b27af04) | Senior | London +1 |  | 4mo |
 | [iCapital](https://job-boards.greenhouse.io/icapitalnetwork) | [Sales & Partnerships Europe - Vice President](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8768949002) | Senior | London, England |  | 4mo |
@@ -790,7 +773,6 @@ Updated 2026-12-31. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [Cohere](https://jobs.ashbyhq.com/cohere) | [Solutions Architect - Nordics](https://jobs.ashbyhq.com/cohere/a42976d7-0ae5-4892-b3ba-bf5510c6cecd) | Senior | London +2 |  | 4mo |
 | [AvePoint](https://job-boards.greenhouse.io/avepoint) | [Corporate Account Executive - Public Sector](https://www.avepoint.com/careers/job-detail?gh_jid=8147137) |  | London, United Kingdom |  | 4mo |
 | [AvePoint](https://job-boards.greenhouse.io/avepoint) | [Mid-Market Account Executive](https://www.avepoint.com/careers/job-detail?gh_jid=7564634) |  | London, United Kingdom |  | 4mo |
-| [Toast](https://job-boards.greenhouse.io/toast) | [Territory Account Executive](https://careers.toasttab.com/jobs?gh_jid=8140231) |  | Birmingham, UK +1 |  | 4mo |
 | [Sigma Computing](https://job-boards.greenhouse.io/sigmacomputing) | [Regional Sales Manager - EMEA](https://job-boards.greenhouse.io/sigmacomputing/jobs/7977748003) | Senior | London +1 |  | 4mo |
 | [Chainguard](https://job-boards.greenhouse.io/chainguard) | [Senior Manager, Customer Success Management - EMEA/APJ](https://job-boards.greenhouse.io/chainguard/jobs/4707928006) | Senior | United Kingdom - Remote +1 |  | 4mo |
 | [Scarlet](https://jobs.ashbyhq.com/scarlet) | [Account Manager (Customer Outcomes Specialist)](https://jobs.ashbyhq.com/scarlet/ad6dfcba-b15b-4da3-985e-b16e24439e9f) | Senior | UK - London Office +1 |  | 4mo |
@@ -860,15 +842,12 @@ Updated 2026-12-31. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [Skin Analytics Ltd](https://jobs.ashbyhq.com/skin-analytics) | [Business Development Manager - EU/US](https://jobs.ashbyhq.com/skin-analytics/1b563325-eab5-4d34-aaf7-df572e03863b) | Senior | London hybrid (3 days in office) +1 |  | 6mo |
 | [Juicebox](https://jobs.ashbyhq.com/juicebox) | [Customer Success Manager](https://jobs.ashbyhq.com/Juicebox/1e01317f-db1e-43bb-80f1-301b09ce755c) | Senior | London, UK +1 |  | 6mo |
 | [Vanta](https://jobs.ashbyhq.com/vanta) | [Business Development Representative, DACH](https://jobs.ashbyhq.com/vanta/7d5ac715-c4ba-45d5-a390-665a93f618cd) |  | London, UK +1 |  | 6mo |
-| [Nucleus Global](https://job-boards.greenhouse.io/nucleus) | [Account Manager](https://job-boards.greenhouse.io/nucleus/jobs/7962995) | Senior | London, United Kingdom; Manchester, Unit +1 |  | 6mo |
-| [Ramp](https://jobs.ashbyhq.com/ramp) | [Business Development](https://jobs.ashbyhq.com/ramp/c495a261-789f-4718-9286-3bba81052b4b) |  | London, UK +1 |  | 6mo |
 | [Lattice](https://job-boards.greenhouse.io/lattice) | [Account Executive, Mid-Market](https://lattice.com/job?gh_jid=8576037002) |  | London, UK +1 |  | 6mo |
 | [Modulr](https://job-boards.greenhouse.io/modulrfinance) | [GTM/Sales Enablement Manager](https://boards.greenhouse.io/modulrfinance/jobs/8585331002?gh_jid=8585331002) | Senior | London +1 |  | 6mo |
 | [Databricks](https://job-boards.greenhouse.io/databricks) | [Solutions Architect - Lakebase, OLTP](https://databricks.com/company/careers/open-positions/job?gh_jid=8568015002) | Senior | London, United Kingdom |  | 6mo |
 | [Sigma Computing](https://job-boards.greenhouse.io/sigmacomputing) | [Commercial Account Executive (CAE) Manager - EMEA](https://job-boards.greenhouse.io/sigmacomputing/jobs/7767734003) | Senior | London, UK +1 |  | 6mo |
 | [Qumulo](https://jobs.ashbyhq.com/qumulo) | [Territory Account Manager - UK](https://jobs.ashbyhq.com/qumulo/2787271a-04e4-49db-a50e-a637b3f96f76) | Senior | United Kingdom (remote) +1 |  | 6mo |
 | [WPP Media](https://job-boards.greenhouse.io/wppmedia) | [Associate Director, Implementational Planning, Global Client Solutions](https://job-boards.greenhouse.io/wppmedia/jobs/5238908008) | Senior | London, United Kingdom +1 |  | 6mo |
-| [Ramp](https://jobs.ashbyhq.com/ramp) | [Account Executive](https://jobs.ashbyhq.com/ramp/1515fe6d-1d8e-475b-a5ee-cefe43e78cb7) |  | London, UK +1 |  | 6mo |
 | [CoreWeave](https://job-boards.greenhouse.io/coreweave) | [Account Solution Architect](https://coreweave.com/careers/job?4686665006&board=coreweave&gh_jid=4686665006) | Senior | London, UK +1 |  | 7mo |
 | [Canonical](https://job-boards.greenhouse.io/canonical) | [Graduate Sales Development Representative - Canada (Remote)](https://job-boards.greenhouse.io/canonical/jobs/7981854) | Junior/grad | London, Greater London, England, United  +3 |  | 7mo |
 | [Verifone](https://job-boards.greenhouse.io/verifone) | [Partnerships Manager](https://job-boards.greenhouse.io/verifone/jobs/7758087003) | Senior | Ashford, England, United Kingdom; London +1 |  | 7mo |

@@ -1,4 +1,4 @@
-# Engineering and hardware: 617 open UK roles at licensed visa sponsors
+# Engineering and hardware: 611 open UK roles at licensed visa sponsors
 
 Updated 2026-12-31. Newest first. Being a licensed sponsor doesn't guarantee a role is sponsored; see the [README](../README.md). 
 
@@ -33,10 +33,10 @@ Updated 2026-12-31. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [Graphcore](https://job-boards.greenhouse.io/graphcore) | [Principal Silicon Logical Design Engineer](https://job-boards.greenhouse.io/graphcore/jobs/8990223002) | Senior | Bristol, UK; Cambridge, UK +2 |  | 14d |
 | [Graphcore](https://job-boards.greenhouse.io/graphcore) | [Senior Silicon Logical Design Engineer](https://job-boards.greenhouse.io/graphcore/jobs/8990219002) | Senior | Bristol, UK; Cambridge, UK +2 |  | 14d |
 | [Graphcore](https://job-boards.greenhouse.io/graphcore) | [Staff Silicon Logical Design Engineer](https://job-boards.greenhouse.io/graphcore/jobs/8990221002) | Senior | Bristol, UK; Cambridge, UK +2 |  | 14d |
-| [Databricks](https://job-boards.greenhouse.io/databricks) | [Sr. Manager, Field Engineering - CustomerLake](https://databricks.com/company/careers/open-positions/job?gh_jid=8979890002) | Senior | London, United Kingdom +1 |  | 14d |
-| [Databricks](https://job-boards.greenhouse.io/databricks) | [Sr. Manager, Field Engineering - CustomerLake](https://databricks.com/company/careers/open-positions/job?gh_jid=8990280002) | Senior | Remote - United Kingdom +1 |  | 14d |
 | [Databricks](https://job-boards.greenhouse.io/databricks) | [Sr. Manager, Field Engineering - CustomerLake](https://databricks.com/company/careers/open-positions/job?gh_jid=8990283002) | Senior | Remote - United Kingdom +1 |  | 14d |
+| [Databricks](https://job-boards.greenhouse.io/databricks) | [Sr. Manager, Field Engineering - CustomerLake](https://databricks.com/company/careers/open-positions/job?gh_jid=8979890002) | Senior | London, United Kingdom +1 |  | 14d |
 | [Databricks](https://job-boards.greenhouse.io/databricks) | [Sr. Manager, Field Engineering - CustomerLake](https://databricks.com/company/careers/open-positions/job?gh_jid=8990273002) | Senior | Remote - United Kingdom +1 |  | 14d |
+| [Databricks](https://job-boards.greenhouse.io/databricks) | [Sr. Manager, Field Engineering - CustomerLake](https://databricks.com/company/careers/open-positions/job?gh_jid=8990280002) | Senior | Remote - United Kingdom +1 |  | 14d |
 | [Sparta](https://jobs.ashbyhq.com/sparta-commodities) | [Design Engineer](https://jobs.ashbyhq.com/sparta-commodities/95843a3a-83a3-46ea-81c5-d86bd4bb3085) |  | London +1 |  | 15d |
 | [Neo4j](https://job-boards.greenhouse.io/neo4j) | [Senior SOC Engineer](https://boards.greenhouse.io/neo4j/jobs/4736779006?gh_jid=4736779006) | Senior | London +1 |  | 15d |
 | [Neo4j](https://job-boards.greenhouse.io/neo4j) | [Senior SOC Engineer](https://boards.greenhouse.io/neo4j/jobs/4736783006?gh_jid=4736783006) | Senior | London +1 |  | 15d |
@@ -111,7 +111,6 @@ Updated 2026-12-31. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [9fin](https://jobs.ashbyhq.com/9fin) | [Director of Engineering - Customer Workflows](https://jobs.ashbyhq.com/9fin/f559826f-0735-49d3-b141-eb45056c5dd1) | Senior | London +1 |  | 24d |
 | [Funding Circle](https://jobs.ashbyhq.com/fundingcircle) | [Engineering Manager](https://jobs.ashbyhq.com/fundingcircle/b69d0815-f8f0-4119-9824-211876b1e365) | Senior | London +1 |  | 25d |
 | [Wordsmith AI](https://jobs.ashbyhq.com/wordsmith) | [Forward Deployed Engineering Team Lead](https://jobs.ashbyhq.com/wordsmith/134dd960-8d96-49cf-925a-2fb1722d0eb9) | Senior | Edinburgh +2 |  | 26d |
-| [Hercules](https://jobs.ashbyhq.com/hercules) | [Technical Customer Support Engineer, UK](https://jobs.ashbyhq.com/hercules/d7914b55-62c4-4deb-a31e-69fed10edcbc) |  | Remote - UK +1 |  | 26d |
 | [Starcompliance](https://jobs.lever.co/starcompliance) | [Junior Application Support Engineer](https://jobs.lever.co/starcompliance/8c6a2454-2ac8-4894-8939-b23b705b521e) | Junior/grad | Leeds, Hybrid +1 |  | 27d |
 | [iwoca](https://jobs.ashbyhq.com/iwoca.co.uk) | [Product Engineer - Credit Compass](https://jobs.ashbyhq.com/iwoca.co.uk/0c5a6b9a-01a2-45f9-ae9f-d361f5532f6c) |  | London +1 |  | 27d |
 | [Fastly](https://job-boards.greenhouse.io/fastly) | [Customer Solutions Engineer](https://www.fastly.com/about/jobs/apply?gh_jid=8446667) |  | London, United Kingdom |  | 27d |
@@ -122,8 +121,8 @@ Updated 2026-12-31. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [Trustly](https://jobs.ashbyhq.com/trustly) | [Staff Engineer, Global Customer Experience](https://jobs.ashbyhq.com/trustly/c20e4c55-6833-4afb-9783-57885b85bd29) | Senior | London |  | 28d |
 | [Starcompliance](https://jobs.lever.co/starcompliance) | [Application Support Engineer](https://jobs.lever.co/starcompliance/64761936-e7a7-4aed-89e5-d0f705084f10) |  | Leeds, Hybrid +1 |  | 28d |
 | [Preply](https://jobs.ashbyhq.com/preply) | [Senior II Forward Deployed Engineer](https://jobs.ashbyhq.com/preply/60056567-89c4-404d-8922-09752f2fb6f4) | Senior | London +1 |  | 28d |
-| [Jamf](https://job-boards.greenhouse.io/jamf) | [Sales Engineer \| EMEIA](https://www.jamf.com/about/careers/jobs/?gh_jid=6277385004&gh_jid=6277385004) |  | London, United Kingdom +1 |  | 28d |
 | [Jamf](https://job-boards.greenhouse.io/jamf) | [Sales Engineer \| EMEIA](https://www.jamf.com/about/careers/jobs/?gh_jid=6275325004&gh_jid=6275325004) |  | London, United Kingdom +1 |  | 28d |
+| [Jamf](https://job-boards.greenhouse.io/jamf) | [Sales Engineer \| EMEIA](https://www.jamf.com/about/careers/jobs/?gh_jid=6277385004&gh_jid=6277385004) |  | London, United Kingdom +1 |  | 28d |
 | [Exegy](https://jobs.ashbyhq.com/exegy) | [Production Support & Monitoring Engineer](https://jobs.ashbyhq.com/exegy/926dc44a-1b79-4a2f-b7c3-ea36ffff0fa3) |  | Belfast +1 |  | 28d |
 | [Duetto Research](https://job-boards.greenhouse.io/duettoresearch) | [Senior Finance Engineer, FP&A](https://job-boards.greenhouse.io/duettoresearch/jobs/8418798) | Senior | Spain ; United Kingdom; United States +3 |  | 28d |
 | [Cloudflare](https://job-boards.greenhouse.io/cloudflare) | [Senior Customer Engineer, Central & Eastern Europe - Lithuanian speaking](https://boards.greenhouse.io/cloudflare/jobs/8416989?gh_jid=8416989) | Senior | London, United Kingdom +2 |  | 28d |
@@ -137,10 +136,9 @@ Updated 2026-12-31. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [hyperexponential](https://jobs.ashbyhq.com/hyperexponential) | [Senior Staff Product Engineer](https://jobs.ashbyhq.com/hyperexponential/b91809f3-699b-4e99-ba6a-09120c87bad5) | Senior | London (hybrid) +1 |  | 29d |
 | [Cloudflare](https://job-boards.greenhouse.io/cloudflare) | [Network Engineer](https://boards.greenhouse.io/cloudflare/jobs/8418860?gh_jid=8418860) |  | Sydney, New South Wales, Australia +1 |  | 29d |
 | [Preply](https://jobs.ashbyhq.com/preply) | [Senior Engineering Manager](https://jobs.ashbyhq.com/preply/0c4a9ee8-2d2a-49f6-89fe-d1764b34c260) | Senior | London +1 |  | 30d |
-| [Odyssey](https://jobs.ashbyhq.com/odysseyml) | [Member of Technical Staff, Diffusion World Models & Robotics](https://jobs.ashbyhq.com/odysseyml/b1b14f9e-8764-4f9e-9796-374ffdbac72b) | Senior | London +3 |  | 30d |
-| [Mirakl](https://job-boards.greenhouse.io/mirakl) | [German-speaking Solution Engineer, DACH](https://job-boards.greenhouse.io/mirakl/jobs/6275208004) |  | London, England, United Kingdom +1 |  | 30d |
-| [Mirakl](https://job-boards.greenhouse.io/mirakl) | [German-speaking Solution Engineer, DACH](https://job-boards.greenhouse.io/mirakl/jobs/6275234004) |  | London, England, United Kingdom +2 |  | 30d |
 | [Mirakl](https://job-boards.greenhouse.io/mirakl) | [German-speaking Solution Engineer, DACH](https://job-boards.greenhouse.io/mirakl/jobs/6275226004) |  | London, England, United Kingdom +1 |  | 30d |
+| [Mirakl](https://job-boards.greenhouse.io/mirakl) | [German-speaking Solution Engineer, DACH](https://job-boards.greenhouse.io/mirakl/jobs/6275234004) |  | London, England, United Kingdom +2 |  | 30d |
+| [Mirakl](https://job-boards.greenhouse.io/mirakl) | [German-speaking Solution Engineer, DACH](https://job-boards.greenhouse.io/mirakl/jobs/6275208004) |  | London, England, United Kingdom +1 |  | 30d |
 | [Trustly](https://jobs.ashbyhq.com/trustly) | [Senior Engineering Manager, Global Customer Experience](https://jobs.ashbyhq.com/trustly/297a1ad1-dee6-49af-a185-cea466e28f70) | Senior | London |  | 31d |
 | [OpenAI](https://jobs.ashbyhq.com/openai) | [Value Engineer](https://jobs.ashbyhq.com/openai/7d169d76-5f29-422c-824f-892ffbab15b9) |  | London, UK +1 |  | 31d |
 | [Graphcore](https://job-boards.greenhouse.io/graphcore) | [Principal Silicon Verification Engineer](https://job-boards.greenhouse.io/graphcore/jobs/8965091002) | Senior | Bristol, UK; Cambridge, UK; London, UK +3 |  | 31d |
@@ -148,13 +146,12 @@ Updated 2026-12-31. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [Graphcore](https://job-boards.greenhouse.io/graphcore) | [Staff Silicon Verification Engineer](https://job-boards.greenhouse.io/graphcore/jobs/8965088002) | Senior | Bristol, UK; Cambridge, UK; London, UK +3 |  | 31d |
 | [HelmGuard](https://jobs.ashbyhq.com/helmguard) | [Founding Team - Forward Deployed Engineer (New York)](https://jobs.ashbyhq.com/helmguard/c09270e9-e5b4-4210-929f-b1fde9dffa3a) |  | London +2 |  | 32d |
 | [Anduril Industries](https://job-boards.greenhouse.io/andurilindustries) | [Production Supervisor (Electrical)](https://boards.greenhouse.io/andurilindustries/jobs/5281261007?gh_jid=5281261007) |  | Sydney, New South Wales, Australia +1 |  | 32d |
-| [Odyssey](https://jobs.ashbyhq.com/odysseyml) | [Member of Technical Staff, Product Engineer](https://jobs.ashbyhq.com/odysseyml/1936a33c-ce61-462a-a063-3b4cb16ff969) | Senior | London +3 |  | 34d |
 | [Intropic](https://jobs.lever.co/intropic) | [Model Engineer & Researcher, US Index Models](https://jobs.lever.co/intropic/f0d21d0d-f034-4302-a445-bde0e0cc3abe) |  | London UK +1 |  | 34d |
 | [Hudl](https://job-boards.greenhouse.io/hudl) | [Engineer II - Athlete Performance](https://job-boards.greenhouse.io/hudl/jobs/8420160) |  | London, United Kingdom |  | 34d |
-| [Databricks](https://job-boards.greenhouse.io/databricks) | [Senior Manager, Capability Engineering & Customer Training, EMEA](https://databricks.com/company/careers/open-positions/job?gh_jid=8964095002) | Senior | London, United Kingdom +1 |  | 34d |
-| [Databricks](https://job-boards.greenhouse.io/databricks) | [Senior Manager, Capability Engineering & Customer Training, EMEA](https://databricks.com/company/careers/open-positions/job?gh_jid=8963388002) | Senior | London, United Kingdom |  | 34d |
-| [Databricks](https://job-boards.greenhouse.io/databricks) | [Senior Manager, Capability Engineering & Customer Training, EMEA](https://databricks.com/company/careers/open-positions/job?gh_jid=8964086002) | Senior | London, United Kingdom +1 |  | 34d |
 | [Databricks](https://job-boards.greenhouse.io/databricks) | [Senior Manager, Capability Engineering & Customer Training, EMEA](https://databricks.com/company/careers/open-positions/job?gh_jid=8964093002) | Senior | London, United Kingdom +1 |  | 34d |
+| [Databricks](https://job-boards.greenhouse.io/databricks) | [Senior Manager, Capability Engineering & Customer Training, EMEA](https://databricks.com/company/careers/open-positions/job?gh_jid=8964095002) | Senior | London, United Kingdom +1 |  | 34d |
+| [Databricks](https://job-boards.greenhouse.io/databricks) | [Senior Manager, Capability Engineering & Customer Training, EMEA](https://databricks.com/company/careers/open-positions/job?gh_jid=8964086002) | Senior | London, United Kingdom +1 |  | 34d |
+| [Databricks](https://job-boards.greenhouse.io/databricks) | [Senior Manager, Capability Engineering & Customer Training, EMEA](https://databricks.com/company/careers/open-positions/job?gh_jid=8963388002) | Senior | London, United Kingdom |  | 34d |
 | [PQShield](https://job-boards.greenhouse.io/pqshield) | [Internship - Hardware Engineer (Placement Year 2027)](https://pqshield.com/careers/apply/5049819101?gh_jid=5049819101) | Junior/grad | Oxford preferred +1 |  | 35d |
 | [Cloudflare](https://job-boards.greenhouse.io/cloudflare) | [Senior Manager, Customer Engineering - Digital Natives](https://boards.greenhouse.io/cloudflare/jobs/8405433?gh_jid=8405433) | Senior | London, United Kingdom +1 |  | 35d |
 | [XYZ Reality](https://jobs.ashbyhq.com/xyz-reality) | [Product Engineer](https://jobs.ashbyhq.com/xyz-reality/c4107d99-f800-4c0a-8c51-33ad7afe87e0) |  | London Office +1 |  | 36d |
@@ -321,8 +318,8 @@ Updated 2026-12-31. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [Ping Identity](https://job-boards.greenhouse.io/pingidentity) | [Senior Technical Support Engineer II](https://job-boards.greenhouse.io/pingidentity/jobs/8859979002) | Senior | Sydney, New South Wales, Australia |  | 2mo |
 | [PagerDuty](https://job-boards.greenhouse.io/pagerduty) | [Forward Deployed Engineer (SDEV)](https://job-boards.greenhouse.io/pagerduty/jobs/6217049004) |  | London +1 |  | 2mo |
 | [Jane Street](https://job-boards.greenhouse.io/janestreet) | [Technical Operations Engineer](https://www.janestreet.com/join-jane-street/apply/8894763002?gh_jid=8894763002) |  | London, England, United Kingdom |  | 2mo |
-| [Flo Health](https://job-boards.greenhouse.io/flohealth) | [Engineering Manager](https://job-boards.greenhouse.io/flohealth/jobs/8032855003) | Senior | London +1 |  | 2mo |
 | [Flo Health](https://job-boards.greenhouse.io/flohealth) | [Engineering Manager](https://job-boards.greenhouse.io/flohealth/jobs/8032856003) | Senior | London, England, United Kingdom +1 |  | 2mo |
+| [Flo Health](https://job-boards.greenhouse.io/flohealth) | [Engineering Manager](https://job-boards.greenhouse.io/flohealth/jobs/8032855003) | Senior | London +1 |  | 2mo |
 | [Ferovinum Limited](https://jobs.ashbyhq.com/Ferovinum) | [Staff Engineer - Core Platform](https://jobs.ashbyhq.com/Ferovinum/6d58112e-4ec6-406a-92b1-9d340ed6075c) | Senior | London Office +1 |  | 2mo |
 | [Databricks](https://job-boards.greenhouse.io/databricks) | [Senior Engagement Manager, Forward Deployed Engineering](https://databricks.com/company/careers/open-positions/job?gh_jid=8884904002) | Senior | London, United Kingdom +1 |  | 2mo |
 | [Zscaler](https://job-boards.greenhouse.io/zscaler) | [Sales Engineer - UK](https://job-boards.greenhouse.io/zscaler/jobs/5244293007) |  | Remote - UK |  | 2mo |
@@ -343,8 +340,8 @@ Updated 2026-12-31. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [Waymo](https://job-boards.greenhouse.io/waymo) | [Field Safety Engineer, UK](https://careers.withwaymo.com/jobs?gh_jid=8258085) |  | London, England, United Kingdom |  | 2mo |
 | [Okta](https://job-boards.greenhouse.io/okta) | [Senior Solutions Engineer, UK&I](https://www.okta.com/company/careers/job-listing/?gh_jid=8258366) | Senior | London, United Kingdom |  | 2mo |
 | [Netskope](https://job-boards.greenhouse.io/netskope) | [Vice President, Solutions Engineering EMEA](https://www.netskope.com/company/careers/open-positions/?gh_jid=8158939) | Senior | United Kingdom +1 |  | 2mo |
-| [Nebius](https://job-boards.greenhouse.io/nebius) | [Mechanical Design Engineer](https://careers.nebius.com/?gh_jid=4988595101) |  | London, United Kingdom +1 |  | 2mo |
 | [Nebius](https://job-boards.greenhouse.io/nebius) | [Mechanical Design Engineer](https://careers.nebius.com/?gh_jid=4999620101) |  | London, United Kingdom +2 |  | 2mo |
+| [Nebius](https://job-boards.greenhouse.io/nebius) | [Mechanical Design Engineer](https://careers.nebius.com/?gh_jid=4988595101) |  | London, United Kingdom +1 |  | 2mo |
 | [Helsing](https://job-boards.greenhouse.io/helsing) | [Lead IT Engineer](https://helsing.ai/jobs/4997901101?gh_jid=4997901101) | Senior | Munich - Berlin - London - Paris +4 |  | 2mo |
 | [Ultralytics](https://jobs.ashbyhq.com/ultralytics) | [Partner Solutions Engineer](https://jobs.ashbyhq.com/ultralytics/78344f56-5faa-4f49-b1fa-0c18a0344ff0) | Senior | London +2 |  | 2mo |
 | [Snyk](https://jobs.ashbyhq.com/snyk) | [Senior Solutions Engineer (French Speaking)](https://jobs.ashbyhq.com/Snyk/46abc49d-7e39-44d5-9f1f-34f2b5c6770e) | Senior | United Kingdom - London Office +2 |  | 2mo |
@@ -454,10 +451,8 @@ Updated 2026-12-31. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [Graphcore](https://job-boards.greenhouse.io/graphcore) | [Lead Bring-up & Characterisation Engineer](https://job-boards.greenhouse.io/graphcore/jobs/8653358002) | Senior | Bristol, UK |  | 5mo |
 | [Anduril Industries](https://job-boards.greenhouse.io/andurilindustries) | [Mechanical Production Technician](https://boards.greenhouse.io/andurilindustries/jobs/5198217007?gh_jid=5198217007) |  | Sydney, New South Wales, Australia +1 |  | 5mo |
 | [Verifone](https://job-boards.greenhouse.io/verifone) | [Senior Product Manager - Hardware](https://job-boards.greenhouse.io/verifone/jobs/7802149003) | Senior | London, England, United Kingdom |  | 5mo |
-| [Duvo Inc](https://jobs.ashbyhq.com/duvo) | [Pre-sales Engineer (UK Based - Remote)](https://jobs.ashbyhq.com/duvo/1d7cc385-9431-4f05-9b67-3f2277668b64) |  | UK - Remote +2 |  | 5mo |
 | [Taptap Send](https://jobs.ashbyhq.com/TaptapSend) | [Senior Engineer, Payout Network](https://jobs.ashbyhq.com/TaptapSend/eef0ff5a-eaab-4ee3-bbd6-95941fc42bf9) | Senior | London +1 |  | 5mo |
 | [Graphcore](https://job-boards.greenhouse.io/graphcore) | [Signal Integrity Engineer](https://job-boards.greenhouse.io/graphcore/jobs/8645077002) |  | Bristol, UK |  | 5mo |
-| [Odyssey](https://jobs.ashbyhq.com/odysseyml) | [VP, Engineering](https://jobs.ashbyhq.com/odysseyml/f7748ea2-ce46-4c1b-bff5-f4edbcdee45c) | Senior | London +2 |  | 5mo |
 | [9fin](https://jobs.ashbyhq.com/9fin) | [Senior Product Engineer](https://jobs.ashbyhq.com/9fin/a0cd267f-321d-431a-9cc7-2cd98fe0a7a0) | Senior | London +1 |  | 5mo |
 | [Twilio](https://job-boards.greenhouse.io/twilio) | [Presales Engineer](https://job-boards.greenhouse.io/twilio/jobs/8064090) |  | Remote - United Kingdom |  | 5mo |
 | [ThreatAware](https://jobs.ashbyhq.com/threataware) | [Solutions Engineer](https://jobs.ashbyhq.com/threataware/a38bf59d-dc8d-46b4-a115-29ebb37fa305) |  | London Office +1 |  | 5mo |
@@ -514,7 +509,6 @@ Updated 2026-12-31. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [Seamflow](https://jobs.ashbyhq.com/seamflow) | [Forward Deployed Engineer](https://jobs.ashbyhq.com/seamflow/83e5dd13-b293-462f-9cb6-bc9cc325b155) |  | London +1 |  | 7mo |
 | [Valarian](https://jobs.lever.co/valarian) | [InfoSec Engineer](https://jobs.lever.co/valarian/1df5f9cb-7f5a-479f-a09d-bac31b21934f) |  | London +1 |  | 7mo |
 | [Seamflow](https://jobs.ashbyhq.com/seamflow) | [Product Engineer](https://jobs.ashbyhq.com/seamflow/e48f6745-90a7-4a9b-a4df-6bae99c6af14) |  | London +1 |  | 7mo |
-| [Duvo Inc](https://jobs.ashbyhq.com/duvo) | [Forward Deployed Engineer (UK Based - Remote)](https://jobs.ashbyhq.com/duvo/e2156092-50f1-4181-87fb-9e4bc299dde3) |  | UK - Remote +1 |  | 7mo |
 | [Customuse](https://jobs.ashbyhq.com/customuse) | [3D Engineer](https://jobs.ashbyhq.com/customuse/542cdb13-2c35-4d3b-bf18-43b8d216e131) |  | London +1 |  | 7mo |
 | [ThreatAware](https://jobs.ashbyhq.com/threataware) | [Sales Engineer](https://jobs.ashbyhq.com/threataware/9023fbc5-6165-4dbd-9223-64f3e93586ff) |  | London Office +1 |  | 7mo |
 | [Qube Research & Technologies](https://job-boards.greenhouse.io/quberesearchandtechnologies) | [Compute Operations Engineer](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8517443002) |  | London +1 |  | 7mo |

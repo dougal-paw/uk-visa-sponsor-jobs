@@ -1,4 +1,4 @@
-# Data, ML and AI: 713 open UK roles at licensed visa sponsors
+# Data, ML and AI: 706 open UK roles at licensed visa sponsors
 
 Updated 2026-12-31. Newest first. Being a licensed sponsor doesn't guarantee a role is sponsored; see the [README](../README.md). 
 
@@ -29,7 +29,6 @@ Updated 2026-12-31. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [SPAICE](https://jobs.ashbyhq.com/spaice-tech) | [Computer Vision Intern (Summer 2027)](https://jobs.ashbyhq.com/spaice-tech/e3f67cc8-c383-478a-89dc-bd535605cd9b) | Junior/grad | London +1 |  | 10d |
 | [Recorded Future](https://job-boards.greenhouse.io/recordedfuture) | [Associate Threat Intelligence Analyst](https://job-boards.greenhouse.io/recordedfuture/jobs/8996306002) | Junior/grad | London, UK +1 |  | 10d |
 | [Recorded Future](https://job-boards.greenhouse.io/recordedfuture) | [Threat Intelligence Analyst (Vulnerability Analyst)](https://job-boards.greenhouse.io/recordedfuture/jobs/8996316002) |  | London, UK +1 |  | 10d |
-| [Odyssey](https://jobs.ashbyhq.com/odysseyml) | [Member of Technical Staff, TLM: Forward Deployed Machine Learning](https://jobs.ashbyhq.com/odysseyml/8711e404-da01-483e-91c5-a97b19d69693) | Senior | London +3 |  | 10d |
 | [IRIS](https://jobs.ashbyhq.com/irissoftwaregroup) | [3rd Line Technical Support Analyst](https://jobs.ashbyhq.com/irissoftwaregroup/99445dec-9792-46de-a392-356014921427) |  | IRIS Remote, UK |  | 10d |
 | [Hopper](https://jobs.ashbyhq.com/hopper) | [Senior Machine Learning Engineer, Pricing & Customization](https://jobs.ashbyhq.com/hopper/73ee544e-eeef-44e5-a6db-b9cd644ea6a7) | Senior | United Kingdom - Remote +2 |  | 10d |
 | [Genomics](https://jobs.ashbyhq.com/genomics) | [Data Manager](https://jobs.ashbyhq.com/genomics/3d41a475-b6df-4a1d-83b1-cb8b2eb404ae) | Senior | London +2 |  | 10d |
@@ -57,8 +56,8 @@ Updated 2026-12-31. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [Epic Games](https://job-boards.greenhouse.io/epicgames) | [ML Engineer](https://epicgames.com/careers/jobs/6298687004?gh_jid=6298687004) |  | London,England,United Kingdom +1 |  | 14d |
 | [WPP Media](https://job-boards.greenhouse.io/wppmedia) | [Associate Director, Data Science and Solutions, UK](https://job-boards.greenhouse.io/wppmedia/jobs/5494818008) | Senior | Leeds, United Kingdom; London, United Ki +2 |  | 15d |
 | [Replimune](https://jobs.ashbyhq.com/replimune) | [Senior QC Analyst](https://jobs.ashbyhq.com/replimune/5b99c197-36ce-44fb-b7b7-6f1f91571046) | Senior | United Kingdom +1 |  | 15d |
-| [Reddit](https://job-boards.greenhouse.io/reddit) | [Learning Architect, AI Readiness](https://job-boards.greenhouse.io/reddit/jobs/8414951) | Senior | London, England, United Kingdom +5 |  | 15d |
 | [Reddit](https://job-boards.greenhouse.io/reddit) | [Learning Architect, AI Readiness](https://job-boards.greenhouse.io/reddit/jobs/8495460) | Senior | London, United Kingdom +5 |  | 15d |
+| [Reddit](https://job-boards.greenhouse.io/reddit) | [Learning Architect, AI Readiness](https://job-boards.greenhouse.io/reddit/jobs/8414951) | Senior | London, England, United Kingdom +5 |  | 15d |
 | [iwoca](https://jobs.ashbyhq.com/iwoca.co.uk) | [Data Scientist - Credit Risk Modelling](https://jobs.ashbyhq.com/iwoca.co.uk/778ac542-07d8-471d-9a6c-e4780131a8d2) |  | London +1 |  | 15d |
 | [iwoca](https://jobs.ashbyhq.com/iwoca.co.uk) | [Data Scientist - Broker Flow](https://jobs.ashbyhq.com/iwoca.co.uk/dc2fdef7-d5b1-486d-ba77-044f7c44f980) |  | London +1 |  | 15d |
 | [iwoca](https://jobs.ashbyhq.com/iwoca.co.uk) | [Data Scientist - iwocaPay](https://jobs.ashbyhq.com/iwoca.co.uk/92dc2370-c6fd-48c2-b2f6-6feeb68f8af1) |  | London +1 |  | 15d |
@@ -98,8 +97,8 @@ Updated 2026-12-31. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [iwoca](https://jobs.ashbyhq.com/iwoca.co.uk) | [Strategy Analyst - Operations Strategy & CRM](https://jobs.ashbyhq.com/iwoca.co.uk/6dbba891-4f9a-45de-98b4-c1049cde0fb9) |  | London +1 |  | 21d |
 | [Isomorphic Labs](https://job-boards.greenhouse.io/isomorphiclabs) | [Senior Technical Program Manager (AI Research), London](https://job-boards.greenhouse.io/isomorphiclabs/jobs/6282440004) | Senior | London +1 |  | 21d |
 | [Basecamp Research](https://jobs.ashbyhq.com/basecamp-research) | [AI for Biology Fellowship Program](https://jobs.ashbyhq.com/basecamp-research/2edcd7c2-c7ec-498c-8124-9516977a13b2) |  | London +1 |  | 21d |
-| [Affirm](https://job-boards.greenhouse.io/affirm) | [Staff Machine Learning Engineer (Credit International ML)](https://job-boards.greenhouse.io/affirm/jobs/8231488003) | Senior | Remote UK +2 | ✅ sponsors | 21d |
 | [Affirm](https://job-boards.greenhouse.io/affirm) | [Staff Machine Learning Engineer (Credit International ML)](https://job-boards.greenhouse.io/affirm/jobs/8231491003) | Senior | Remote UK +2 |  | 21d |
+| [Affirm](https://job-boards.greenhouse.io/affirm) | [Staff Machine Learning Engineer (Credit International ML)](https://job-boards.greenhouse.io/affirm/jobs/8231488003) | Senior | Remote UK +2 | ✅ sponsors | 21d |
 | [Teton.ai](https://jobs.ashbyhq.com/teton) | [Sr. Analyst, Customer Analytics (UK & Europe)](https://jobs.ashbyhq.com/teton/4428941b-18c8-4858-81b1-e83df4cca740) | Senior | United Kingdom |  | 22d |
 | [Replimune](https://jobs.ashbyhq.com/replimune) | [Senior Quality Control Analyst](https://jobs.ashbyhq.com/replimune/2e1c97aa-fdc0-4a3f-95ea-399803f54c25) | Senior | United Kingdom +1 |  | 22d |
 | [Five9](https://job-boards.greenhouse.io/five9) | [Conversational Designer - AI Services](https://www.five9.com/about/careers/job-detail?gh_jid=6284956004) |  | Remote, United Kingdom +1 |  | 22d |
@@ -244,7 +243,6 @@ Updated 2026-12-31. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [Wayflyer](https://jobs.ashbyhq.com/wayflyer) | [Credit Analyst - German Speaking](https://jobs.ashbyhq.com/wayflyer/0f3ac0c0-820f-4e39-ab2c-9a7af490ad93) |  | London +2 |  | 52d |
 | [Teya](https://jobs.ashbyhq.com/teya) | [Senior Machine Learning Engineer (ML Platform)](https://jobs.ashbyhq.com/teya/6bfb0a1b-a006-4527-806e-bbc0360f68f7) | Senior | London +1 |  | 52d |
 | [Smarkets](https://jobs.ashbyhq.com/smarkets) | [Data Engineer](https://jobs.ashbyhq.com/smarkets/3038bed9-d75e-45b9-9283-9db6b4ab93f8) |  | London +1 |  | 52d |
-| [Odyssey](https://jobs.ashbyhq.com/odysseyml) | [Member of Technical Staff, Forward Deployed Machine Learning Engineer](https://jobs.ashbyhq.com/odysseyml/1b82838a-f5c9-4246-86bf-f6f40993736b) | Senior | London +3 |  | 52d |
 | [Braze](https://job-boards.greenhouse.io/braze) | [AI Architect](https://job-boards.greenhouse.io/braze/jobs/8365269) | Senior | London |  | 52d |
 | [Kpler](https://jobs.lever.co/kpler) | [Machine Learning Engineering Manager (Power)](https://jobs.lever.co/kpler/d0b15eec-6865-4e5a-9d73-a20ef069bf8e) | Senior | United Kingdom +1 |  | 53d |
 | [Ripple](https://job-boards.greenhouse.io/ripple) | [Quantitative DeFi Specialist](https://ripple.com/careers/all-jobs/job/8345667?gh_jid=8345667) |  | London, UK |  | 55d |
@@ -291,8 +289,8 @@ Updated 2026-12-31. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [Pleo](https://jobs.ashbyhq.com/pleo) | [Staff Analytics Engineer](https://jobs.ashbyhq.com/pleo/f7088170-f17d-4eb1-b6e8-cb947d2bb769) | Senior | United Kingdom +3 |  | 2mo |
 | [Keyrock](https://jobs.ashbyhq.com/keyrock) | [Senior Data Engineer](https://jobs.ashbyhq.com/Keyrock/d21747c4-510c-4fd4-ade3-0c9cc1304e53) | Senior | London +39 |  | 2mo |
 | [Affirm](https://job-boards.greenhouse.io/affirm) | [Manager, Machine Learning Engineering, Checkout](https://job-boards.greenhouse.io/affirm/jobs/8041423003) | Senior | Remote UK +2 |  | 2mo |
-| [Affirm](https://job-boards.greenhouse.io/affirm) | [Manager, Machine Learning Engineering, Checkout](https://job-boards.greenhouse.io/affirm/jobs/8041432003) | Senior | Remote UK +2 | ✅ sponsors | 2mo |
 | [Affirm](https://job-boards.greenhouse.io/affirm) | [Manager, Machine Learning Engineering, Checkout](https://job-boards.greenhouse.io/affirm/jobs/8013440003) | Senior | Remote UK +2 |  | 2mo |
+| [Affirm](https://job-boards.greenhouse.io/affirm) | [Manager, Machine Learning Engineering, Checkout](https://job-boards.greenhouse.io/affirm/jobs/8041432003) | Senior | Remote UK +2 | ✅ sponsors | 2mo |
 | [Wayve](https://jobs.ashbyhq.com/wayve) | [MLE, Data Enrichment](https://jobs.ashbyhq.com/wayve/dbbb7014-e5c0-487f-80bf-ce9d0e9f7566) |  | London, United Kingdom +1 |  | 2mo |
 | [Valarian](https://jobs.lever.co/valarian) | [Senior Data Engineer - Ontology & Knowledge Graphs](https://jobs.lever.co/valarian/1c527a37-fed6-45c3-9652-ba50f79c8173) | Senior | London +1 |  | 2mo |
 | [Valarian](https://jobs.lever.co/valarian) | [Senior DataOps Engineer — Data Platform Reliability](https://jobs.lever.co/valarian/c266590c-49b3-4ddc-a6ed-494a4032fe71) | Senior | London +1 |  | 2mo |
@@ -349,10 +347,10 @@ Updated 2026-12-31. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [Multiverse](https://jobs.ashbyhq.com/multiverse) | [Data Technical Trainer](https://jobs.ashbyhq.com/multiverse/53e92ccb-dbff-4dac-9eb6-2fad81532137) |  | London +2 |  | 2mo |
 | [Multiverse](https://jobs.ashbyhq.com/multiverse) | [AI - Workshop Lead](https://jobs.ashbyhq.com/multiverse/792a7c47-0f41-4f29-97d2-6912ab6b03de) | Senior | London +2 |  | 2mo |
 | [Wayve](https://jobs.ashbyhq.com/wayve) | [Principal Machine Learning Engineer, Driving Product](https://jobs.ashbyhq.com/wayve/9e02479e-88c0-4e01-bb43-993d9ad5d5c7) | Senior | London, United Kingdom +1 |  | 2mo |
-| [Databricks](https://job-boards.greenhouse.io/databricks) | [Lead Solutions Architect - Generative AI (EMEA Emerging DNB)](https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002) | Senior | London, United Kingdom +1 |  | 2mo |
 | [Databricks](https://job-boards.greenhouse.io/databricks) | [Lead Solutions Architect - Generative AI (EMEA Emerging DNB)](https://databricks.com/company/careers/open-positions/job?gh_jid=8892968002) | Senior | London, United Kingdom +1 |  | 2mo |
-| [Databricks](https://job-boards.greenhouse.io/databricks) | [Lead Solutions Architect - Generative AI (EMEA Emerging DNB)](https://databricks.com/company/careers/open-positions/job?gh_jid=8892970002) | Senior | London, United Kingdom +1 |  | 2mo |
 | [Databricks](https://job-boards.greenhouse.io/databricks) | [Lead Solutions Architect - Generative AI (EMEA Emerging DNB)](https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002) | Senior | London, United Kingdom +1 |  | 2mo |
+| [Databricks](https://job-boards.greenhouse.io/databricks) | [Lead Solutions Architect - Generative AI (EMEA Emerging DNB)](https://databricks.com/company/careers/open-positions/job?gh_jid=8892970002) | Senior | London, United Kingdom +1 |  | 2mo |
+| [Databricks](https://job-boards.greenhouse.io/databricks) | [Lead Solutions Architect - Generative AI (EMEA Emerging DNB)](https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002) | Senior | London, United Kingdom +1 |  | 2mo |
 | [WPP Media](https://job-boards.greenhouse.io/wppmedia) | [SVP, Data Science, Global Client Solutions](https://job-boards.greenhouse.io/wppmedia/jobs/5426984008) |  | London, United Kingdom +1 |  | 2mo |
 | [Wayve](https://jobs.ashbyhq.com/wayve) | [Engineering Manager, Data Enrichment](https://jobs.ashbyhq.com/wayve/f0c54810-4391-4965-93ca-2000a24199b6) | Senior | London, United Kingdom +1 |  | 2mo |
 | [Preply](https://jobs.ashbyhq.com/preply) | [Staff Data Scientist - Paid Marketing Optimization](https://jobs.ashbyhq.com/preply/64abe943-b897-4c31-93f1-90d4cb1b6ce0) | Senior | London +1 |  | 2mo |
@@ -519,7 +517,6 @@ Updated 2026-12-31. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [Vertice](https://jobs.ashbyhq.com/vertice) | [AI Solutions Consultant - Post-Sales](https://jobs.ashbyhq.com/vertice/68499015-fe16-454e-adfa-5bf999f1d951) |  | London +1 |  | 4mo |
 | [Nous](https://jobs.ashbyhq.com/nous) | [Commercial Analyst](https://jobs.ashbyhq.com/nous/68af34ce-35e2-4ce2-aa04-fb9ef4251810) |  | United Kingdom +1 |  | 4mo |
 | [Intropic](https://jobs.lever.co/intropic) | [Data Engineer](https://jobs.lever.co/intropic/82173eda-6099-4b23-93c4-72373901dc60) |  | London UK +1 |  | 4mo |
-| [Odyssey](https://jobs.ashbyhq.com/odysseyml) | [Member of Technical Staff, Data Engineering](https://jobs.ashbyhq.com/odysseyml/7d8ba104-9c38-4d0f-9a63-fab022ae5f13) | Senior | London +3 |  | 4mo |
 | [Teya](https://jobs.ashbyhq.com/teya) | [Business Analyst](https://jobs.ashbyhq.com/teya/a5cae31a-ed90-4604-a371-5aa6a3e12fb4) |  | London +1 |  | 4mo |
 | [Epic Games](https://job-boards.greenhouse.io/epicgames) | [ML Engineer, Memory](https://epicgames.com/careers/jobs/6141143004?gh_jid=6141143004) |  | London,England,United Kingdom +1 |  | 4mo |
 | [Plumerai](https://jobs.ashbyhq.com/plumerai) | [Senior Deep Learning Research Engineer](https://jobs.ashbyhq.com/plumerai/a71ad261-fbd5-43cf-8f13-df6b7fbe05b8) | Senior | London +1 | ✅ sponsors | 4mo |
@@ -530,8 +527,8 @@ Updated 2026-12-31. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [AIOS](https://jobs.ashbyhq.com/aios) | [AI Engineering Lead at AIOS — Remote, $200-$400k/yr + equity](https://jobs.ashbyhq.com/aios/753825b2-508b-4bab-af1a-89e56a5ed29f) | Senior | UK +7 |  | 4mo |
 | [Teya](https://jobs.ashbyhq.com/teya) | [People Systems Analyst](https://jobs.ashbyhq.com/teya/e7c57a5f-0c49-4f3e-bcdc-b7681a9af1a3) |  | London +1 |  | 5mo |
 | [Moniepoint](https://job-boards.greenhouse.io/moniepoint) | [Senior Data Analyst - Fraud](https://job-boards.eu.greenhouse.io/moniepoint/jobs/4943306101) | Senior | London, England, United Kingdom +1 |  | 5mo |
-| [Moniepoint](https://job-boards.greenhouse.io/moniepoint) | [Senior Data Analyst - Fraud](https://job-boards.eu.greenhouse.io/moniepoint/jobs/4943301101) | Senior | London, England, United Kingdom +1 |  | 5mo |
 | [Moniepoint](https://job-boards.greenhouse.io/moniepoint) | [Senior Data Analyst - Fraud](https://job-boards.eu.greenhouse.io/moniepoint/jobs/4943297101) | Senior | Remote, London, United Kingdom +1 |  | 5mo |
+| [Moniepoint](https://job-boards.greenhouse.io/moniepoint) | [Senior Data Analyst - Fraud](https://job-boards.eu.greenhouse.io/moniepoint/jobs/4943301101) | Senior | London, England, United Kingdom +1 |  | 5mo |
 | [Jane Street](https://job-boards.greenhouse.io/janestreet) | [Machine Learning Engineer](https://www.janestreet.com/join-jane-street/apply/8648474002?gh_jid=8648474002) |  | London, England, United Kingdom |  | 5mo |
 | [Jane Street](https://job-boards.greenhouse.io/janestreet) | [Quantitative Researcher](https://www.janestreet.com/join-jane-street/apply/8474416002?gh_jid=8474416002) |  | London, England, United Kingdom |  | 5mo |
 | [Jane Street](https://job-boards.greenhouse.io/janestreet) | [Quantitative Researcher](https://www.janestreet.com/join-jane-street/apply/8600948002?gh_jid=8600948002) |  | London, England, United Kingdom |  | 5mo |
@@ -549,7 +546,6 @@ Updated 2026-12-31. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [Moniepoint](https://job-boards.greenhouse.io/moniepoint) | [Analytics Manager](https://job-boards.eu.greenhouse.io/moniepoint/jobs/4936062101) | Senior | London, United Kingdom +1 |  | 5mo |
 | [Anaplan](https://job-boards.greenhouse.io/anaplan) | [Support Analyst I - Level 3 Support](https://job-boards.greenhouse.io/anaplan/jobs/8632408002) |  | Sydney, New South Wales, Australia +1 |  | 5mo |
 | [Cohere](https://jobs.ashbyhq.com/cohere) | [Technical Program Manager, AI Delivery for Public Sector & Defence, UK](https://jobs.ashbyhq.com/cohere/10306789-4fd5-4f1d-90aa-8132c2df2848) | Senior | London +1 |  | 5mo |
-| [Odyssey](https://jobs.ashbyhq.com/odysseyml) | [AI Resident](https://jobs.ashbyhq.com/odysseyml/1af903b4-3cab-4d3b-8d8b-ce918fdf6a3d) |  | London +3 |  | 5mo |
 | [Artefact](https://job-boards.greenhouse.io/artefact) | [AI and Machine Learning](https://job-boards.greenhouse.io/artefact/jobs/8638134002) |  | 17th Floor, 5 Aldermanbury Square, Londo |  | 5mo |
 | [Funding Circle](https://jobs.ashbyhq.com/fundingcircle) | [Senior Valuations Analyst](https://jobs.ashbyhq.com/fundingcircle/47516090-7760-45c5-9c7e-e038f6fdb785) | Senior | London +1 |  | 5mo |
 | [iCapital](https://job-boards.greenhouse.io/icapitalnetwork) | [Client Delivery Advocate - Analyst](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8634279002) |  | Edinburgh, Scotland |  | 5mo |
@@ -569,16 +565,16 @@ Updated 2026-12-31. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [Moniepoint](https://job-boards.greenhouse.io/moniepoint) | [Senior Business Analyst](https://job-boards.eu.greenhouse.io/moniepoint/jobs/4912592101) | Senior | Remote, London, United Kingdom +1 |  | 6mo |
 | [Moniepoint](https://job-boards.greenhouse.io/moniepoint) | [Senior Data Analyst - Fraud](https://job-boards.eu.greenhouse.io/moniepoint/jobs/4912002101) | Senior | London, England, United Kingdom +1 |  | 6mo |
 | [Latent Labs](https://jobs.ashbyhq.com/latentlabs) | [Machine Learning Scientist](https://jobs.ashbyhq.com/latentlabs/110a5e8d-bb5b-4148-a398-97f025feb53b) |  | London +1 |  | 6mo |
-| [Rockstar Games](https://job-boards.greenhouse.io/rockstargames) | [Senior Threat Intelligence Analyst](https://job-boards.greenhouse.io/rockstargames/jobs/7787463003) | Senior | Dundee, Scotland, United Kingdom +4 |  | 6mo |
 | [Rockstar Games](https://job-boards.greenhouse.io/rockstargames) | [Senior Threat Intelligence Analyst](https://job-boards.greenhouse.io/rockstargames/jobs/7771376003) | Senior | Dundee, Scotland, United Kingdom +4 |  | 6mo |
 | [Rockstar Games](https://job-boards.greenhouse.io/rockstargames) | [Senior Threat Intelligence Analyst](https://job-boards.greenhouse.io/rockstargames/jobs/7787477003) | Senior | Dundee, Scotland, United Kingdom +4 |  | 6mo |
 | [Rockstar Games](https://job-boards.greenhouse.io/rockstargames) | [Senior Threat Intelligence Analyst](https://job-boards.greenhouse.io/rockstargames/jobs/7787472003) | Senior | Dundee, Scotland, United Kingdom +4 |  | 6mo |
 | [Rockstar Games](https://job-boards.greenhouse.io/rockstargames) | [Senior Threat Intelligence Analyst](https://job-boards.greenhouse.io/rockstargames/jobs/7787467003) | Senior | Dundee, Scotland, United Kingdom +4 |  | 6mo |
+| [Rockstar Games](https://job-boards.greenhouse.io/rockstargames) | [Senior Threat Intelligence Analyst](https://job-boards.greenhouse.io/rockstargames/jobs/7787463003) | Senior | Dundee, Scotland, United Kingdom +4 |  | 6mo |
 | [Taptap Send](https://jobs.ashbyhq.com/TaptapSend) | [Staff Analytics Engineer](https://jobs.ashbyhq.com/TaptapSend/37271a72-09c1-48ed-aef1-821944638f92) | Senior | London +2 |  | 6mo |
 | [Maven](https://job-boards.greenhouse.io/mavensecuritiesholdingltd) | [Compliance Analyst](https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/8002605) |  | London +1 |  | 6mo |
 | [Jane Street](https://job-boards.greenhouse.io/janestreet) | [Machine Learning Researcher](https://www.janestreet.com/join-jane-street/apply/8594416002?gh_jid=8594416002) |  | London, England, United Kingdom |  | 6mo |
-| [Reddit](https://job-boards.greenhouse.io/reddit) | [Staff Machine Learning Engineer, Ads Foundational Representations](https://job-boards.greenhouse.io/reddit/jobs/8018513) | Senior | Remote - United Kingdom +1 |  | 6mo |
 | [Reddit](https://job-boards.greenhouse.io/reddit) | [Staff Machine Learning Engineer, Ads Foundational Representations](https://job-boards.greenhouse.io/reddit/jobs/8018517) | Senior | London, England, United Kingdom +1 |  | 6mo |
+| [Reddit](https://job-boards.greenhouse.io/reddit) | [Staff Machine Learning Engineer, Ads Foundational Representations](https://job-boards.greenhouse.io/reddit/jobs/8018513) | Senior | Remote - United Kingdom +1 |  | 6mo |
 | [Outpost Technologies](https://jobs.ashbyhq.com/Outpostnow) | [Technical Marketing Intern (Analytics, Research & Automation)](https://jobs.ashbyhq.com/outpostnow/6f63d0c8-c332-498f-ac69-08c305f5a9ee) | Junior/grad | London +1 |  | 6mo |
 | [Nebius](https://job-boards.greenhouse.io/nebius) | [Senior Technical Product Manager - AI Compute Platform](https://careers.nebius.com/?gh_jid=4897805101) | Senior | United Kingdom +4 |  | 6mo |
 | [AvePoint](https://job-boards.greenhouse.io/avepoint) | [Data Analyst](https://www.avepoint.com/careers/job-detail?gh_jid=8011021) |  | London, United Kingdom |  | 6mo |
@@ -588,8 +584,8 @@ Updated 2026-12-31. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [Celonis](https://job-boards.greenhouse.io/celonis) | [AI and Value Transformation Consultant - Defence & Government - SC cleared](https://job-boards.greenhouse.io/celonis/jobs/7742457003?gh_jid=7742457003) |  | London, United Kingdom |  | 6mo |
 | [Jane Street](https://job-boards.greenhouse.io/janestreet) | [Machine Learning Researcher](https://www.janestreet.com/join-jane-street/apply/8576931002?gh_jid=8576931002) |  | London, England, United Kingdom |  | 7mo |
 | [Celonis](https://job-boards.greenhouse.io/celonis) | [AI & Value Transformation Consultant (Supply Chain & Manufacturing)](https://job-boards.greenhouse.io/celonis/jobs/7742453003?gh_jid=7742453003) |  | London, United Kingdom |  | 7mo |
-| [AvePoint](https://job-boards.greenhouse.io/avepoint) | [Data Analyst](https://www.avepoint.com/careers/job-detail?gh_jid=7982072) |  | London, United Kingdom +1 |  | 7mo |
 | [AvePoint](https://job-boards.greenhouse.io/avepoint) | [Data Analyst](https://www.avepoint.com/careers/job-detail?gh_jid=7554040) |  | London, United Kingdom +1 |  | 7mo |
+| [AvePoint](https://job-boards.greenhouse.io/avepoint) | [Data Analyst](https://www.avepoint.com/careers/job-detail?gh_jid=7982072) |  | London, United Kingdom +1 |  | 7mo |
 | [Pigment](https://jobs.lever.co/pigment) | [AI Deployment Strategist](https://jobs.lever.co/pigment/6cbc9f93-5034-4838-84b0-13fbcd742163) |  | London +1 |  | 7mo |
 | [Nebius](https://job-boards.greenhouse.io/nebius) | [Data Center IT Technician](https://careers.nebius.com/?gh_jid=4869232101) |  | Harlow, United Kingdom |  | 7mo |
 | [Seamflow](https://jobs.ashbyhq.com/seamflow) | [Applied AI Engineer](https://jobs.ashbyhq.com/seamflow/072e72dc-09ac-4823-a20c-717f0651fab7) |  | London +1 |  | 7mo |
@@ -616,7 +612,6 @@ Updated 2026-12-31. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [Meridial](https://job-boards.greenhouse.io/agency) | [Social Media Annotation - Freelance AI Trainer Project](https://job-boards.eu.greenhouse.io/agency/jobs/4816103101) |  | United Kingdom +1 |  | 9mo |
 | [BeyondMath](https://jobs.ashbyhq.com/beyondmath) | [AI Researcher](https://jobs.ashbyhq.com/beyondmath/80908ed2-613f-4f8d-987e-375336a900a1) |  | London +1 |  | 9mo |
 | [BeyondMath](https://jobs.ashbyhq.com/beyondmath) | [Machine Learning Engineer](https://jobs.ashbyhq.com/beyondmath/3fe712b8-c4bc-4723-9fa7-a2a276d22c74) |  | London +1 |  | 9mo |
-| [Odyssey](https://jobs.ashbyhq.com/odysseyml) | [Member of Technical Staff, ML Performance](https://jobs.ashbyhq.com/odysseyml/28c99a01-1e1a-498c-adca-f2271656e824) | Senior | London +3 |  | 9mo |
 | [Wheely](https://job-boards.greenhouse.io/wheely) | [Associate Data Scientist - Operations Research](https://boards.greenhouse.io/wheely/jobs/7655292003?gh_jid=7655292003) | Junior/grad | London, England, United Kingdom +1 |  | 10mo |
 | [Wheely](https://job-boards.greenhouse.io/wheely) | [Associate Data Scientist - Operations Research](https://boards.greenhouse.io/wheely/jobs/7655287003?gh_jid=7655287003) | Junior/grad | London, England, United Kingdom +1 | ✅ sponsors | 10mo |
 | [Causaly](https://jobs.ashbyhq.com/causaly) | [Senior AI Engineer](https://jobs.ashbyhq.com/causaly/0d240789-10ba-4a84-89fc-76f7e62079c0) | Senior | London +1 |  | 10mo |
@@ -641,8 +636,8 @@ Updated 2026-12-31. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [Cloudflare](https://job-boards.greenhouse.io/cloudflare) | [Distributed Systems Engineer - Data Platform (Delivery, Database, Retrieval)](https://boards.greenhouse.io/cloudflare/jobs/7462801?gh_jid=7462801) |  | London, United Kingdom +7 |  | 11mo |
 | [Meridial](https://job-boards.greenhouse.io/agency) | [German Language Specialist - Freelance AI Trainer Project](https://job-boards.eu.greenhouse.io/agency/jobs/4762613101) |  | United Kingdom +1 |  | 11mo |
 | [Uncountable Inc.](https://jobs.ashbyhq.com/uncountable) | [LLM Applications Engineer](https://jobs.ashbyhq.com/uncountable/c88f8550-635e-4bdd-9280-1cd40b7212c0) |  | New York, San Francisco, Munich or Londo |  | 11mo |
-| [Wheely](https://job-boards.greenhouse.io/wheely) | [Data Scientist](https://boards.greenhouse.io/wheely/jobs/7588277003?gh_jid=7588277003) |  | London, England, United Kingdom +1 | ✅ sponsors | 11mo |
 | [Wheely](https://job-boards.greenhouse.io/wheely) | [Data Scientist](https://boards.greenhouse.io/wheely/jobs/7588263003?gh_jid=7588263003) |  | London, England, United Kingdom +1 | ✅ sponsors | 11mo |
+| [Wheely](https://job-boards.greenhouse.io/wheely) | [Data Scientist](https://boards.greenhouse.io/wheely/jobs/7588277003?gh_jid=7588277003) |  | London, England, United Kingdom +1 | ✅ sponsors | 11mo |
 | [GoCardless](https://job-boards.greenhouse.io/gocardless) | [Data Science Manager](https://job-boards.greenhouse.io/gocardless/jobs/7525953) | Senior | London, UK +3 |  | 11mo |
 | [GoCardless](https://job-boards.greenhouse.io/gocardless) | [Data Science Manager](https://job-boards.greenhouse.io/gocardless/jobs/7525979) | Senior | London +3 |  | 11mo |
 | [GoCardless](https://job-boards.greenhouse.io/gocardless) | [Data Science Manager](https://job-boards.greenhouse.io/gocardless/jobs/7525980) | Senior | London +3 |  | 11mo |
@@ -682,8 +677,6 @@ Updated 2026-12-31. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [Meridial](https://job-boards.greenhouse.io/agency) | [Sound Engineering Specialist - Freelance AI Trainer Project](https://job-boards.eu.greenhouse.io/agency/jobs/4629927101) |  | United Kingdom +1 |  | 18mo |
 | [Meridial](https://job-boards.greenhouse.io/agency) | [Video Production Specialist - Freelance AI Trainer Project](https://job-boards.eu.greenhouse.io/agency/jobs/4629924101) |  | United Kingdom +1 |  | 18mo |
 | [Point72](https://job-boards.greenhouse.io/point72) | [Sector Analyst, Proprietary Research](https://boards.greenhouse.io/point72/jobs/8056172002?gh_jid=8056172002) |  | London, UK +1 |  | 18mo |
-| [Tudor Group](https://job-boards.greenhouse.io/tudorgroup) | [Low Latency Quantitative Researcher](https://job-boards.greenhouse.io/tudorgroup/jobs/5358163) |  | New York City, London, Singapore +3 |  | 18mo |
-| [Tudor Group](https://job-boards.greenhouse.io/tudorgroup) | [Medium Frequency Quantitative Researcher](https://job-boards.greenhouse.io/tudorgroup/jobs/5358422) |  | New York City, London, Singapore +3 |  | 18mo |
 | [Neo4j](https://job-boards.greenhouse.io/neo4j) | [Senior AI Solutions Architect - London](https://boards.greenhouse.io/neo4j/jobs/4556627006?gh_jid=4556627006) | Senior | London |  | 19mo |
 | [Point72](https://job-boards.greenhouse.io/point72) | [Quantitative Researcher - Machine Learning](https://boards.greenhouse.io/point72/jobs/8023550002?gh_jid=8023550002) |  | New York, London, or Hong Kong +1 |  | 19mo |
 | [Uncountable Inc.](https://jobs.ashbyhq.com/uncountable) | [ML Solution Consultant](https://jobs.ashbyhq.com/uncountable/59170a95-6552-4c0f-be72-b463cf931f19) |  | New York, San Francisco, Munich or Londo |  | 19mo |
@@ -692,8 +685,8 @@ Updated 2026-12-31. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [Wintermute Trading](https://jobs.lever.co/wintermute-trading) | [Quant Researcher (MFT Focus)](https://jobs.lever.co/wintermute-trading/0874ca9b-7c02-4364-bb78-b7b04272351e) |  | London +1 |  | 25mo |
 | [Point72](https://job-boards.greenhouse.io/point72) | [Quantitative Researcher](https://boards.greenhouse.io/point72/jobs/7752293002?gh_jid=7752293002) |  | London +1 |  | 25mo |
 | [Qube Research & Technologies](https://job-boards.greenhouse.io/quberesearchandtechnologies) | [Digital Assets - Quantitative Researcher](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/7746883002) |  | London +1 |  | 25mo |
-| [Point72](https://job-boards.greenhouse.io/point72) | [Cubist Quantitative Researcher](https://boards.greenhouse.io/point72/jobs/7045936002?gh_jid=7045936002) |  | Dubai, London, Paris, Hong Kong, Sydney, +6 |  | 28mo |
 | [Point72](https://job-boards.greenhouse.io/point72) | [Cubist Quantitative Researcher](https://boards.greenhouse.io/point72/jobs/7318012002?gh_jid=7318012002) |  | Dubai, London, Paris, Hong Kong, Sydney, +5 |  | 28mo |
+| [Point72](https://job-boards.greenhouse.io/point72) | [Cubist Quantitative Researcher](https://boards.greenhouse.io/point72/jobs/7045936002?gh_jid=7045936002) |  | Dubai, London, Paris, Hong Kong, Sydney, +6 |  | 28mo |
 | [Point72](https://job-boards.greenhouse.io/point72) | [Quantitative Researcher - Intern](https://boards.greenhouse.io/point72/jobs/7297657002?gh_jid=7297657002) | Junior/grad | London, Paris, Hong Kong, Tokyo +4 |  | 28mo |
 | [InterWorks](https://job-boards.greenhouse.io/interworks) | [Account Executive - Public Sector, Data and Analytics](https://job-boards.greenhouse.io/interworks/jobs/4300191006) |  | London, England, United Kingdom |  | 29mo |
 | [Adaptovate](https://jobs.eu.lever.co/adaptovate) | [Senior Consultant – AI & Transformation \| London](https://jobs.eu.lever.co/adaptovate/382192cf-c283-452a-b5f9-c072011c12f8) | Senior | London +1 |  | 29mo |

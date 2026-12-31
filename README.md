@@ -1,19 +1,19 @@
-# UK visa sponsorship jobs: 8,444 open roles at licensed sponsors, updated daily
+# UK visa sponsorship jobs: 8,371 open roles at licensed sponsors, updated daily
 
-Open UK jobs at **558 employers that are on the UK Home Office [register of licensed sponsors](https://assets.publishing.service.gov.uk/media/6b36134c783c967acaf71028/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-31.csv)** (Skilled Worker and other worker routes), read every day from each employer's own Greenhouse, Ashby or Lever job board. No sign-up, no reposts, no expired listings.
+Open UK jobs at **545 employers that are on the UK Home Office [register of licensed sponsors](https://assets.publishing.service.gov.uk/media/6b36134c783c967acaf71028/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-31.csv)** (Skilled Worker and other worker routes), read every day from each employer's own Greenhouse, Ashby or Lever job board. No sign-up, no reposts, no expired listings.
 
-- **8,444** open UK roles · **84** posted in the last 7 days (🆕) · **365** graduate/junior roles
+- **8,371** open UK roles · **84** posted in the last 7 days (🆕) · **362** graduate/junior roles
 - **55** posts explicitly say the company sponsors visas (✅). 326 posts that say they **won't** sponsor are left out of these lists (they stay in [jobs.csv](jobs.csv), flagged).
-- Sponsor register dated 2026-12-31 (127,016 organisations). Updated 2026-12-31 10:09 UTC. Data: [jobs.csv](jobs.csv) / [jobs.json](jobs.json) / [employers.csv](employers.csv).
+- Sponsor register dated 2026-12-31 (127,016 organisations). Updated 2026-12-31 10:14 UTC. Data: [jobs.csv](jobs.csv) / [jobs.json](jobs.json) / [employers.csv](employers.csv).
 
 > **Read this first.** A licensed sponsor *can* sponsor a Skilled Worker visa; it doesn't have to, and a given role must also meet the salary and occupation rules. Employers are matched to the register **by name**, so check the registered name in [employers.csv](employers.csv) and ask the employer before you rely on it. Not legal advice; see [GOV.UK: Skilled Worker visa](https://www.gov.uk/skilled-worker-visa).
 
-**Jump to:** [🎓 Graduate & junior](#graduate-and-junior) (365) · [Healthcare and care](#healthcare) (1,345) · [Software engineering](#software-engineering) (795) · [Data, ML and AI](#data-and-ai) (713) · [Engineering and hardware](#engineering-and-hardware) (617) · [Product and design](#product-and-design) (335) · [Finance, legal and people](#finance-legal-and-people) (532) · [Sales and customer success](#sales-and-customer) (998) · [Marketing and communications](#marketing-and-communications) (220) · [Operations and other](#operations-and-other) (2,889)
+**Jump to:** [🎓 Graduate & junior](#graduate-and-junior) (362) · [Healthcare and care](#healthcare) (1,340) · [Software engineering](#software-engineering) (792) · [Data, ML and AI](#data-and-ai) (706) · [Engineering and hardware](#engineering-and-hardware) (611) · [Product and design](#product-and-design) (331) · [Finance, legal and people](#finance-legal-and-people) (528) · [Sales and customer success](#sales-and-customer) (977) · [Marketing and communications](#marketing-and-communications) (216) · [Operations and other](#operations-and-other) (2,870)
 
 <a id="graduate-and-junior"></a>
 ## 🎓 Graduate & junior roles
 
-Titles with graduate, junior, entry-level, trainee, apprentice, placement, intern or associate. Newest 100 of 365.
+Titles with graduate, junior, entry-level, trainee, apprentice, placement, intern or associate. Newest 100 of 362.
 
 | Company | Role | Level | Location | Post says | Age |
 |---|---|---|---|---|---:|
@@ -69,7 +69,6 @@ Titles with graduate, junior, entry-level, trainee, apprentice, placement, inter
 | [Keyrock](https://jobs.ashbyhq.com/keyrock) | [DeFi Quant Trader Intern (Digital Assets Market Making) - Brussels](https://jobs.ashbyhq.com/Keyrock/5dc81385-337e-471a-9269-baa9fc08005d) | Junior/grad | London +3 |  | 23d |
 | [Euphoric Global](https://jobs.ashbyhq.com/euphoric) | [Founder's Associate GTM](https://jobs.ashbyhq.com/euphoric/9370c8fa-7470-4148-bf2f-ff5f4b317f8c) | Junior/grad | London +1 |  | 23d |
 | [Woven By Toyota](https://jobs.lever.co/woven-by-toyota) | [Software Engineer, Data Search (Internship)](https://jobs.lever.co/woven-by-toyota/3d09d6b6-e9b8-44ae-a59e-d3aba1b8e587) | Junior/grad | London +1 |  | 24d |
-| [Ramp](https://jobs.ashbyhq.com/ramp) | [Customer Experience Associate - London](https://jobs.ashbyhq.com/ramp/0d731586-3626-48fb-9dc5-3061ae5fd240) | Junior/grad | London, UK +1 |  | 24d |
 | [KnowBe4](https://job-boards.greenhouse.io/knowbe4) | [Marketing Intern (Demand Generation) (Located in London)](https://job-boards.greenhouse.io/knowbe4/jobs/8970698002) | Junior/grad | London, England, United Kingdom |  | 24d |
 | [Intropic](https://jobs.lever.co/intropic) | [Equity L/S Client & Growth Intern](https://jobs.lever.co/intropic/04c2808b-f2ca-459c-8cde-2ac2c6a09196) | Junior/grad | London UK +1 |  | 24d |
 | [Controlai](https://jobs.eu.lever.co/controlai) | [Operations Associate](https://jobs.eu.lever.co/controlai/01264d23-3319-4703-82bc-52bbba148468) | Junior/grad | London +1 |  | 24d |
@@ -117,13 +116,14 @@ Titles with graduate, junior, entry-level, trainee, apprentice, placement, inter
 | [Roku](https://job-boards.greenhouse.io/roku) | [AI Engineering Internship Program (Summer 2027)](https://www.weareroku.com/jobs/8345954?gh_jid=8345954) | Junior/grad | Manchester, United Kingdom +1 |  | 57d |
 | [Roku](https://job-boards.greenhouse.io/roku) | [AI Engineering Internship Program (Summer 2027)](https://www.weareroku.com/jobs/8345947?gh_jid=8345947) | Junior/grad | Cambridge, United Kingdom +1 |  | 57d |
 | [Roku](https://job-boards.greenhouse.io/roku) | [Software Engineering Internship Program (Summer 2027)](https://www.weareroku.com/jobs/8345967?gh_jid=8345967) | Junior/grad | Manchester, United Kingdom +1 |  | 57d |
+| [Roku](https://job-boards.greenhouse.io/roku) | [Software Engineering Internship Program (Summer 2027)](https://www.weareroku.com/jobs/8345963?gh_jid=8345963) | Junior/grad | Cambridge, United Kingdom +1 |  | 57d |
 
 <a id="healthcare"></a>
 ## Healthcare and care
 
-Newest 50 of 1,345.
+Newest 50 of 1,340.
 
-**[See all 1,345 healthcare and care roles →](lists/healthcare.md)**
+**[See all 1,340 healthcare and care roles →](lists/healthcare.md)**
 
 | Company | Role | Level | Location | Post says | Age |
 |---|---|---|---|---|---:|
@@ -133,9 +133,6 @@ Newest 50 of 1,345.
 | [SharkNinja](https://job-boards.greenhouse.io/sharkninjaoperatingllc) | [Senior Medical Device Complaints Specialist](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4736755006) | Senior | UK - London, Battersea Power Station |  | 8d |
 | [Pulse Healthcare](https://job-boards.greenhouse.io/pulse) | [Adult Acute Speech and Language Therapist](https://job-boards.greenhouse.io/pulse/jobs/8242670003) |  | 222 Grays Inn Rd, London, WC1X 8HB +1 |  | 8d |
 | [Pulse Healthcare](https://job-boards.greenhouse.io/pulse) | [Adult Acute Neurosciences Speech and Language Therapist](https://job-boards.greenhouse.io/pulse/jobs/8241591003) |  | London +1 |  | 9d |
-| [Nucleus Global](https://job-boards.greenhouse.io/nucleus) | [Medical Writer](https://job-boards.greenhouse.io/nucleus/jobs/8413443) |  | London, United Kingdom +1 |  | 9d |
-| [Nucleus Global](https://job-boards.greenhouse.io/nucleus) | [Senior Medical Writer](https://job-boards.greenhouse.io/nucleus/jobs/8395262) | Senior | London, United Kingdom +1 |  | 9d |
-| [Nucleus Global](https://job-boards.greenhouse.io/nucleus) | [Senior Medical Writer](https://job-boards.greenhouse.io/nucleus/jobs/8497190) | Senior | London, United Kingdom; Manchester, Unit +1 |  | 9d |
 | [Limbic](https://jobs.ashbyhq.com/limbic) | [Supervising Psychotherapist (UK)](https://jobs.ashbyhq.com/limbic/84f5672b-46e5-4d90-8779-7a971f993f42) |  | UK +1 |  | 9d |
 | [Pulse Healthcare](https://job-boards.greenhouse.io/pulse) | [Band 4 Therapy Assistant Practitioner](https://job-boards.greenhouse.io/pulse/jobs/8238910003) |  | 222 Grays Inn Rd, London, WC1X 8HB +1 |  | 13d |
 | [Pulse Healthcare](https://job-boards.greenhouse.io/pulse) | [Band 6 Acute Medicine Physiotherapist](https://job-boards.greenhouse.io/pulse/jobs/8238905003) |  | London +1 |  | 13d |
@@ -177,15 +174,18 @@ Newest 50 of 1,345.
 | [Pulse Healthcare](https://job-boards.greenhouse.io/pulse) | [Consultant in Clinical Neurophysiology – Cumbria](https://job-boards.greenhouse.io/pulse/jobs/8214537003) |  | 222 Grays Inn Rd, London, WC1X 8HB +1 |  | 38d |
 | [Pulse Healthcare](https://job-boards.greenhouse.io/pulse) | [Pharmacy Technician (ACT) - Private - Central London](https://job-boards.greenhouse.io/pulse/jobs/8214015003) |  | London +1 |  | 38d |
 | [Neko Health](https://jobs.ashbyhq.com/neko-health) | [Biomedical Scientist](https://jobs.ashbyhq.com/neko-health/1ef53302-7699-401f-8bd8-f32b6fd1c79b) |  | Birmingham +1 |  | 38d |
+| [Pulse Healthcare](https://job-boards.greenhouse.io/pulse) | [Locum Biomedical Scientist - Molecular - Greater Manchester](https://job-boards.greenhouse.io/pulse/jobs/8209103003) |  | London +1 |  | 42d |
+| [Pulse Healthcare](https://job-boards.greenhouse.io/pulse) | [Band 7 Clinical Pharmacist - Women's Health and Pediatrics - West Midlands](https://job-boards.greenhouse.io/pulse/jobs/8208042003) |  | Birmingham +1 |  | 43d |
+| [Pulse Healthcare](https://job-boards.greenhouse.io/pulse) | [Pharmacy Technician- Private- Berkshire](https://job-boards.greenhouse.io/pulse/jobs/8208018003) |  | London +1 |  | 43d |
 
-**[See all 1,345 healthcare and care roles →](lists/healthcare.md)**
+**[See all 1,340 healthcare and care roles →](lists/healthcare.md)**
 
 <a id="software-engineering"></a>
 ## Software engineering
 
-Newest 50 of 795.
+Newest 50 of 792.
 
-**[See all 795 software engineering roles →](lists/software-engineering.md)**
+**[See all 792 software engineering roles →](lists/software-engineering.md)**
 
 | Company | Role | Level | Location | Post says | Age |
 |---|---|---|---|---|---:|
@@ -235,19 +235,19 @@ Newest 50 of 795.
 | [Cloudflare](https://job-boards.greenhouse.io/cloudflare) | [Data Scientist, Web Security](https://boards.greenhouse.io/cloudflare/jobs/8495455?gh_jid=8495455) |  | London, United Kingdom +4 |  | 13d |
 | [Cloudflare](https://job-boards.greenhouse.io/cloudflare) | [Software Engineer, Application Security](https://boards.greenhouse.io/cloudflare/jobs/8495452?gh_jid=8495452) |  | London, United Kingdom +4 |  | 13d |
 | [BTIG](https://job-boards.greenhouse.io/btig27) | [Technology, Software Developer - Artificial Intelligence](https://job-boards.greenhouse.io/btig27/jobs/8992961002) |  | London |  | 13d |
-| [Anaplan](https://job-boards.greenhouse.io/anaplan) | [Program Manager, Security](https://job-boards.greenhouse.io/anaplan/jobs/8984429002) | Senior | London, United Kingdom +1 |  | 13d |
 | [Anaplan](https://job-boards.greenhouse.io/anaplan) | [Program Manager, Security](https://job-boards.greenhouse.io/anaplan/jobs/8992585002) | Senior | York, United Kingdom +1 |  | 13d |
 | [Anaplan](https://job-boards.greenhouse.io/anaplan) | [Program Manager, Security](https://job-boards.greenhouse.io/anaplan/jobs/8992581002) | Senior | Manchester, United Kingdom +1 |  | 13d |
+| [Anaplan](https://job-boards.greenhouse.io/anaplan) | [Program Manager, Security](https://job-boards.greenhouse.io/anaplan/jobs/8984429002) | Senior | London, United Kingdom +1 |  | 13d |
 | [8th Light](https://job-boards.greenhouse.io/8thlightrebuild) | [Lead Software Engineer (Hybrid)](https://job-boards.greenhouse.io/8thlightrebuild/jobs/8238602003) | Senior | London, England, United Kingdom +5 |  | 13d |
 
-**[See all 795 software engineering roles →](lists/software-engineering.md)**
+**[See all 792 software engineering roles →](lists/software-engineering.md)**
 
 <a id="data-and-ai"></a>
 ## Data, ML and AI
 
-Newest 50 of 713.
+Newest 50 of 706.
 
-**[See all 713 data, ml and ai roles →](lists/data-and-ai.md)**
+**[See all 706 data, ml and ai roles →](lists/data-and-ai.md)**
 
 | Company | Role | Level | Location | Post says | Age |
 |---|---|---|---|---|---:|
@@ -276,7 +276,6 @@ Newest 50 of 713.
 | [SPAICE](https://jobs.ashbyhq.com/spaice-tech) | [Computer Vision Intern (Summer 2027)](https://jobs.ashbyhq.com/spaice-tech/e3f67cc8-c383-478a-89dc-bd535605cd9b) | Junior/grad | London +1 |  | 10d |
 | [Recorded Future](https://job-boards.greenhouse.io/recordedfuture) | [Associate Threat Intelligence Analyst](https://job-boards.greenhouse.io/recordedfuture/jobs/8996306002) | Junior/grad | London, UK +1 |  | 10d |
 | [Recorded Future](https://job-boards.greenhouse.io/recordedfuture) | [Threat Intelligence Analyst (Vulnerability Analyst)](https://job-boards.greenhouse.io/recordedfuture/jobs/8996316002) |  | London, UK +1 |  | 10d |
-| [Odyssey](https://jobs.ashbyhq.com/odysseyml) | [Member of Technical Staff, TLM: Forward Deployed Machine Learning](https://jobs.ashbyhq.com/odysseyml/8711e404-da01-483e-91c5-a97b19d69693) | Senior | London +3 |  | 10d |
 | [IRIS](https://jobs.ashbyhq.com/irissoftwaregroup) | [3rd Line Technical Support Analyst](https://jobs.ashbyhq.com/irissoftwaregroup/99445dec-9792-46de-a392-356014921427) |  | IRIS Remote, UK |  | 10d |
 | [Hopper](https://jobs.ashbyhq.com/hopper) | [Senior Machine Learning Engineer, Pricing & Customization](https://jobs.ashbyhq.com/hopper/73ee544e-eeef-44e5-a6db-b9cd644ea6a7) | Senior | United Kingdom - Remote +2 |  | 10d |
 | [Genomics](https://jobs.ashbyhq.com/genomics) | [Data Manager](https://jobs.ashbyhq.com/genomics/3d41a475-b6df-4a1d-83b1-cb8b2eb404ae) | Senior | London +2 |  | 10d |
@@ -301,15 +300,16 @@ Newest 50 of 713.
 | [Hudl](https://job-boards.greenhouse.io/hudl) | [Engineer II - Edge AI](https://job-boards.greenhouse.io/hudl/jobs/8325580) |  | London, United Kingdom |  | 14d |
 | [Hopper](https://jobs.ashbyhq.com/hopper) | [Staff Machine Learning Engineer, Pricing and Customization](https://jobs.ashbyhq.com/hopper/e240c421-c857-43dc-bff7-32581d77619d) | Senior | England - Remote +3 |  | 14d |
 | [Flatiron Health](https://job-boards.greenhouse.io/flatironhealth) | [Product Manager (LLM Curated Data Products)](https://flatiron.com/careers/open-positions/job?gh_jid=8498525) | Senior | London office +1 |  | 14d |
+| [Epic Games](https://job-boards.greenhouse.io/epicgames) | [ML Engineer](https://epicgames.com/careers/jobs/6298687004?gh_jid=6298687004) |  | London,England,United Kingdom +1 |  | 14d |
 
-**[See all 713 data, ml and ai roles →](lists/data-and-ai.md)**
+**[See all 706 data, ml and ai roles →](lists/data-and-ai.md)**
 
 <a id="engineering-and-hardware"></a>
 ## Engineering and hardware
 
-Newest 50 of 617.
+Newest 50 of 611.
 
-**[See all 617 engineering and hardware roles →](lists/engineering-and-hardware.md)**
+**[See all 611 engineering and hardware roles →](lists/engineering-and-hardware.md)**
 
 | Company | Role | Level | Location | Post says | Age |
 |---|---|---|---|---|---:|
@@ -342,10 +342,10 @@ Newest 50 of 617.
 | [Graphcore](https://job-boards.greenhouse.io/graphcore) | [Principal Silicon Logical Design Engineer](https://job-boards.greenhouse.io/graphcore/jobs/8990223002) | Senior | Bristol, UK; Cambridge, UK +2 |  | 14d |
 | [Graphcore](https://job-boards.greenhouse.io/graphcore) | [Senior Silicon Logical Design Engineer](https://job-boards.greenhouse.io/graphcore/jobs/8990219002) | Senior | Bristol, UK; Cambridge, UK +2 |  | 14d |
 | [Graphcore](https://job-boards.greenhouse.io/graphcore) | [Staff Silicon Logical Design Engineer](https://job-boards.greenhouse.io/graphcore/jobs/8990221002) | Senior | Bristol, UK; Cambridge, UK +2 |  | 14d |
-| [Databricks](https://job-boards.greenhouse.io/databricks) | [Sr. Manager, Field Engineering - CustomerLake](https://databricks.com/company/careers/open-positions/job?gh_jid=8979890002) | Senior | London, United Kingdom +1 |  | 14d |
-| [Databricks](https://job-boards.greenhouse.io/databricks) | [Sr. Manager, Field Engineering - CustomerLake](https://databricks.com/company/careers/open-positions/job?gh_jid=8990280002) | Senior | Remote - United Kingdom +1 |  | 14d |
 | [Databricks](https://job-boards.greenhouse.io/databricks) | [Sr. Manager, Field Engineering - CustomerLake](https://databricks.com/company/careers/open-positions/job?gh_jid=8990283002) | Senior | Remote - United Kingdom +1 |  | 14d |
+| [Databricks](https://job-boards.greenhouse.io/databricks) | [Sr. Manager, Field Engineering - CustomerLake](https://databricks.com/company/careers/open-positions/job?gh_jid=8979890002) | Senior | London, United Kingdom +1 |  | 14d |
 | [Databricks](https://job-boards.greenhouse.io/databricks) | [Sr. Manager, Field Engineering - CustomerLake](https://databricks.com/company/careers/open-positions/job?gh_jid=8990273002) | Senior | Remote - United Kingdom +1 |  | 14d |
+| [Databricks](https://job-boards.greenhouse.io/databricks) | [Sr. Manager, Field Engineering - CustomerLake](https://databricks.com/company/careers/open-positions/job?gh_jid=8990280002) | Senior | Remote - United Kingdom +1 |  | 14d |
 | [Sparta](https://jobs.ashbyhq.com/sparta-commodities) | [Design Engineer](https://jobs.ashbyhq.com/sparta-commodities/95843a3a-83a3-46ea-81c5-d86bd4bb3085) |  | London +1 |  | 15d |
 | [Neo4j](https://job-boards.greenhouse.io/neo4j) | [Senior SOC Engineer](https://boards.greenhouse.io/neo4j/jobs/4736779006?gh_jid=4736779006) | Senior | London +1 |  | 15d |
 | [Neo4j](https://job-boards.greenhouse.io/neo4j) | [Senior SOC Engineer](https://boards.greenhouse.io/neo4j/jobs/4736783006?gh_jid=4736783006) | Senior | London +1 |  | 15d |
@@ -364,14 +364,14 @@ Newest 50 of 617.
 | [Cloudflare](https://job-boards.greenhouse.io/cloudflare) | [Senior Certificate Authority Process Engineer](https://boards.greenhouse.io/cloudflare/jobs/8489170?gh_jid=8489170) | Senior | London, United Kingdom +2 |  | 16d |
 | [Cloudflare](https://job-boards.greenhouse.io/cloudflare) | [Senior Forward Deployed Engineer](https://boards.greenhouse.io/cloudflare/jobs/8476869?gh_jid=8476869) | Senior | London, United Kingdom +2 |  | 16d |
 
-**[See all 617 engineering and hardware roles →](lists/engineering-and-hardware.md)**
+**[See all 611 engineering and hardware roles →](lists/engineering-and-hardware.md)**
 
 <a id="product-and-design"></a>
 ## Product and design
 
-Newest 50 of 335.
+Newest 50 of 331.
 
-**[See all 335 product and design roles →](lists/product-and-design.md)**
+**[See all 331 product and design roles →](lists/product-and-design.md)**
 
 | Company | Role | Level | Location | Post says | Age |
 |---|---|---|---|---|---:|
@@ -426,14 +426,14 @@ Newest 50 of 335.
 | [Scandit](https://job-boards.greenhouse.io/scandit) | [Product & Sales Trainer - London](https://www.scandit.com/careers/job-description/?gh_jid=8467659) |  | London, United Kingdom +1 |  | 16d |
 | [AKQA](https://job-boards.greenhouse.io/akqa) | [Senior Industrial Designer - FTC 6 months](https://www.akqa.com/jobs/8487121/?gh_jid=8487121) | Senior | London +1 |  | 16d |
 
-**[See all 335 product and design roles →](lists/product-and-design.md)**
+**[See all 331 product and design roles →](lists/product-and-design.md)**
 
 <a id="finance-legal-and-people"></a>
 ## Finance, legal and people
 
-Newest 50 of 532.
+Newest 50 of 528.
 
-**[See all 532 finance, legal and people roles →](lists/finance-legal-and-people.md)**
+**[See all 528 finance, legal and people roles →](lists/finance-legal-and-people.md)**
 
 | Company | Role | Level | Location | Post says | Age |
 |---|---|---|---|---|---:|
@@ -473,7 +473,6 @@ Newest 50 of 532.
 | [Xero](https://jobs.ashbyhq.com/xero) | [Customer Experience Specialist - Accounting](https://jobs.ashbyhq.com/xero/8e73a94e-b1c1-49d0-ab11-f0f63e258634) |  | UK: Milton Keynes (100 Avebury) +1 |  | 13d |
 | [WPP Media](https://job-boards.greenhouse.io/wppmedia) | [Director, People Partnering, UK (12 Month FTC)](https://job-boards.greenhouse.io/wppmedia/jobs/5507495008) | Senior | London, United Kingdom +1 |  | 13d |
 | [Ultralytics](https://jobs.ashbyhq.com/ultralytics) | [Talent Acquisition Partner](https://jobs.ashbyhq.com/ultralytics/8ba67280-6e1a-4a8f-bd0b-e1abc58db84b) | Senior | London +1 |  | 13d |
-| [Odyssey](https://jobs.ashbyhq.com/odysseyml) | [People Generalist, UK & EU](https://jobs.ashbyhq.com/odysseyml/39a916b7-8794-4a5d-9e77-76e762202761) |  | London +1 |  | 13d |
 | [IRIS](https://jobs.ashbyhq.com/irissoftwaregroup) | [Director, Commercial Finance](https://jobs.ashbyhq.com/irissoftwaregroup/eadd26fe-9b9f-4593-b077-d7125b715ead) | Senior | United Kingdom +1 |  | 13d |
 | [Anduril Industries](https://job-boards.greenhouse.io/andurilindustries) | [Financial Accountant](https://boards.greenhouse.io/andurilindustries/jobs/5330587007?gh_jid=5330587007) |  | Sydney, New South Wales, Australia |  | 13d |
 | [Anduril Industries](https://job-boards.greenhouse.io/andurilindustries) | [Associate People Business Partner](https://boards.greenhouse.io/andurilindustries/jobs/5327739007?gh_jid=5327739007) | Senior | Sydney, New South Wales, Australia |  | 14d |
@@ -487,15 +486,16 @@ Newest 50 of 532.
 | [Airwallex](https://jobs.ashbyhq.com/airwallex) | [Senior Manager, Financial Crime Compliance, Suspicious Activity Reporting](https://jobs.ashbyhq.com/airwallex/ea49dbd2-b9ef-490d-9fc6-b85776387ffb) | Senior | UK - Birmingham +1 |  | 15d |
 | [Oviva](https://jobs.ashbyhq.com/oviva) | [Senior Finance Systems Accountant](https://jobs.ashbyhq.com/oviva/0e5e294a-330b-4e02-9852-971272aa5458) | Senior | Remote UK +2 |  | 16d |
 | [Lupa Pets](https://jobs.ashbyhq.com/lupapets) | [Talent Partner (GTM)](https://jobs.ashbyhq.com/lupapets/b057c7d7-eb8b-4b8c-b982-674fa17c5972) | Senior | London +1 |  | 16d |
+| [Lupa Pets](https://jobs.ashbyhq.com/lupapets) | [Talent Partner (Tech)](https://jobs.ashbyhq.com/lupapets/8976ca3c-d96b-4384-adda-b2b1c06a1780) | Senior | London +1 |  | 16d |
 
-**[See all 532 finance, legal and people roles →](lists/finance-legal-and-people.md)**
+**[See all 528 finance, legal and people roles →](lists/finance-legal-and-people.md)**
 
 <a id="sales-and-customer"></a>
 ## Sales and customer success
 
-Newest 50 of 998.
+Newest 50 of 977.
 
-**[See all 998 sales and customer success roles →](lists/sales-and-customer.md)**
+**[See all 977 sales and customer success roles →](lists/sales-and-customer.md)**
 
 | Company | Role | Level | Location | Post says | Age |
 |---|---|---|---|---|---:|
@@ -550,14 +550,14 @@ Newest 50 of 998.
 | [WPP Media](https://job-boards.greenhouse.io/wppmedia) | [Associate Director, Search - Paid, Global Client Solutions](https://job-boards.greenhouse.io/wppmedia/jobs/5514897008) | Senior | London, United Kingdom +1 |  | 10d |
 | [WPP Media](https://job-boards.greenhouse.io/wppmedia) | [Director, Performance, Global Client Solutions](https://job-boards.greenhouse.io/wppmedia/jobs/5513484008) | Senior | London, United Kingdom +1 |  | 10d |
 
-**[See all 998 sales and customer success roles →](lists/sales-and-customer.md)**
+**[See all 977 sales and customer success roles →](lists/sales-and-customer.md)**
 
 <a id="marketing-and-communications"></a>
 ## Marketing and communications
 
-Newest 50 of 220.
+Newest 50 of 216.
 
-**[See all 220 marketing and communications roles →](lists/marketing-and-communications.md)**
+**[See all 216 marketing and communications roles →](lists/marketing-and-communications.md)**
 
 | Company | Role | Level | Location | Post says | Age |
 |---|---|---|---|---|---:|
@@ -576,9 +576,6 @@ Newest 50 of 220.
 | [Kraken](https://jobs.ashbyhq.com/kraken.com) | [Performance Marketing Manager](https://jobs.ashbyhq.com/kraken.com/f1c78f81-b125-4c76-bc53-6ee828806d2f) | Senior | United Kingdom +4 |  | 10d |
 | [iwoca](https://jobs.ashbyhq.com/iwoca.co.uk) | [Acquisition Marketing Manager, iwocaPay](https://jobs.ashbyhq.com/iwoca.co.uk/68d8ef5f-308d-4f41-b13d-df161af34401) | Senior | London +1 |  | 10d |
 | [Appian Corporation](https://job-boards.greenhouse.io/appian) | [Director, Field Marketing](https://job-boards.greenhouse.io/appian/jobs/8505981) | Senior | London, United Kingdom +1 |  | 10d |
-| [Ramp](https://jobs.ashbyhq.com/ramp) | [Paid Growth Lead, International](https://jobs.ashbyhq.com/ramp/a6f959cb-1076-40d5-bfd1-7293cc77826b) | Senior | London, UK +1 |  | 12d |
-| [Ramp](https://jobs.ashbyhq.com/ramp) | [Organic Growth Lead, International](https://jobs.ashbyhq.com/ramp/085e48b9-793b-4d35-840f-bd3f36640648) | Senior | London, UK +1 |  | 12d |
-| [Ramp](https://jobs.ashbyhq.com/ramp) | [Field and Events Marketing Manager, UK](https://jobs.ashbyhq.com/ramp/e963a548-bf8f-4788-8a5f-25f25926def1) | Senior | London, UK +1 |  | 12d |
 | [TRM Labs](https://jobs.ashbyhq.com/trm-labs) | [Content Marketing Lead, Insights](https://jobs.ashbyhq.com/trm-labs/f2300b8e-f935-447c-94f1-eb578e077f17) | Senior | London, United Kingdom +1 |  | 13d |
 | [Supercell](https://jobs.ashbyhq.com/supercell) | [Games and Brand Communications Lead](https://jobs.ashbyhq.com/supercell/1c784550-6c75-446d-b9d2-427a6ac54750) | Senior | London +2 |  | 13d |
 | [Sigma Computing](https://job-boards.greenhouse.io/sigmacomputing) | [Marketing Manager, EMEA](https://job-boards.greenhouse.io/sigmacomputing/jobs/8238350003) | Senior | London,UK +1 |  | 13d |
@@ -611,15 +608,18 @@ Newest 50 of 220.
 | [Databricks](https://job-boards.greenhouse.io/databricks) | [Senior Marketing Campaigns Manager, Digital Natives & Startups (DNB) – EMEA](https://databricks.com/company/careers/open-positions/job?gh_jid=8972943002) | Senior | London, United Kingdom |  | 21d |
 | [Anthropic](https://job-boards.greenhouse.io/anthropic) | [EMEA Communications Associate](https://job-boards.greenhouse.io/anthropic/jobs/5506393008) | Junior/grad | London, UK +1 |  | 21d |
 | [Anthropic](https://job-boards.greenhouse.io/anthropic) | [UK & Nordics Communications Lead](https://job-boards.greenhouse.io/anthropic/jobs/5506389008) | Senior | London, UK +1 |  | 21d |
+| [WPP Media](https://job-boards.greenhouse.io/wppmedia) | [Digital PR Senior Associate, Search, UK](https://job-boards.greenhouse.io/wppmedia/jobs/5506216008) | Senior | Manchester, United Kingdom +1 |  | 22d |
+| [Merge Money Ltd.](https://jobs.ashbyhq.com/mergemoney) | [Marketing Associate](https://jobs.ashbyhq.com/mergemoney/f4aeaef4-b675-4cfc-a460-ce5e74beff10) | Junior/grad | London +1 |  | 22d |
+| [Merge Money Ltd.](https://jobs.ashbyhq.com/mergemoney) | [Research and Content Marketing](https://jobs.ashbyhq.com/mergemoney/541dfb77-aaca-4e5f-bba6-d79925acd607) |  | London +1 |  | 22d |
 
-**[See all 220 marketing and communications roles →](lists/marketing-and-communications.md)**
+**[See all 216 marketing and communications roles →](lists/marketing-and-communications.md)**
 
 <a id="operations-and-other"></a>
 ## Operations and other
 
-Newest 50 of 2,889.
+Newest 50 of 2,870.
 
-**[See all 2,889 operations and other roles →](lists/operations-and-other.md)**
+**[See all 2,870 operations and other roles →](lists/operations-and-other.md)**
 
 | Company | Role | Level | Location | Post says | Age |
 |---|---|---|---|---|---:|
@@ -656,15 +656,15 @@ Newest 50 of 2,889.
 | [Axle Energy](https://jobs.ashbyhq.com/axle-careers) | [Founders Associate](https://jobs.ashbyhq.com/axle-careers/534f7a2c-509a-410d-88ba-dbc737bdb728) | Junior/grad | London +1 |  | 8d |
 | [Axle Energy](https://jobs.ashbyhq.com/axle-careers) | [Biz Ops](https://jobs.ashbyhq.com/axle-careers/c57ac676-73c4-46a1-a965-5c0792132247) |  | London +1 |  | 8d |
 | [VaynerMedia LLC](https://job-boards.greenhouse.io/vaynermedia) | [Senior Project Manager - New Biz](https://vaynermedia.com/careers?gh_jid=8508883) | Senior | UK- London, England +1 |  | 9d |
-| [Valtech](https://job-boards.greenhouse.io/valtech) | [Delivery Director](https://job-boards.eu.greenhouse.io/valtech/jobs/5087324101) | Senior | Manchester +1 |  | 9d |
 | [Valtech](https://job-boards.greenhouse.io/valtech) | [Delivery Director](https://job-boards.eu.greenhouse.io/valtech/jobs/5087222101) | Senior | London +1 |  | 9d |
+| [Valtech](https://job-boards.greenhouse.io/valtech) | [Delivery Director](https://job-boards.eu.greenhouse.io/valtech/jobs/5087324101) | Senior | Manchester +1 |  | 9d |
 | [Sigma Computing](https://job-boards.greenhouse.io/sigmacomputing) | [Senior Partner Alliance Manager](https://job-boards.greenhouse.io/sigmacomputing/jobs/8241645003) | Senior | London, UK +1 |  | 9d |
 | [SharkNinja](https://job-boards.greenhouse.io/sharkninjaoperatingllc) | [Vice President, Pureplay](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4730515006) | Senior | UK - London, Battersea Power Station +1 |  | 9d |
 | [Orennia](https://job-boards.greenhouse.io/orennia) | [Senior Associate, Transmission](https://boards.greenhouse.io/orennia/jobs/5518787008?gh_jid=5518787008) | Senior | London, England, United Kingdom +3 |  | 9d |
 | [Molton Brown](https://job-boards.greenhouse.io/moltonbrown) | [Retail Advisor](https://molton-brown.voyse.io/gh-job/4737955006?gh_jid=4737955006) |  | United Kingdom +1 |  | 9d |
-| [Molton Brown](https://job-boards.greenhouse.io/moltonbrown) | [Retail Advisor](https://molton-brown.voyse.io/gh-job/4737965006?gh_jid=4737965006) |  | United Kingdom +1 |  | 9d |
 | [Molton Brown](https://job-boards.greenhouse.io/moltonbrown) | [Retail Advisor](https://molton-brown.voyse.io/gh-job/4737957006?gh_jid=4737957006) |  | United Kingdom +1 |  | 9d |
 | [Molton Brown](https://job-boards.greenhouse.io/moltonbrown) | [Retail Advisor](https://molton-brown.voyse.io/gh-job/4737964006?gh_jid=4737964006) |  | United Kingdom +1 |  | 9d |
+| [Molton Brown](https://job-boards.greenhouse.io/moltonbrown) | [Retail Advisor](https://molton-brown.voyse.io/gh-job/4737965006?gh_jid=4737965006) |  | United Kingdom +1 |  | 9d |
 | [Molton Brown](https://job-boards.greenhouse.io/moltonbrown) | [Retail Assistant Store Manager](https://molton-brown.voyse.io/gh-job/4738157006?gh_jid=4738157006) | Senior | United Kingdom +1 |  | 9d |
 | [Molton Brown](https://job-boards.greenhouse.io/moltonbrown) | [Retail Supervisor](https://molton-brown.voyse.io/gh-job/4737961006?gh_jid=4737961006) |  | United Kingdom +1 |  | 9d |
 | [Funding Circle](https://jobs.ashbyhq.com/fundingcircle) | [Rev Ops & Enablement Manager - 12 month FTC](https://jobs.ashbyhq.com/fundingcircle/3103b7ba-a9fe-4f6a-b3df-0aea2999240b) | Senior | London +1 |  | 9d |
@@ -674,12 +674,12 @@ Newest 50 of 2,889.
 | [Attio](https://jobs.ashbyhq.com/attio) | [Executive Assistant](https://jobs.ashbyhq.com/attio/cb559703-db99-4a65-ae8b-40cc9159c938) |  | London +1 |  | 9d |
 | [Alumni Ventures](https://job-boards.greenhouse.io/alumniventures) | [Investment Operations Associate](https://job-boards.greenhouse.io/alumniventures/jobs/4556892009) | Junior/grad | Manchester, New Hampshire, United States |  | 9d |
 
-**[See all 2,889 operations and other roles →](lists/operations-and-other.md)**
+**[See all 2,870 operations and other roles →](lists/operations-and-other.md)**
 
 ## How it works
 
 1. A daily GitHub Action downloads the latest Worker and Temporary Worker register of licensed sponsors from GOV.UK.
-2. It matches the register's organisation names (ignoring Ltd, plc, UK and similar) to the 871 matching employers in [ats-job-boards](https://github.com/dougal-paw/ats-job-boards), an open directory of 8,000+ company job boards. Generic one-word names are skipped to avoid false matches.
+2. It matches the register's organisation names (ignoring Ltd, plc, UK and similar) to the 855 matching employers in [ats-job-boards](https://github.com/dougal-paw/ats-job-boards), an open directory of 8,000+ company job boards. Generic one-word names are skipped to avoid false matches.
 3. It reads each matched employer's public job board and keeps roles located in the UK. The "post says" column uses the same wording rules as [companies-that-sponsor-visas](https://github.com/dougal-paw/companies-that-sponsor-visas).
 
 It only covers employers whose job board is on Greenhouse, Ashby or Lever, so many sponsors (most of the NHS, councils, big banks on Workday) aren't here. A wrong match or a missing company? [Open an issue](../../issues).
