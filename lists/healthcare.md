@@ -132,8 +132,8 @@ Updated 2027-01-01. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [Prolific Academic Ltd](https://job-boards.greenhouse.io/prolificacademicltd) | [Pharmacy Technician - Research Participants - United Kingdom](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/5015935101) |  | Remote; United Kingdom +1 |  | 2mo |
 | [Prolific Academic Ltd](https://job-boards.greenhouse.io/prolificacademicltd) | [Social Worker - Research Participants - United Kingdom](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/5015924101) |  | Remote; United Kingdom +1 |  | 2mo |
 | [Pulse Healthcare](https://job-boards.greenhouse.io/pulse) | [Adult Acute Speech and Language Therapist](https://job-boards.greenhouse.io/pulse/jobs/8036577003) |  | London +1 |  | 2mo |
-| [Pulse Healthcare](https://job-boards.greenhouse.io/pulse) | [Adult Acute Speech and Language Therapist](https://job-boards.greenhouse.io/pulse/jobs/8036573003) |  | 222 Grays Inn Rd, London, WC1X 8HB +1 |  | 2mo |
 | [Pulse Healthcare](https://job-boards.greenhouse.io/pulse) | [Adult Acute Speech and Language Therapist](https://job-boards.greenhouse.io/pulse/jobs/8036572003) |  | London +1 |  | 2mo |
+| [Pulse Healthcare](https://job-boards.greenhouse.io/pulse) | [Adult Acute Speech and Language Therapist](https://job-boards.greenhouse.io/pulse/jobs/8036573003) |  | 222 Grays Inn Rd, London, WC1X 8HB +1 |  | 2mo |
 | [Pulse Healthcare](https://job-boards.greenhouse.io/pulse) | [Paediatric Community Speech and Language Therapist](https://job-boards.greenhouse.io/pulse/jobs/8036576003) |  | Birmingham +1 |  | 2mo |
 | [Pulse Healthcare](https://job-boards.greenhouse.io/pulse) | [Paediatric Neonates Speech and Language Therapist](https://job-boards.greenhouse.io/pulse/jobs/8036575003) |  | London +1 |  | 2mo |
 | [Pulse Healthcare](https://job-boards.greenhouse.io/pulse) | [Paediatric Neonates Speech and Language Therapist](https://job-boards.greenhouse.io/pulse/jobs/8036574003) |  | 222 Grays Inn Rd, London, WC1X 8HB +1 |  | 2mo |
@@ -247,8 +247,8 @@ Updated 2027-01-01. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [Pulse Healthcare](https://job-boards.greenhouse.io/pulse) | [Adult Community Speech and Language Therapist](https://job-boards.greenhouse.io/pulse/jobs/7805634003) |  | 222 Grays Inn Rd, London, WC1X 8HB +1 |  | 5mo |
 | [Pulse Healthcare](https://job-boards.greenhouse.io/pulse) | [CLINICAL RESEARCH PHYSICIAN](https://job-boards.greenhouse.io/pulse/jobs/7805663003) |  | Manchester +1 |  | 5mo |
 | [Neko Health](https://jobs.ashbyhq.com/neko-health) | [Lead Software Engineer - Medical OS](https://jobs.ashbyhq.com/neko-health/13504ac3-374c-4d59-bcec-5794113fe2e8) | Senior | London +2 |  | 5mo |
-| [Pulse Healthcare](https://job-boards.greenhouse.io/pulse) | [Adult Acute Speech and Language Therapist](https://job-boards.greenhouse.io/pulse/jobs/7804664003) |  | London +1 |  | 5mo |
 | [Pulse Healthcare](https://job-boards.greenhouse.io/pulse) | [Adult Acute Speech and Language Therapist](https://job-boards.greenhouse.io/pulse/jobs/7804635003) |  | London +1 |  | 5mo |
+| [Pulse Healthcare](https://job-boards.greenhouse.io/pulse) | [Adult Acute Speech and Language Therapist](https://job-boards.greenhouse.io/pulse/jobs/7804664003) |  | London +1 |  | 5mo |
 | [Pulse Healthcare](https://job-boards.greenhouse.io/pulse) | [Adult Neuro Rehab Speech and Language Therapist](https://job-boards.greenhouse.io/pulse/jobs/7804911003) |  | London +1 |  | 5mo |
 | [Pulse Healthcare](https://job-boards.greenhouse.io/pulse) | [Adult Head and Neck Speech and Language Therapist](https://job-boards.greenhouse.io/pulse/jobs/7801000003) | Senior | London +1 |  | 5mo |
 | [Pulse Healthcare](https://job-boards.greenhouse.io/pulse) | [Adult Head and Neck Speech and Language Therapist](https://job-boards.greenhouse.io/pulse/jobs/7800864003) | Senior | 222 Grays Inn Rd, London, WC1X 8HB +1 |  | 5mo |
@@ -314,8 +314,8 @@ Updated 2027-01-01. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [Pulse Healthcare](https://job-boards.greenhouse.io/pulse) | [Histology Biomedical Scientist - Norfolk](https://job-boards.greenhouse.io/pulse/jobs/7732250003) |  | 222 Grays Inn Rd, London, WC1X 8HB +1 |  | 7mo |
 | [Pulse Healthcare](https://job-boards.greenhouse.io/pulse) | [Adult Acute Speech and Language Therapist](https://job-boards.greenhouse.io/pulse/jobs/7728496003) |  | 222 Grays Inn Rd, London, WC1X 8HB +1 |  | 7mo |
 | [Pulse Healthcare](https://job-boards.greenhouse.io/pulse) | [Adult Acute Speech and Language Therapist](https://job-boards.greenhouse.io/pulse/jobs/7728426003) |  | 222 Grays Inn Rd, London, WC1X 8HB +1 |  | 7mo |
-| [Pulse Healthcare](https://job-boards.greenhouse.io/pulse) | [Adult Neuro Rehab Speech and Language Therapist](https://job-boards.greenhouse.io/pulse/jobs/7728399003) |  | 222 Grays Inn Rd, London, WC1X 8HB +1 |  | 7mo |
 | [Pulse Healthcare](https://job-boards.greenhouse.io/pulse) | [Adult Neuro Rehab Speech and Language Therapist](https://job-boards.greenhouse.io/pulse/jobs/7728441003) |  | 222 Grays Inn Rd, London, WC1X 8HB +1 |  | 7mo |
+| [Pulse Healthcare](https://job-boards.greenhouse.io/pulse) | [Adult Neuro Rehab Speech and Language Therapist](https://job-boards.greenhouse.io/pulse/jobs/7728399003) |  | 222 Grays Inn Rd, London, WC1X 8HB +1 |  | 7mo |
 | [Pulse Healthcare](https://job-boards.greenhouse.io/pulse) | [Locum Band 4 Pharmacy Technician - Central London](https://job-boards.greenhouse.io/pulse/jobs/7728155003) |  | London +1 |  | 7mo |
 | [Pulse Healthcare](https://job-boards.greenhouse.io/pulse) | [Paediatric ADOS Speech and Language Therapist](https://job-boards.greenhouse.io/pulse/jobs/7728372003) |  | London +1 |  | 7mo |
 | [Celonis](https://job-boards.greenhouse.io/celonis) | [Client Value Partner - Pharmaceuticals](https://job-boards.greenhouse.io/celonis/jobs/7725740003?gh_jid=7725740003) | Senior | London, United Kingdom |  | 7mo |
@@ -644,8 +644,8 @@ Updated 2027-01-01. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [Pulse Healthcare](https://job-boards.greenhouse.io/pulse) | [Band 6 - Respiratory Physiotherapist - Nottingham](https://job-boards.greenhouse.io/pulse/jobs/6598813003) |  | 222 Grays Inn Rd, London, WC1X 8HB +1 |  | 18mo |
 | [Pulse Healthcare](https://job-boards.greenhouse.io/pulse) | [Band 7 - Biomedical Scientist Biochemistry - Brighton](https://job-boards.greenhouse.io/pulse/jobs/6603916003) |  | 222 Grays Inn Rd, London, WC1X 8HB +1 |  | 18mo |
 | [Pulse Healthcare](https://job-boards.greenhouse.io/pulse) | [Band 7 - Biomedical Scientist Blood Transfusion - Brighton](https://job-boards.greenhouse.io/pulse/jobs/6603899003) |  | 222 Grays Inn Rd, London, WC1X 8HB +1 |  | 18mo |
-| [Pulse Healthcare](https://job-boards.greenhouse.io/pulse) | [Band 7 - Biomedical Scientist Haematology - Brighton](https://job-boards.greenhouse.io/pulse/jobs/6603848003) |  | 222 Grays Inn Rd, London, WC1X 8HB +1 |  | 18mo |
 | [Pulse Healthcare](https://job-boards.greenhouse.io/pulse) | [Band 7 - Biomedical Scientist Haematology - Brighton](https://job-boards.greenhouse.io/pulse/jobs/6602805003) |  | 222 Grays Inn Rd, London, WC1X 8HB +1 |  | 18mo |
+| [Pulse Healthcare](https://job-boards.greenhouse.io/pulse) | [Band 7 - Biomedical Scientist Haematology - Brighton](https://job-boards.greenhouse.io/pulse/jobs/6603848003) |  | 222 Grays Inn Rd, London, WC1X 8HB +1 |  | 18mo |
 | [Pulse Healthcare](https://job-boards.greenhouse.io/pulse) | [Band 7 - Physiotherapist - Orpington](https://job-boards.greenhouse.io/pulse/jobs/6600884003) |  | Orpington, Greater London +1 |  | 18mo |
 | [Pulse Healthcare](https://job-boards.greenhouse.io/pulse) | [Band 5 to 7 - Oncology Medical Secretary - London](https://job-boards.greenhouse.io/pulse/jobs/6593554003) |  | London, Greater London +1 |  | 18mo |
 | [Pulse Healthcare](https://job-boards.greenhouse.io/pulse) | [Band 6 - Respiratory Physiotherapist - Manchester](https://job-boards.greenhouse.io/pulse/jobs/6593321003) |  | Manchester +1 |  | 18mo |
@@ -862,8 +862,8 @@ Updated 2027-01-01. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [Pulse Healthcare](https://job-boards.greenhouse.io/pulse) | [Band 6 – MSK Outpatient Physiotherapist - Barts NHS Trust](https://job-boards.greenhouse.io/pulse/jobs/6350760003) |  | London +1 |  | 23mo |
 | [Pulse Healthcare](https://job-boards.greenhouse.io/pulse) | [Band 6–Physiotherapist- Barts NHS Trust](https://job-boards.greenhouse.io/pulse/jobs/6353625003) |  | London +1 |  | 23mo |
 | [Pulse Healthcare](https://job-boards.greenhouse.io/pulse) | [Band 6 – Physiotherapist - Barts NHS Trust](https://job-boards.greenhouse.io/pulse/jobs/6350529003) |  | London +1 |  | 23mo |
-| [Pulse Healthcare](https://job-boards.greenhouse.io/pulse) | [Band 6 – Physiotherapist- Barts NHS Trust](https://job-boards.greenhouse.io/pulse/jobs/6350508003) |  | London +1 |  | 23mo |
 | [Pulse Healthcare](https://job-boards.greenhouse.io/pulse) | [Band 6 – Physiotherapist- Barts NHS Trust](https://job-boards.greenhouse.io/pulse/jobs/6353874003) |  | London +1 |  | 23mo |
+| [Pulse Healthcare](https://job-boards.greenhouse.io/pulse) | [Band 6 – Physiotherapist- Barts NHS Trust](https://job-boards.greenhouse.io/pulse/jobs/6350508003) |  | London +1 |  | 23mo |
 | [Pulse Healthcare](https://job-boards.greenhouse.io/pulse) | [Band 6 –Physiotherapist- Barts NHS Trust](https://job-boards.greenhouse.io/pulse/jobs/6350924003) |  | London +1 |  | 23mo |
 | [Pulse Healthcare](https://job-boards.greenhouse.io/pulse) | [Band 6 – Stroke Physiotherapist - Barts NHS Trust](https://job-boards.greenhouse.io/pulse/jobs/6350829003) |  | London +1 |  | 23mo |
 | [Pulse Healthcare](https://job-boards.greenhouse.io/pulse) | [Band 6 – Trauma and Orthopaedics Physiotherapist - Barts NHS Trust](https://job-boards.greenhouse.io/pulse/jobs/6350638003) |  | London +1 |  | 23mo |

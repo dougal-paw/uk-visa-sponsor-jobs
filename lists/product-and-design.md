@@ -73,8 +73,8 @@ Updated 2027-01-01. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [Netcraft](https://job-boards.greenhouse.io/netcraft) | [Product Owner](https://job-boards.eu.greenhouse.io/netcraft/jobs/5057464101) |  | UK (London, Manchester, Bath) +1 |  | 29d |
 | [Carwow](https://jobs.ashbyhq.com/Carwow) | [Senior Product Manager (Dealer Experience)](https://jobs.ashbyhq.com/carwow/4ba54827-00be-449b-84d7-ddb62946ff86) | Senior | London +1 |  | 29d |
 | [iwoca](https://jobs.ashbyhq.com/iwoca.co.uk) | [Growth Product Manager - Customer Acquisition (German Speaking)](https://jobs.ashbyhq.com/iwoca.co.uk/4f6bb9d8-faf9-4107-bc6a-5cc418180e7c) | Senior | London +2 |  | 30d |
-| [Tripledot Studios](https://job-boards.greenhouse.io/tripledotstudios) | [Senior Technical Product Manager](https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5056412101) | Senior | London, England, United Kingdom +1 |  | 31d |
 | [Tripledot Studios](https://job-boards.greenhouse.io/tripledotstudios) | [Senior Technical Product Manager](https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5056386101) | Senior | London, England, United Kingdom +1 |  | 31d |
+| [Tripledot Studios](https://job-boards.greenhouse.io/tripledotstudios) | [Senior Technical Product Manager](https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5056412101) | Senior | London, England, United Kingdom +1 |  | 31d |
 | [The Trade Desk](https://job-boards.greenhouse.io/thetradedesk) | [Staff Product Manager, Incrementality & Experimentation](https://job-boards.greenhouse.io/thetradedesk/jobs/5313394007) | Senior | Denver; London; New York; San Francisco +3 |  | 31d |
 | [Supercell](https://jobs.ashbyhq.com/supercell) | [Product Manager, Trust & Safety](https://jobs.ashbyhq.com/supercell/919db28e-2f34-4981-8597-025ea6abe9d7) | Senior | London +2 |  | 31d |
 | [Quantexa](https://jobs.ashbyhq.com/quantexa) | [Product Director](https://jobs.ashbyhq.com/quantexa/8f840c89-7b19-4d21-a1f6-af87e37347de) | Senior | London +1 |  | 31d |
@@ -220,9 +220,9 @@ Updated 2027-01-01. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [Kwalee](https://jobs.eu.lever.co/kwalee) | [Senior Product Manager](https://jobs.eu.lever.co/kwalee/1cc1ad68-da51-4e7e-b5cd-3b67df289138) | Senior | Leamington Spa, England +1 |  | 3mo |
 | [Cloudflare](https://job-boards.greenhouse.io/cloudflare) | [Sr. Product Manager - Dashboards & Configuration (Integrity & Trust)](https://boards.greenhouse.io/cloudflare/jobs/8239323?gh_jid=8239323) | Senior | London, United Kingdom +2 |  | 3mo |
 | [Plentific](https://jobs.ashbyhq.com/plentific) | [Senior Product Manager](https://jobs.ashbyhq.com/plentific/1d6de46a-4dee-456e-a75a-1a6de2268edd) | Senior | London Office +1 |  | 3mo |
-| [Scopely](https://job-boards.greenhouse.io/scopely) | [Senior Product Manager (Roadmap) - Star Trek Fleet Command](https://job-boards.greenhouse.io/scopely/jobs/5435833008?gh_jid=5435833008) | Senior | London +1 |  | 3mo |
 | [Scopely](https://job-boards.greenhouse.io/scopely) | [Senior Product Manager (Roadmap) - Star Trek Fleet Command](https://job-boards.greenhouse.io/scopely/jobs/5428783008?gh_jid=5428783008) | Senior | GB - London, United Kingdom +1 |  | 3mo |
 | [Scopely](https://job-boards.greenhouse.io/scopely) | [Senior Product Manager (Roadmap) - Star Trek Fleet Command](https://job-boards.greenhouse.io/scopely/jobs/5435832008?gh_jid=5435832008) | Senior | London +1 |  | 3mo |
+| [Scopely](https://job-boards.greenhouse.io/scopely) | [Senior Product Manager (Roadmap) - Star Trek Fleet Command](https://job-boards.greenhouse.io/scopely/jobs/5435833008?gh_jid=5435833008) | Senior | London +1 |  | 3mo |
 | [Theodo](https://jobs.lever.co/theodo) | [Senior Product Designer](https://jobs.lever.co/theodo/1133404c-02ff-4e0b-92de-f88e7f7f79a6) | Senior | London +1 |  | 3mo |
 | [Metaview](https://jobs.ashbyhq.com/metaview) | [Member of Product Staff, Product Designer](https://jobs.ashbyhq.com/metaview/196fa91b-b547-45e8-ab3f-d42a4aa02337) | Senior | London +1 | ✅ sponsors | 3mo |
 | [Menlo Security](https://jobs.ashbyhq.com/menlosecurity) | [Senior Product Manager](https://jobs.ashbyhq.com/menlosecurity/4b767ad4-eb16-4436-be35-b2bb4ff67dc5) | Senior | EMEA - UK +1 |  | 3mo |
@@ -235,9 +235,9 @@ Updated 2027-01-01. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [Cato Networks](https://job-boards.greenhouse.io/catonetworks) | [GTM Product Marketing Manager EMEA](https://www.catonetworks.com/careers/careers-post/4967083101?gh_jid=4967083101) | Senior | Amsterdam, North Holland, Netherlands; F +1 |  | 3mo |
 | [Supercell](https://jobs.ashbyhq.com/supercell) | [Senior Match-3 Level Designer, New Game](https://jobs.ashbyhq.com/supercell/d0b5451c-4d57-4d4b-81da-7330c83f90e7) | Senior | London +1 |  | 3mo |
 | [Slingshot AI](https://jobs.ashbyhq.com/slingshotai) | [Product Psychologist](https://jobs.ashbyhq.com/SlingshotAI/657d1a1d-4b89-4e09-93af-25bdc959688b) |  | London +2 |  | 3mo |
+| [Nebius](https://job-boards.greenhouse.io/nebius) | [Senior Product Manager, Vertical Search](https://careers.nebius.com/?gh_jid=4970604101) | Senior | London, United Kingdom +2 |  | 3mo |
 | [Nebius](https://job-boards.greenhouse.io/nebius) | [Senior Product Manager, Vertical Search](https://careers.nebius.com/?gh_jid=4970709101) | Senior | London, United Kingdom +2 |  | 3mo |
 | [Nebius](https://job-boards.greenhouse.io/nebius) | [Senior Product Manager, Vertical Search](https://careers.nebius.com/?gh_jid=4970711101) | Senior | London, United Kingdom +2 |  | 3mo |
-| [Nebius](https://job-boards.greenhouse.io/nebius) | [Senior Product Manager, Vertical Search](https://careers.nebius.com/?gh_jid=4970604101) | Senior | London, United Kingdom +2 |  | 3mo |
 | [nCino, Inc.](https://job-boards.greenhouse.io/ncinoinc) | [Product Manager](https://job-boards.greenhouse.io/ncinoinc/jobs/4383629009) | Senior | UK - London - One Crown Place |  | 3mo |
 | [Scale AI](https://job-boards.greenhouse.io/scaleai) | [Senior Product Design Manager, Enterprise](https://job-boards.greenhouse.io/scaleai/jobs/4729620005) | Senior | London, UK +1 |  | 4mo |
 | [OpenTable](https://job-boards.greenhouse.io/opentable) | [Principal Product Designer - Diner Platform](https://job-boards.greenhouse.io/opentable/jobs/8737810002) | Senior | London, England, United Kingdom +1 |  | 4mo |

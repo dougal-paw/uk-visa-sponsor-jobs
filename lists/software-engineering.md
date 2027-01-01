@@ -52,8 +52,8 @@ Updated 2027-01-01. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [Cloudflare](https://job-boards.greenhouse.io/cloudflare) | [Data Scientist, Web Security](https://boards.greenhouse.io/cloudflare/jobs/8495455?gh_jid=8495455) |  | London, United Kingdom +4 |  | 14d |
 | [Cloudflare](https://job-boards.greenhouse.io/cloudflare) | [Software Engineer, Application Security](https://boards.greenhouse.io/cloudflare/jobs/8495452?gh_jid=8495452) |  | London, United Kingdom +4 |  | 14d |
 | [BTIG](https://job-boards.greenhouse.io/btig27) | [Technology, Software Developer - Artificial Intelligence](https://job-boards.greenhouse.io/btig27/jobs/8992961002) |  | London |  | 14d |
-| [Anaplan](https://job-boards.greenhouse.io/anaplan) | [Program Manager, Security](https://job-boards.greenhouse.io/anaplan/jobs/8984429002) | Senior | London, United Kingdom +1 |  | 14d |
 | [Anaplan](https://job-boards.greenhouse.io/anaplan) | [Program Manager, Security](https://job-boards.greenhouse.io/anaplan/jobs/8992581002) | Senior | Manchester, United Kingdom +1 |  | 14d |
+| [Anaplan](https://job-boards.greenhouse.io/anaplan) | [Program Manager, Security](https://job-boards.greenhouse.io/anaplan/jobs/8984429002) | Senior | London, United Kingdom +1 |  | 14d |
 | [Anaplan](https://job-boards.greenhouse.io/anaplan) | [Program Manager, Security](https://job-boards.greenhouse.io/anaplan/jobs/8992585002) | Senior | York, United Kingdom +1 |  | 14d |
 | [8th Light](https://job-boards.greenhouse.io/8thlightrebuild) | [Lead Software Engineer (Hybrid)](https://job-boards.greenhouse.io/8thlightrebuild/jobs/8238602003) | Senior | London, England, United Kingdom +5 |  | 14d |
 | [8th Light](https://job-boards.greenhouse.io/8thlightrebuild) | [Principal Software Engineer (Hybrid)](https://job-boards.greenhouse.io/8thlightrebuild/jobs/8238603003) | Senior | London, England, United Kingdom +5 |  | 14d |
@@ -82,10 +82,10 @@ Updated 2027-01-01. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [Matillion](https://jobs.lever.co/matillion) | [Application Security Engineer](https://jobs.lever.co/matillion/1e495d74-ed6f-45a1-ac90-71d0b484d931) |  | Manchester +1 |  | 18d |
 | [General Atlantic](https://job-boards.greenhouse.io/generalatlantic) | [Associate, Infrastructure Fund Finance](https://job-boards.greenhouse.io/generalatlantic/jobs/6292021004) | Junior/grad | London - More London |  | 18d |
 | [Epic Games](https://job-boards.greenhouse.io/epicgames) | [Développeur back-end sénior, plateforme de serveurs dédiés](https://epicgames.com/careers/jobs/6291841004?gh_jid=6291841004) |  | London, England, United Kingdom +1 |  | 18d |
-| [Epic Games](https://job-boards.greenhouse.io/epicgames) | [Senior Backend Engineer, Dedicated Server Platform](https://epicgames.com/careers/jobs/6291555004?gh_jid=6291555004) | Senior | London,England,United Kingdom +1 |  | 18d |
 | [Epic Games](https://job-boards.greenhouse.io/epicgames) | [Senior Backend Engineer, Dedicated Server Platform](https://epicgames.com/careers/jobs/6291589004?gh_jid=6291589004) | Senior | London, England, United Kingdom +1 |  | 18d |
-| [Epic Games](https://job-boards.greenhouse.io/epicgames) | [Senior Backend Programmer, Dedicated Server Platform](https://epicgames.com/careers/jobs/6291825004?gh_jid=6291825004) | Senior | London, England, United Kingdom +1 |  | 18d |
+| [Epic Games](https://job-boards.greenhouse.io/epicgames) | [Senior Backend Engineer, Dedicated Server Platform](https://epicgames.com/careers/jobs/6291555004?gh_jid=6291555004) | Senior | London,England,United Kingdom +1 |  | 18d |
 | [Epic Games](https://job-boards.greenhouse.io/epicgames) | [Senior Backend Programmer, Dedicated Server Platform](https://epicgames.com/careers/jobs/6291761004?gh_jid=6291761004) | Senior | London, England, United Kingdom +1 |  | 18d |
+| [Epic Games](https://job-boards.greenhouse.io/epicgames) | [Senior Backend Programmer, Dedicated Server Platform](https://epicgames.com/careers/jobs/6291825004?gh_jid=6291825004) | Senior | London, England, United Kingdom +1 |  | 18d |
 | [Cloudflare](https://job-boards.greenhouse.io/cloudflare) | [Senior Solutions Architect, Cloudflare Developer Platform](https://boards.greenhouse.io/cloudflare/jobs/8485412?gh_jid=8485412) | Senior | London, United Kingdom +5 |  | 18d |
 | [Ping Identity](https://job-boards.greenhouse.io/pingidentity) | [Site Reliability Engineer](https://job-boards.greenhouse.io/pingidentity/jobs/8975015002) |  | UK - Remote +1 |  | 19d |
 | [Nebius](https://job-boards.greenhouse.io/nebius) | [Senior Software Developer: Inference Infrastructure (Token Factory)](https://careers.nebius.com/?gh_jid=5076691101) | Senior | Amsterdam, Netherlands; Berlin, Germany; +7 |  | 21d |
@@ -221,9 +221,9 @@ Updated 2027-01-01. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [Flatiron Health](https://job-boards.greenhouse.io/flatironhealth) | [Staff Software Engineering Manager](https://flatiron.com/careers/open-positions/job?gh_jid=8304817) | Senior | London office +1 |  | 44d |
 | [Elwood Technologies](https://job-boards.greenhouse.io/elwoodtechnologies) | [Software Engineer - RUST (London based)](https://job-boards.greenhouse.io/elwoodtechnologies/jobs/6264915004) |  | London, UK +1 |  | 44d |
 | [Cloudflare](https://job-boards.greenhouse.io/cloudflare) | [Senior Systems Engineer, Workers Authoring & Testing; Frameworks](https://boards.greenhouse.io/cloudflare/jobs/8386684?gh_jid=8386684) | Senior | London, United Kingdom +4 |  | 44d |
+| [Affirm](https://job-boards.greenhouse.io/affirm) | [Software Engineer II, Backend](https://job-boards.greenhouse.io/affirm/jobs/8197317003) |  | Remote UK +2 | ✅ sponsors | 44d |
 | [Affirm](https://job-boards.greenhouse.io/affirm) | [Software Engineer II, Backend](https://job-boards.greenhouse.io/affirm/jobs/8197315003) |  | Remote UK +2 |  | 44d |
 | [Affirm](https://job-boards.greenhouse.io/affirm) | [Software Engineer II, Backend](https://job-boards.greenhouse.io/affirm/jobs/8201566003) |  | Remote UK +2 |  | 44d |
-| [Affirm](https://job-boards.greenhouse.io/affirm) | [Software Engineer II, Backend](https://job-boards.greenhouse.io/affirm/jobs/8197317003) |  | Remote UK +2 | ✅ sponsors | 44d |
 | [Quantinuum](https://jobs.eu.lever.co/quantinuum) | [Software R&D Manager - 1113](https://jobs.eu.lever.co/quantinuum/a32b1429-1520-40d6-bfd5-23a521e3a00f) | Senior | UK Cambridge +1 |  | 45d |
 | [Nebius](https://job-boards.greenhouse.io/nebius) | [Senior Site Reliability Engineer (Data Platform)](https://careers.nebius.com/?gh_jid=5040676101) | Senior | Amsterdam, Netherlands; Berlin, Germany; +5 |  | 45d |
 | [Multiverse](https://jobs.ashbyhq.com/multiverse) | [AI Engineer (Security/Infrastructure)](https://jobs.ashbyhq.com/multiverse/d35abad8-d55e-49ed-9a66-a3608d20f76a) |  | London +1 |  | 45d |
@@ -246,8 +246,8 @@ Updated 2027-01-01. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [Nexcade AI](https://jobs.ashbyhq.com/nexcade) | [AI Platform Engineer](https://jobs.ashbyhq.com/Nexcade/3495bf9f-088f-4968-ac1d-ad1975a53b76) |  | London +1 |  | 50d |
 | [Massive Rocket](https://jobs.lever.co/massive-rocket) | [Software Development Engineer in Test (SDET)](https://jobs.lever.co/massive-rocket/6c13223b-504b-463f-b573-100ee3ccbeb1) |  | Anywhere in UK +1 |  | 50d |
 | [KnowBe4](https://job-boards.greenhouse.io/knowbe4) | [Site Reliability Engineer (Remote)(Located in the United Kingdom)](https://job-boards.greenhouse.io/knowbe4/jobs/8939743002) |  | England, United Kingdom +1 |  | 50d |
-| [Affirm](https://job-boards.greenhouse.io/affirm) | [Senior Software Engineer, Fullstack (International Accelerator)](https://job-boards.greenhouse.io/affirm/jobs/8200178003) | Senior | Remote UK +2 | ✅ sponsors | 50d |
 | [Affirm](https://job-boards.greenhouse.io/affirm) | [Senior Software Engineer, Fullstack (International Accelerator)](https://job-boards.greenhouse.io/affirm/jobs/8200180003) | Senior | Remote UK +2 |  | 50d |
+| [Affirm](https://job-boards.greenhouse.io/affirm) | [Senior Software Engineer, Fullstack (International Accelerator)](https://job-boards.greenhouse.io/affirm/jobs/8200178003) | Senior | Remote UK +2 | ✅ sponsors | 50d |
 | [9fin](https://jobs.ashbyhq.com/9fin) | [Senior Product Manager (Platform & Developer Experience)](https://jobs.ashbyhq.com/9fin/9b631c55-3d7d-4848-9eff-04f5edf2e41c) | Senior | London +1 |  | 51d |
 | [Mark43](https://job-boards.greenhouse.io/mark43) | [Senior Software Engineer - Universal Search](https://mark43.com/list-job/8360197?gh_jid=8360197) | Senior | Manchester +1 |  | 52d |
 | [Mark43](https://job-boards.greenhouse.io/mark43) | [Software Engineer - Universal Search](https://mark43.com/list-job/8360326?gh_jid=8360326) |  | Manchester +1 |  | 52d |
@@ -256,8 +256,8 @@ Updated 2027-01-01. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [Cohere](https://jobs.ashbyhq.com/cohere) | [Adoption Specialist - Infrastructure & Agentic](https://jobs.ashbyhq.com/cohere/dc881634-ca66-46e5-90ff-43ad83080de2) |  | London +7 |  | 53d |
 | [Scopely](https://job-boards.greenhouse.io/scopely) | [QA Director](https://job-boards.greenhouse.io/scopely/jobs/5473232008?gh_jid=5473232008) | Senior | GB - Dundee, United Kingdom +1 |  | 56d |
 | [Isomorphic Labs](https://job-boards.greenhouse.io/isomorphiclabs) | [Software Engineer (Scheduler), London](https://job-boards.greenhouse.io/isomorphiclabs/jobs/6107782004) |  | London +1 |  | 56d |
-| [Flo Health](https://job-boards.greenhouse.io/flohealth) | [Security Architect](https://job-boards.greenhouse.io/flohealth/jobs/8012871003) | Senior | London, England, United Kingdom +1 |  | 56d |
 | [Flo Health](https://job-boards.greenhouse.io/flohealth) | [Security Architect](https://job-boards.greenhouse.io/flohealth/jobs/8012870003) | Senior | London +1 |  | 56d |
+| [Flo Health](https://job-boards.greenhouse.io/flohealth) | [Security Architect](https://job-boards.greenhouse.io/flohealth/jobs/8012871003) | Senior | London, England, United Kingdom +1 |  | 56d |
 | [Cohere](https://jobs.ashbyhq.com/cohere) | [Software Engineer, ML Ops](https://jobs.ashbyhq.com/cohere/2a9a9b65-4f1b-4387-aa7f-d58c78e738c4) |  | London +3 |  | 56d |
 | [Ashby](https://jobs.ashbyhq.com/ashby) | [Head of Platform & Infrastructure Engineering](https://jobs.ashbyhq.com/Ashby/5d4863d7-e1d9-4f4e-aed4-79d558185ac9) | Senior | United Kingdom +11 |  | 56d |
 | [Synthesia](https://jobs.ashbyhq.com/synthesia) | [Senior Frontend Engineer, Marketing Website](https://jobs.ashbyhq.com/synthesia/78656c70-f0c9-44d2-83d4-f18ad4fb593f) | Senior | London +1 |  | 57d |
@@ -270,12 +270,12 @@ Updated 2027-01-01. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [Cloudflare](https://job-boards.greenhouse.io/cloudflare) | [Senior Software Engineer - ZTC](https://boards.greenhouse.io/cloudflare/jobs/8346149?gh_jid=8346149) | Senior | London, United Kingdom +3 |  | 57d |
 | [CircuitHub](https://jobs.ashbyhq.com/circuithub) | [Software Engineer, Operations Research](https://jobs.ashbyhq.com/circuithub/05338831-de2e-4844-ae19-c57de2c91672) |  | London, UK +2 |  | 57d |
 | [Wayve](https://jobs.ashbyhq.com/wayve) | [Embedded Automotive Platforms, Staff Software Engineer](https://jobs.ashbyhq.com/wayve/dab3cb03-8c28-47c7-9a14-89b6f0bf1036) | Senior | London, United Kingdom +1 |  | 58d |
-| [Roku](https://job-boards.greenhouse.io/roku) | [Software Engineering Internship Program (Summer 2027)](https://www.weareroku.com/jobs/8345967?gh_jid=8345967) | Junior/grad | Manchester, United Kingdom +1 |  | 58d |
 | [Roku](https://job-boards.greenhouse.io/roku) | [Software Engineering Internship Program (Summer 2027)](https://www.weareroku.com/jobs/8345963?gh_jid=8345963) | Junior/grad | Cambridge, United Kingdom +1 |  | 58d |
+| [Roku](https://job-boards.greenhouse.io/roku) | [Software Engineering Internship Program (Summer 2027)](https://www.weareroku.com/jobs/8345967?gh_jid=8345967) | Junior/grad | Manchester, United Kingdom +1 |  | 58d |
 | [Quantinuum](https://jobs.eu.lever.co/quantinuum) | [Advanced Compiler Engineer - Quantum Software - 1044](https://jobs.eu.lever.co/quantinuum/43102ff8-2cb9-44f3-8dc9-9dc4463a8830) |  | UK Cambridge +1 |  | 58d |
 | [PubNub](https://job-boards.greenhouse.io/pubnub) | [Developer Content Marketing Manager](https://www.pubnub.com/company/careers/?gh_jid=8326747) | Senior | London, England, United Kingdom +2 |  | 58d |
-| [Neo4j](https://job-boards.greenhouse.io/neo4j) | [Software Engineer – Database Kernel](https://boards.greenhouse.io/neo4j/jobs/4727060006?gh_jid=4727060006) |  | London +1 |  | 58d |
 | [Neo4j](https://job-boards.greenhouse.io/neo4j) | [Software Engineer – Database Kernel](https://boards.greenhouse.io/neo4j/jobs/4727062006?gh_jid=4727062006) |  | London +1 |  | 58d |
+| [Neo4j](https://job-boards.greenhouse.io/neo4j) | [Software Engineer – Database Kernel](https://boards.greenhouse.io/neo4j/jobs/4727060006?gh_jid=4727060006) |  | London +1 |  | 58d |
 | [Airwallex](https://jobs.ashbyhq.com/airwallex) | [Senior Fullstack Engineer, Scale](https://jobs.ashbyhq.com/airwallex/3a6145b5-b452-4ecb-b6ee-807ad3775f30) | Senior | UK - London +1 |  | 58d |
 | [StepStone Group](https://job-boards.greenhouse.io/stepstone) | [Analyst / Associate - Infrastructure Private Equity / Responsible Investment](https://www.stepstonegroup.com/current-opportunities/?gh_jid=8349230) | Junior/grad | London +1 |  | 59d |
 | [Seon](https://jobs.ashbyhq.com/seon) | [Senior Security Engineer](https://jobs.ashbyhq.com/seon/0c9017dd-8e0c-4d78-8784-61dbea2ca742) | Senior | UK - Remote +2 |  | 59d |
@@ -352,9 +352,9 @@ Updated 2027-01-01. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [Point72](https://job-boards.greenhouse.io/point72) | [Quantitative Developer](https://boards.greenhouse.io/point72/jobs/8875666002?gh_jid=8875666002) |  | United Kingdom +1 |  | 2mo |
 | [Nebius](https://job-boards.greenhouse.io/nebius) | [Senior Software Engineer (Agentic Search) - Web Access Engineer](https://careers.nebius.com/?gh_jid=5008738101) | Senior | United Kingdom +7 |  | 2mo |
 | [Nebius](https://job-boards.greenhouse.io/nebius) | [Senior Software Engineer (Agentic Search) - Web Access Engineer](https://careers.nebius.com/?gh_jid=5008563101) | Senior | Amsterdam, Netherlands; Israel; London,  +7 |  | 2mo |
+| [Nebius](https://job-boards.greenhouse.io/nebius) | [Staff Software Engineer (Agentic Search) - Crawler](https://careers.nebius.com/?gh_jid=5008374101) | Senior | London, United Kingdom +4 |  | 2mo |
 | [Nebius](https://job-boards.greenhouse.io/nebius) | [Staff Software Engineer (Agentic Search) - Crawler](https://careers.nebius.com/?gh_jid=5008404101) | Senior | London, United Kingdom +5 |  | 2mo |
 | [Nebius](https://job-boards.greenhouse.io/nebius) | [Staff Software Engineer (Agentic Search) - Crawler](https://careers.nebius.com/?gh_jid=5008402101) | Senior | London, United Kingdom +4 |  | 2mo |
-| [Nebius](https://job-boards.greenhouse.io/nebius) | [Staff Software Engineer (Agentic Search) - Crawler](https://careers.nebius.com/?gh_jid=5008374101) | Senior | London, United Kingdom +4 |  | 2mo |
 | [Nebius](https://job-boards.greenhouse.io/nebius) | [Staff Software Engineer (Agentic Search) - Runtime](https://careers.nebius.com/?gh_jid=5008367101) | Senior | London, United Kingdom +5 |  | 2mo |
 | [Nebius](https://job-boards.greenhouse.io/nebius) | [Staff Software Engineer (Agentic Search) - Runtime](https://careers.nebius.com/?gh_jid=5008348101) | Senior | London, United Kingdom +4 |  | 2mo |
 | [Nebius](https://job-boards.greenhouse.io/nebius) | [Staff Software Engineer (Agentic Search) - Runtime](https://careers.nebius.com/?gh_jid=5008351101) | Senior | London, United Kingdom +4 |  | 2mo |
@@ -362,8 +362,8 @@ Updated 2027-01-01. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [CircleCI](https://job-boards.greenhouse.io/circleci) | [Senior Software Engineer, Query](http://www.circleci.com/careers/jobs/8881777002/?gh_jid=8881777002) | Senior | Canada (Remote), United States (Remote), +2 |  | 2mo |
 | [Airbnb](https://job-boards.greenhouse.io/airbnb) | [Staff Software Engineer - Hosting Services](https://careers.airbnb.com/positions/8281533?gh_jid=8281533) | Senior | London, United Kingdom |  | 2mo |
 | [Teya](https://jobs.ashbyhq.com/teya) | [Principal Security Engineer (AppSec)](https://jobs.ashbyhq.com/teya/32875f6a-25a4-48c1-94fc-476963a341e3) | Senior | London +1 |  | 2mo |
-| [Neo4j](https://job-boards.greenhouse.io/neo4j) | [Software Engineer - Cypher Planner](https://boards.greenhouse.io/neo4j/jobs/4722190006?gh_jid=4722190006) |  | London +1 |  | 2mo |
 | [Neo4j](https://job-boards.greenhouse.io/neo4j) | [Software Engineer - Cypher Planner](https://boards.greenhouse.io/neo4j/jobs/4722193006?gh_jid=4722193006) |  | London +1 |  | 2mo |
+| [Neo4j](https://job-boards.greenhouse.io/neo4j) | [Software Engineer - Cypher Planner](https://boards.greenhouse.io/neo4j/jobs/4722190006?gh_jid=4722190006) |  | London +1 |  | 2mo |
 | [Anduril Industries](https://job-boards.greenhouse.io/andurilindustries) | [Senior Software Product Manager](https://boards.greenhouse.io/andurilindustries/jobs/5267096007?gh_jid=5267096007) | Senior | Sydney, New South Wales, Australia |  | 2mo |
 | [Wayve](https://jobs.ashbyhq.com/wayve) | [Staff Software Engineer, Storage Platform](https://jobs.ashbyhq.com/wayve/642db9f1-51b1-4e14-84f5-e0690f88deaa) | Senior | London, United Kingdom +1 |  | 2mo |
 | [Wayve](https://jobs.ashbyhq.com/wayve) | [Staff Software Engineer, AI Libraries](https://jobs.ashbyhq.com/wayve/000a7973-cec6-401c-818a-06781f1f6644) | Senior | London, United Kingdom +1 |  | 2mo |
@@ -381,8 +381,8 @@ Updated 2027-01-01. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [NaturalMotion](https://job-boards.greenhouse.io/nmcareers) | [Server & Infrastructure Engineer - Unannounced Project](https://job-boards.greenhouse.io/nmcareers/jobs/6219176004) |  | London, UK +1 |  | 2mo |
 | [Braze](https://job-boards.greenhouse.io/braze) | [Senior Platform Software Engineer I](https://job-boards.greenhouse.io/braze/jobs/8246027) | Senior | London |  | 2mo |
 | [Zscaler](https://job-boards.greenhouse.io/zscaler) | [Regional Sales Director, Data Security - EMEA & APJ](https://job-boards.greenhouse.io/zscaler/jobs/5261047007) | Senior | Remote - Netherlands; Remote - UK +1 |  | 2mo |
-| [Wheely](https://job-boards.greenhouse.io/wheely) | [Senior Backend Engineer](https://boards.greenhouse.io/wheely/jobs/8016792003?gh_jid=8016792003) | Senior | London, England, United Kingdom +1 | ✅ sponsors | 2mo |
 | [Wheely](https://job-boards.greenhouse.io/wheely) | [Senior Backend Engineer](https://boards.greenhouse.io/wheely/jobs/8016802003?gh_jid=8016802003) | Senior | London, England, United Kingdom +1 | ✅ sponsors | 2mo |
+| [Wheely](https://job-boards.greenhouse.io/wheely) | [Senior Backend Engineer](https://boards.greenhouse.io/wheely/jobs/8016792003?gh_jid=8016792003) | Senior | London, England, United Kingdom +1 | ✅ sponsors | 2mo |
 | [Wayve](https://jobs.ashbyhq.com/wayve) | [Distinguished Software Architect](https://jobs.ashbyhq.com/wayve/9957c1f2-bb63-4b97-9ff8-a9201fb4148f) | Senior | London, United Kingdom +2 |  | 2mo |
 | [Kpler](https://jobs.lever.co/kpler) | [Backend Engineer](https://jobs.lever.co/kpler/187966a4-ec74-4e60-94ee-016ffdb95d11) |  | United Kingdom +1 |  | 2mo |
 | [Cloudflare](https://job-boards.greenhouse.io/cloudflare) | [Senior Software Engineer, Agentic Discovery](https://boards.greenhouse.io/cloudflare/jobs/8262000?gh_jid=8262000) | Senior | London, United Kingdom +1 |  | 2mo |
@@ -407,8 +407,8 @@ Updated 2027-01-01. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [Qube Research & Technologies](https://job-boards.greenhouse.io/quberesearchandtechnologies) | [Quantitative Developer/Modeller - Risk & PnL](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8857906002) |  | London +1 |  | 3mo |
 | [Qube Research & Technologies](https://job-boards.greenhouse.io/quberesearchandtechnologies) | [Senior Network Infrastructure Engineer](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8858505002) | Senior | London +1 |  | 3mo |
 | [Plentific](https://jobs.ashbyhq.com/plentific) | [Senior Frontend Engineer](https://jobs.ashbyhq.com/plentific/4b8e9337-02f8-4f9e-a35a-7e1d58b98412) | Senior | London Office +1 |  | 3mo |
-| [Pico](https://job-boards.greenhouse.io/picoquantitativetrading) | [Information Security Analyst](https://job-boards.greenhouse.io/picoquantitativetrading/jobs/4718124006) |  | Belfast +2 |  | 3mo |
 | [Pico](https://job-boards.greenhouse.io/picoquantitativetrading) | [Information Security Analyst](https://job-boards.greenhouse.io/picoquantitativetrading/jobs/4718122006) |  | Belfast +2 |  | 3mo |
+| [Pico](https://job-boards.greenhouse.io/picoquantitativetrading) | [Information Security Analyst](https://job-boards.greenhouse.io/picoquantitativetrading/jobs/4718124006) |  | Belfast +2 |  | 3mo |
 | [iwoca](https://jobs.ashbyhq.com/iwoca.co.uk) | [Backend Engineer - Acquisition Technology](https://jobs.ashbyhq.com/iwoca.co.uk/695abfea-1dd0-407f-b6a9-ebceee43ccb2) |  | London +1 |  | 3mo |
 | [Robinhood](https://job-boards.greenhouse.io/robinhood) | [Senior Software Engineer, Trust & Safety](https://boards.greenhouse.io/robinhood/jobs/8232853?t=gh_src=&gh_jid=8232853) | Senior | London, UK |  | 3mo |
 | [Plentific](https://jobs.ashbyhq.com/plentific) | [Senior Backend Engineer](https://jobs.ashbyhq.com/plentific/683f9a2e-9815-48f3-a7c5-af24d7df1c04) | Senior | London Office +1 |  | 3mo |
@@ -454,13 +454,13 @@ Updated 2027-01-01. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [Qube Research & Technologies](https://job-boards.greenhouse.io/quberesearchandtechnologies) | [2027 Internship – Security Engineer](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8777760002) | Junior/grad | London, Paris +3 |  | 3mo |
 | [Qube Research & Technologies](https://job-boards.greenhouse.io/quberesearchandtechnologies) | [2027 - Internship, Software Engineering and Quantitative Development](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8773084002) | Junior/grad | London, Paris, Wrocław, Zurich, Dubai, A +6 |  | 3mo |
 | [Point72](https://job-boards.greenhouse.io/point72) | [Quant Library Developer, Macro Technology](https://boards.greenhouse.io/point72/jobs/8782787002?gh_jid=8782787002) |  | England, United Kingdom +1 |  | 3mo |
-| [Nebius](https://job-boards.greenhouse.io/nebius) | [Senior Product Manager, Search Infrastructure](https://careers.nebius.com/?gh_jid=4970644101) | Senior | London, United Kingdom +2 |  | 3mo |
 | [Nebius](https://job-boards.greenhouse.io/nebius) | [Senior Product Manager, Search Infrastructure](https://careers.nebius.com/?gh_jid=4971191101) | Senior | London, United Kingdom +2 |  | 3mo |
+| [Nebius](https://job-boards.greenhouse.io/nebius) | [Senior Product Manager, Search Infrastructure](https://careers.nebius.com/?gh_jid=4970644101) | Senior | London, United Kingdom +2 |  | 3mo |
 | [Nebius](https://job-boards.greenhouse.io/nebius) | [Senior Product Manager, Search Infrastructure](https://careers.nebius.com/?gh_jid=4971190101) | Senior | London, United Kingdom +2 |  | 3mo |
 | [Preply](https://jobs.ashbyhq.com/preply) | [Senior II Full-Stack Engineer (back-end heavy)](https://jobs.ashbyhq.com/preply/6e2b63a7-9114-4ef4-9330-d38af6eb8c3d) | Senior | London +1 |  | 3mo |
 | [Neo4j](https://job-boards.greenhouse.io/neo4j) | [Software Engineer - Aura DevRel](https://boards.greenhouse.io/neo4j/jobs/4711510006?gh_jid=4711510006) |  | London +1 |  | 3mo |
-| [Neo4j](https://job-boards.greenhouse.io/neo4j) | [Software Engineer - Connectors](https://boards.greenhouse.io/neo4j/jobs/4711501006?gh_jid=4711501006) |  | London +1 |  | 3mo |
 | [Neo4j](https://job-boards.greenhouse.io/neo4j) | [Software Engineer - Connectors](https://boards.greenhouse.io/neo4j/jobs/4711499006?gh_jid=4711499006) |  | London +1 |  | 3mo |
+| [Neo4j](https://job-boards.greenhouse.io/neo4j) | [Software Engineer - Connectors](https://boards.greenhouse.io/neo4j/jobs/4711501006?gh_jid=4711501006) |  | London +1 |  | 3mo |
 | [JetBrains](https://job-boards.greenhouse.io/jetbrains) | [Staff Software Developer (IAM)](https://job-boards.eu.greenhouse.io/jetbrains/jobs/4963991101) | Senior | Amsterdam, Netherlands; Belgrade, Serbia +8 |  | 3mo |
 | [IRIS](https://jobs.ashbyhq.com/irissoftwaregroup) | [Senior Software Engineer - NWX Networx](https://jobs.ashbyhq.com/irissoftwaregroup/d0b4469b-806c-425d-a497-e170274eeb57) | Senior | IRIS Remote, UK |  | 3mo |
 | [SharkNinja](https://job-boards.greenhouse.io/sharkninjaoperatingllc) | [Senior Cloud Engineer](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4709143006) | Senior | UK - London, Battersea Power Station |  | 4mo |
@@ -547,9 +547,9 @@ Updated 2027-01-01. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [Affirm](https://job-boards.greenhouse.io/affirm) | [Analytics Lead, Full Stack](https://job-boards.greenhouse.io/affirm/jobs/7799329003) | Senior | Remote UK +1 |  | 5mo |
 | [Thought Machine](https://jobs.ashbyhq.com/thought-machine) | [Senior Software Engineer II](https://jobs.ashbyhq.com/thought-machine/d4e9fc69-e1e3-4881-a556-5496bcd59a80) | Senior | United Kingdom, London +1 |  | 5mo |
 | [SolveAI](https://jobs.ashbyhq.com/solve.ai) | [Software Engineer](https://jobs.ashbyhq.com/solve.ai/db9aa95b-d1cd-4d2f-80f9-6a13bc0ca87e) |  | London +1 |  | 5mo |
-| [Nebius](https://job-boards.greenhouse.io/nebius) | [Senior Backend Engineer](https://careers.nebius.com/?gh_jid=4930024101) | Senior | United Kingdom +6 |  | 5mo |
-| [Nebius](https://job-boards.greenhouse.io/nebius) | [Senior Backend Engineer](https://careers.nebius.com/?gh_jid=4930028101) | Senior | United Kingdom +7 |  | 5mo |
 | [Nebius](https://job-boards.greenhouse.io/nebius) | [Senior Backend Engineer](https://careers.nebius.com/?gh_jid=4930031101) | Senior | United Kingdom +6 |  | 5mo |
+| [Nebius](https://job-boards.greenhouse.io/nebius) | [Senior Backend Engineer](https://careers.nebius.com/?gh_jid=4930028101) | Senior | United Kingdom +7 |  | 5mo |
+| [Nebius](https://job-boards.greenhouse.io/nebius) | [Senior Backend Engineer](https://careers.nebius.com/?gh_jid=4930024101) | Senior | United Kingdom +6 |  | 5mo |
 | [Mark43](https://job-boards.greenhouse.io/mark43) | [AWS Cloud Security Engineer](https://mark43.com/list-job/8067570?gh_jid=8067570) |  | Manchester +1 |  | 5mo |
 | [Collabora](https://jobs.lever.co/collabora) | [Embedded Linux Consultant Engineer (Remote/Anywhere)](https://jobs.lever.co/collabora/1d10fee4-5504-4abb-a623-276c926aad03) |  | Remote +1 |  | 5mo |
 | [Affirm](https://job-boards.greenhouse.io/affirm) | [Senior Software Engineer, Backend (Identity International)](https://job-boards.greenhouse.io/affirm/jobs/7801371003) | Senior | Remote UK +2 |  | 5mo |
@@ -580,8 +580,8 @@ Updated 2027-01-01. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [Nebius](https://job-boards.greenhouse.io/nebius) | [Senior Backend Software Engineer (Observability)](https://careers.nebius.com/?gh_jid=4900852101) | Senior | United Kingdom +6 |  | 6mo |
 | [AlphaSense](https://job-boards.greenhouse.io/alphasense) | [Senior Staff Engineer, Android](https://job-boards.greenhouse.io/alphasense/jobs/8593571002) | Senior | Remote - United Kingdom +1 |  | 6mo |
 | [AlphaSense](https://job-boards.greenhouse.io/alphasense) | [Senior Staff Engineer, Android](https://job-boards.greenhouse.io/alphasense/jobs/8509538002) | Senior | Remote - United Kingdom |  | 6mo |
-| [AlphaSense](https://job-boards.greenhouse.io/alphasense) | [Staff Android Engineer](https://job-boards.greenhouse.io/alphasense/jobs/8509540002) | Senior | London, Greater London, England, United  +2 |  | 6mo |
 | [AlphaSense](https://job-boards.greenhouse.io/alphasense) | [Staff Android Engineer](https://job-boards.greenhouse.io/alphasense/jobs/8589353002) | Senior | London, Greater London, England, United  +1 |  | 6mo |
+| [AlphaSense](https://job-boards.greenhouse.io/alphasense) | [Staff Android Engineer](https://job-boards.greenhouse.io/alphasense/jobs/8509540002) | Senior | London, Greater London, England, United  +2 |  | 6mo |
 | [Liberis](https://job-boards.greenhouse.io/liberis) | [Senior Software Engineer](https://job-boards.greenhouse.io/liberis/jobs/8007381) | Senior | London +1 |  | 6mo |
 | [Solve Intelligence](https://jobs.ashbyhq.com/solveintelligence) | [Full Stack (Back-End Leaning)](https://jobs.ashbyhq.com/solveintelligence/19d312f9-c69d-4fef-90f8-67917787a3a1) |  | London +1 | ✅ sponsors | 6mo |
 | [Platformed](https://jobs.ashbyhq.com/platformed) | [Senior Software Engineer](https://jobs.ashbyhq.com/platformed/093fad63-2054-4f9a-889d-30707fa04eaa) | Senior | London Office +1 |  | 6mo |
