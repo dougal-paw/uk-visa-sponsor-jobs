@@ -19,7 +19,8 @@ SUFFIX = re.compile(r"\b(limited|ltd|plc|llp|lp|llc|inc|incorporated|corp|corpor
 # Generic one-word names that collide with unrelated registered sponsors.
 BLOCK = {"titan", "grand", "healthcare", "wing", "bubble", "nexus", "astra", "affinity", "elite", "enable", "apex", "metron",
          "arcturus", "jellyfish", "harmony", "pulse", "summit", "vertex", "zenith", "horizon", "phoenix", "atlas", "orbit", "nova",
-         "odyssey", "toast", "evergreen", "tudor", "amity", "hercules", "armada", "zeta", "laurel", "wasabi", "ramp", "nucleus", "duvo"}
+         "odyssey", "toast", "evergreen", "tudor", "amity", "hercules", "armada", "zeta", "laurel", "wasabi", "ramp", "nucleus", "duvo",
+         "cirrus", "prima", "ripple", "maven", "cognition", "nous", "kinship", "stellar", "outset", "natter", "concentric", "hyde", "tempo", "lattice", "metropolis", "harness", "codal", "pylon", "flipper", "juicebox", "cresta", "acumen"}
 
 def get(url, raw=False):
     for attempt in range(3):
