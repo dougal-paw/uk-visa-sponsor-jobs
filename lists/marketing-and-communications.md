@@ -1,124 +1,124 @@
 # Marketing and communications: 207 open UK roles at licensed visa sponsors
 
-Updated 2027-01-01. Newest first. Being a licensed sponsor doesn't guarantee a role is sponsored; see the [README](../README.md). 
+Updated 2027-01-02. Newest first. Being a licensed sponsor doesn't guarantee a role is sponsored; see the [README](../README.md). 
 
 | Company | Role | Level | Location | Post says | Age |
 |---|---|---|---|---|---:|
-| [Kraken](https://jobs.ashbyhq.com/kraken.com) | [Performance Marketing Lead - Krak](https://jobs.ashbyhq.com/kraken.com/70a3dbfe-1f52-478b-b4c2-394ed6aa5429) | Senior | United Kingdom +7 |  | 🆕 1d |
-| [Ultralytics](https://jobs.ashbyhq.com/ultralytics) | [Marketing Operations Manager](https://jobs.ashbyhq.com/ultralytics/e438ecb8-fdf8-4cca-b41e-22e4251540fe) | Senior | London +1 |  | 🆕 3d |
-| [Omnea](https://jobs.ashbyhq.com/omnea) | [Partner Marketing Manager](https://jobs.ashbyhq.com/Omnea/6989194f-a1f4-4d87-bdd1-17c39c126bd2) | Senior | London +1 |  | 🆕 5d |
-| [Beauhurst](https://job-boards.greenhouse.io/beauhurst) | [Marketing Associate](https://job-boards.greenhouse.io/beauhurst/jobs/8999622002) | Junior/grad | London +1 |  | 8d |
-| [Axle Energy](https://jobs.ashbyhq.com/axle-careers) | [Growth Marketing](https://jobs.ashbyhq.com/axle-careers/80e9d5b7-4e75-4649-bb4d-5962efbf048e) |  | London +1 |  | 9d |
-| [Avetta, LLC](https://job-boards.greenhouse.io/avetta) | [Field Marketing Specialist](https://www.avetta.com/careers/job?gh_jid=8242796003) |  | Maidenhead, England, United Kingdom |  | 9d |
-| [ZURU](https://jobs.ashbyhq.com/zuru) | [Social & Content Director (relocation to New Zealand)](https://jobs.ashbyhq.com/zuru/0c20bd7c-6bb5-4ca9-86a5-927db1ecf699) | Senior | London \| United Kingdom +1 |  | 10d |
-| [Gymshark](https://job-boards.greenhouse.io/gymshark) | [Midweight Copywriter](https://job-boards.eu.greenhouse.io/gymshark/jobs/5087110101) |  | Solihull, England, United Kingdom; Solih +1 |  | 10d |
-| [TRM Labs](https://jobs.ashbyhq.com/trm-labs) | [VP of Communications](https://jobs.ashbyhq.com/trm-labs/990968db-cc8d-4658-b0cd-1c4387953c97) | Senior | London, United Kingdom +1 |  | 11d |
-| [Reformation](https://job-boards.greenhouse.io/reformation) | [International Digital Growth Manager](https://job-boards.greenhouse.io/reformation/jobs/8414991) | Senior | London +1 |  | 11d |
-| [Qube Research & Technologies](https://job-boards.greenhouse.io/quberesearchandtechnologies) | [Content & Brand Officer - External Communications](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8964687002) |  | London +1 |  | 11d |
-| [iwoca](https://jobs.ashbyhq.com/iwoca.co.uk) | [Acquisition Marketing Manager, iwocaPay](https://jobs.ashbyhq.com/iwoca.co.uk/68d8ef5f-308d-4f41-b13d-df161af34401) | Senior | London +1 |  | 11d |
-| [Appian Corporation](https://job-boards.greenhouse.io/appian) | [Director, Field Marketing](https://job-boards.greenhouse.io/appian/jobs/8505981) | Senior | London, United Kingdom +1 |  | 11d |
-| [TRM Labs](https://jobs.ashbyhq.com/trm-labs) | [Content Marketing Lead, Insights](https://jobs.ashbyhq.com/trm-labs/f2300b8e-f935-447c-94f1-eb578e077f17) | Senior | London, United Kingdom +1 |  | 14d |
-| [Supercell](https://jobs.ashbyhq.com/supercell) | [Games and Brand Communications Lead](https://jobs.ashbyhq.com/supercell/1c784550-6c75-446d-b9d2-427a6ac54750) | Senior | London +2 |  | 14d |
-| [Sigma Computing](https://job-boards.greenhouse.io/sigmacomputing) | [Marketing Manager, EMEA](https://job-boards.greenhouse.io/sigmacomputing/jobs/8238350003) | Senior | London,UK +1 |  | 14d |
-| [Seon](https://jobs.ashbyhq.com/seon) | [Field Marketing Manager (Maternity Cover, Fixed Term)](https://jobs.ashbyhq.com/seon/299bb3c7-a264-4f64-94b6-7228c1b4acf1) | Senior | London +1 |  | 14d |
-| [Perk](https://jobs.ashbyhq.com/perk) | [Senior Field Marketing Manager](https://jobs.ashbyhq.com/Perk/97787d11-6bec-476b-97b8-4f739497d4b5) | Senior | London +1 |  | 14d |
-| [Perk](https://jobs.ashbyhq.com/perk) | [Senior Email Marketing Manager](https://jobs.ashbyhq.com/Perk/ee085ef5-0800-4960-bd9f-15bdbbaac670) | Senior | London +1 |  | 14d |
-| [ZoomInfo Technologies LLC](https://job-boards.greenhouse.io/zoominfo) | [SEO Content Writer](https://www.zoominfo.com/careers?gh_jid=8948639002) |  | London, United Kingdom +1 |  | 15d |
-| [SharkNinja](https://job-boards.greenhouse.io/sharkninjaoperatingllc) | [PR Manager (12 Month Maternity Cover)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4732452006) | Senior | London, United Kingdom |  | 15d |
-| [Figma](https://job-boards.greenhouse.io/figma) | [International Communications Manager (London, United Kingdom)](https://boards.greenhouse.io/figma/jobs/6293029004?gh_jid=6293029004) | Senior | London, England +1 |  | 15d |
-| [Synthesia](https://jobs.ashbyhq.com/synthesia) | [Senior Performance Copywriter, Web](https://jobs.ashbyhq.com/synthesia/31d9c45c-d1e6-44aa-8266-c7fb683a04d9) | Senior | London +1 |  | 16d |
-| [Financial Times](https://job-boards.greenhouse.io/financialtimes33) | [Junior Social Media Editor](https://job-boards.eu.greenhouse.io/financialtimes33/jobs/5082041101) | Junior/grad | London |  | 16d |
-| [ZoomInfo Technologies LLC](https://job-boards.greenhouse.io/zoominfo) | [Graduate Content Producer, Organic Social](https://www.zoominfo.com/careers?gh_jid=8986753002) | Junior/grad | London, United Kingdom +1 |  | 17d |
-| [Reddit](https://job-boards.greenhouse.io/reddit) | [Senior Marketing Science Partner, App Dev - EMEA](https://job-boards.greenhouse.io/reddit/jobs/8487714) | Senior | Amsterdam, Netherlands; London, United K +1 |  | 17d |
-| [Reddit](https://job-boards.greenhouse.io/reddit) | [Senior Marketing Science Partner - EMEA](https://job-boards.greenhouse.io/reddit/jobs/8487219) | Senior | Amsterdam, Netherlands; London, United K +1 |  | 17d |
-| [Instructure, Inc.](https://jobs.ashbyhq.com/instructure) | [Marketing Manager (Maternity Cover)](https://jobs.ashbyhq.com/instructure/ceb9bb0f-1197-4c54-bed0-b7423b317f60) | Senior | United Kingdom |  | 17d |
-| [Freetrade](https://jobs.ashbyhq.com/freetrade) | [Director of Marketing & Growth](https://jobs.ashbyhq.com/freetrade/e1fe31f8-0751-4e6d-83d4-d23ac0b7b211) | Senior | London +1 |  | 17d |
-| [Financial Times](https://job-boards.greenhouse.io/financialtimes33) | [Assistant Opinion Editor](https://job-boards.eu.greenhouse.io/financialtimes33/jobs/5079117101) |  | London |  | 17d |
-| [dmg events](https://job-boards.greenhouse.io/dmgevents) | [Marketing Executive](https://job-boards.greenhouse.io/dmgevents/jobs/8487443) |  | London |  | 17d |
-| [Anduril Industries](https://job-boards.greenhouse.io/andurilindustries) | [Director, European Communications](https://boards.greenhouse.io/andurilindustries/jobs/5327842007?gh_jid=5327842007) | Senior | London, England, United Kingdom +1 |  | 17d |
-| [Ruggable](https://job-boards.greenhouse.io/ruggable) | [Senior Manager, Lifecycle Marketing, EU & UK](https://job-boards.greenhouse.io/ruggable/jobs/8234680003) | Senior | London, England, United Kingdom |  | 18d |
-| [Multiverse](https://jobs.ashbyhq.com/multiverse) | [Senior Manager, Enterprise Content Marketing](https://jobs.ashbyhq.com/multiverse/6377de8d-acb9-436b-9938-0f13a653604b) | Senior | London +1 |  | 18d |
-| [Crunchyroll, LLC](https://job-boards.greenhouse.io/crunchyroll) | [Director, Theatrical Marketing - Europe](https://boards.greenhouse.io/crunchyroll/jobs/8471631?gh_jid=8471631) | Senior | London, England, United Kingdom |  | 18d |
-| [Carwow](https://jobs.ashbyhq.com/Carwow) | [Marketing Executive](https://jobs.ashbyhq.com/carwow/f9b1019e-5660-4965-a5b4-e4965539f0b0) |  | London +1 |  | 18d |
-| [Artefact](https://job-boards.greenhouse.io/artefact) | [Technical SEO Manager](https://job-boards.greenhouse.io/artefact/jobs/8985490002) | Senior | 17th Floor, 5 Aldermanbury Square, Londo |  | 18d |
-| [Preply](https://jobs.ashbyhq.com/preply) | [Senior B2B Performance Marketing Manager](https://jobs.ashbyhq.com/preply/6bc47559-3fe3-46a0-869f-e503caae2687) | Senior | London +1 |  | 21d |
-| [Conga](https://job-boards.greenhouse.io/conga) | [Director, Marketing EMEA](https://job-boards.greenhouse.io/conga/jobs/5322265007) | Senior | United Kingdom +1 |  | 21d |
-| [Zscaler](https://job-boards.greenhouse.io/zscaler) | [Marketing Specialist](https://job-boards.greenhouse.io/zscaler/jobs/5279594007) |  | City of London Corporation, GBR +1 |  | 22d |
-| [Zscaler](https://job-boards.greenhouse.io/zscaler) | [Marketing Specialist Channel](https://job-boards.greenhouse.io/zscaler/jobs/5279596007) |  | City of London Corporation, GBR +1 |  | 22d |
-| [SharkNinja](https://job-boards.greenhouse.io/sharkninjaoperatingllc) | [Social Media Manager, Emerging Markets](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4730472006) | Senior | London, United Kingdom |  | 22d |
-| [Databricks](https://job-boards.greenhouse.io/databricks) | [Senior Marketing Campaigns Manager, Digital Natives & Startups (DNB) – EMEA](https://databricks.com/company/careers/open-positions/job?gh_jid=8972943002) | Senior | London, United Kingdom |  | 22d |
-| [Anthropic](https://job-boards.greenhouse.io/anthropic) | [EMEA Communications Associate](https://job-boards.greenhouse.io/anthropic/jobs/5506393008) | Junior/grad | London, UK +1 |  | 22d |
-| [Anthropic](https://job-boards.greenhouse.io/anthropic) | [UK & Nordics Communications Lead](https://job-boards.greenhouse.io/anthropic/jobs/5506389008) | Senior | London, UK +1 |  | 22d |
-| [WPP Media](https://job-boards.greenhouse.io/wppmedia) | [Digital PR Senior Associate, Search, UK](https://job-boards.greenhouse.io/wppmedia/jobs/5506216008) | Senior | Manchester, United Kingdom +1 |  | 23d |
-| [Merge Money Ltd.](https://jobs.ashbyhq.com/mergemoney) | [Marketing Associate](https://jobs.ashbyhq.com/mergemoney/f4aeaef4-b675-4cfc-a460-ce5e74beff10) | Junior/grad | London +1 |  | 23d |
-| [Merge Money Ltd.](https://jobs.ashbyhq.com/mergemoney) | [Research and Content Marketing](https://jobs.ashbyhq.com/mergemoney/541dfb77-aaca-4e5f-bba6-d79925acd607) |  | London +1 |  | 23d |
-| [Financial Times](https://job-boards.greenhouse.io/financialtimes33) | [Marketing Technology Manager](https://job-boards.eu.greenhouse.io/financialtimes33/jobs/5058068101) | Senior | London |  | 23d |
-| [Proton](https://job-boards.greenhouse.io/proton) | [Head of Marketing Technology](https://job-boards.eu.greenhouse.io/proton/jobs/5072342101) | Senior | London, UK +1 |  | 24d |
-| [Kraken](https://jobs.ashbyhq.com/kraken.com) | [Sr. Copywriter - Kraken Pro](https://jobs.ashbyhq.com/kraken.com/6064492d-3fe8-449a-8013-fb196853409c) | Senior | United Kingdom +5 |  | 24d |
-| [Euphoric Global](https://jobs.ashbyhq.com/euphoric) | [Head of Growth Marketing](https://jobs.ashbyhq.com/euphoric/250618a0-d732-4f13-8a60-499b95eb57e2) | Senior | London +1 |  | 24d |
-| [KnowBe4](https://job-boards.greenhouse.io/knowbe4) | [Marketing Intern (Demand Generation) (Located in London)](https://job-boards.greenhouse.io/knowbe4/jobs/8970698002) | Junior/grad | London, England, United Kingdom |  | 25d |
-| [Chainalysis](https://jobs.ashbyhq.com/chainalysis-careers) | [Regional Growth Marketing Leader, EMEA](https://jobs.ashbyhq.com/chainalysis-careers/68201a84-36f8-4ac8-94fa-62d2677978a7) |  | London +1 |  | 28d |
-| [Figma](https://job-boards.greenhouse.io/figma) | [Director, Marketing (London, United Kingdom)](https://boards.greenhouse.io/figma/jobs/6274152004?gh_jid=6274152004) | Senior | London, England +1 |  | 29d |
-| [AvePoint](https://job-boards.greenhouse.io/avepoint) | [Partner Marketing Manager](https://www.avepoint.com/careers/job-detail?gh_jid=8445026) | Senior | Sydney, New South Wales, Australia +1 |  | 29d |
-| [AvePoint](https://job-boards.greenhouse.io/avepoint) | [Partner Marketing Manager](https://www.avepoint.com/careers/job-detail?gh_jid=8439752) | Senior | Sydney, New South Wales, Australia +1 |  | 29d |
-| [Perk](https://jobs.ashbyhq.com/perk) | [Global Brand Media Strategist & Planner](https://jobs.ashbyhq.com/Perk/7050e7eb-6f0f-4687-941e-77967799dc00) |  | London +1 |  | 30d |
-| [Flagstone](https://jobs.ashbyhq.com/flagstone) | [Brand Marketing Lead - 12 month FTC](https://jobs.ashbyhq.com/flagstone/94bb40a7-077a-4afa-9056-7de6fec443f6) | Senior | London Office +1 |  | 30d |
-| [Airwallex](https://jobs.ashbyhq.com/airwallex) | [Content Marketing Manager, EMEA](https://jobs.ashbyhq.com/airwallex/bbb19a34-34a9-40ec-8cd8-bd58fc14bb0c) | Senior | UK - London +1 |  | 30d |
-| [Funding Circle](https://jobs.ashbyhq.com/fundingcircle) | [Growth Marketing Manager - Leads Segment (Email, Direct Mail, Digital)](https://jobs.ashbyhq.com/fundingcircle/80f8c1c4-dc87-4137-99ff-7981b79d23f9) | Senior | London +1 |  | 32d |
-| [Flo Health](https://job-boards.greenhouse.io/flohealth) | [Marketing Copywriter](https://job-boards.greenhouse.io/flohealth/jobs/8217502003) |  | London +1 |  | 32d |
-| [Inizio](https://job-boards.greenhouse.io/inizio) | [Director, Marketing Events](https://job-boards.greenhouse.io/inizio/jobs/8420454) | Senior | Ashby, United Kingdom; London, United Ki +1 |  | 35d |
-| [Supercell](https://jobs.ashbyhq.com/supercell) | [Marketing Tech Lead](https://jobs.ashbyhq.com/supercell/06fdce28-a00d-4b3b-8f7c-00dcd54f5cc7) | Senior | London +2 |  | 36d |
-| [Sonarsource](https://jobs.lever.co/sonarsource) | [Director / VP, Online Growth](https://jobs.lever.co/sonarsource/aee8026f-8bc8-4286-a545-f2385a096df8) | Senior | London +2 |  | 36d |
-| [Appier](https://job-boards.greenhouse.io/appier) | [Digital & Content Creator, EMEA](https://job-boards.greenhouse.io/appier/jobs/8418530) |  | Amsterdam, North Holland, Netherlands; B +3 |  | 37d |
-| [Allica Bank](https://jobs.ashbyhq.com/allica-bank) | [Senior Growth Marketing Executive](https://jobs.ashbyhq.com/allica-bank/9ada8d92-c979-454d-8680-139043f002bc) | Senior | London Office +1 |  | 37d |
-| [AIOS](https://jobs.ashbyhq.com/aios) | [Video Editor at AIOS — Remote, $3,000-$4,000/month (contract)](https://jobs.ashbyhq.com/aios/184e0d4c-d575-47ab-9145-cd3345242b7a) |  | Remote (UK hours) +1 |  | 37d |
-| [WPP Media](https://job-boards.greenhouse.io/wppmedia) | [SEO Associate Director - Organic Search, UK](https://job-boards.greenhouse.io/wppmedia/jobs/5486415008) | Senior | Manchester, United Kingdom +1 |  | 38d |
-| [Tessl AI](https://jobs.ashbyhq.com/tesslcareers) | [Junior Video Editor & Camera Operator](https://jobs.ashbyhq.com/tesslcareers/fae3b315-9c87-406c-a142-9ec63c798154) | Junior/grad | London Office +1 |  | 38d |
-| [Mirakl](https://job-boards.greenhouse.io/mirakl) | [Senior Marketing Manager, Mirakl Ads](https://job-boards.greenhouse.io/mirakl/jobs/6269954004) | Senior | London, England, United Kingdom +1 |  | 38d |
-| [Mirakl](https://job-boards.greenhouse.io/mirakl) | [Senior Marketing Manager, Mirakl Ads](https://job-boards.greenhouse.io/mirakl/jobs/6263860004) | Senior | London, England, United Kingdom +1 |  | 38d |
-| [Five9](https://job-boards.greenhouse.io/five9) | [Field Marketing Manager - UK & Ireland](https://www.five9.com/about/careers/job-detail?gh_jid=6269989004) | Senior | Remote, United Kingdom +1 |  | 38d |
-| [Cloudflare](https://job-boards.greenhouse.io/cloudflare) | [Marketing Manager, ANZ](https://boards.greenhouse.io/cloudflare/jobs/8410750?gh_jid=8410750) | Senior | Sydney, New South Wales, Australia +1 |  | 38d |
-| [Back Market](https://jobs.ashbyhq.com/backmarket) | [Director of Global Communications](https://jobs.ashbyhq.com/backmarket/1a51a66b-f0b4-41c4-a293-071751938f55) | Senior | London +2 |  | 38d |
-| [ZoomInfo Technologies LLC](https://job-boards.greenhouse.io/zoominfo) | [Demand Generation Content Producer](https://www.zoominfo.com/careers?gh_jid=8948633002) |  | London, United Kingdom +1 |  | 39d |
-| [WPP Media](https://job-boards.greenhouse.io/wppmedia) | [Digital PR Associate Director, Search, UK](https://job-boards.greenhouse.io/wppmedia/jobs/5486452008) | Senior | Manchester, United Kingdom +1 |  | 39d |
-| [Pigment](https://jobs.lever.co/pigment) | [Field Marketing Coordinator](https://jobs.lever.co/pigment/90938fa8-e23d-414f-8598-6c4bb7f609bf) |  | London +1 |  | 39d |
-| [Neuphonic](https://jobs.ashbyhq.com/neuphonic) | [Marketing Associate](https://jobs.ashbyhq.com/neuphonic/f855902c-b4d2-4336-a986-07cbd459881d) | Junior/grad | London +1 |  | 39d |
-| [Fospha](https://job-boards.greenhouse.io/fosphamarketing) | [Click Z - Graduate Content & Audience Strategist](https://job-boards.greenhouse.io/fosphamarketing/jobs/8411417) | Junior/grad | London, UK +1 |  | 39d |
-| [Allica Bank](https://jobs.ashbyhq.com/allica-bank) | [Senior Performance Marketing Executive](https://jobs.ashbyhq.com/allica-bank/bb139ac7-a2ee-4df4-8e1c-0e7368f87626) | Senior | London Office +1 |  | 39d |
-| [ZURU](https://jobs.ashbyhq.com/zuru) | [Shopper and Brand Activation Manager (relocation to New Zealand)](https://jobs.ashbyhq.com/zuru/f738015b-7b91-49d6-a2a6-b42065adc8e0) | Senior | London \| United Kingdom +1 |  | 40d |
-| [Gymshark](https://job-boards.greenhouse.io/gymshark) | [Head of Influencer Marketing](https://job-boards.eu.greenhouse.io/gymshark/jobs/5044086101) | Senior | Solihull, England, United Kingdom |  | 40d |
-| [Zwift](https://job-boards.greenhouse.io/zwift) | [Video Content Capture Manager](https://zwift.com/careers?gh_jid=8950638002) | Senior | London Bridge, UK +1 |  | 42d |
-| [VaynerMedia LLC](https://job-boards.greenhouse.io/vaynermedia) | [Social Content Creator / Sheditor](https://vaynermedia.com/careers?gh_jid=8406584) |  | UK- London, England +1 |  | 42d |
-| [PubMatic](https://job-boards.greenhouse.io/pubmatic) | [Marketing Coordinator](https://pubmatic.com/job/?gh_jid=5489346008) |  | London, GB +1 |  | 42d |
-| [Neuphonic](https://jobs.ashbyhq.com/neuphonic) | [Marketing Generalist](https://jobs.ashbyhq.com/neuphonic/13ae9dee-c4b8-470d-a9d9-89cb34c22cbd) |  | London +1 |  | 42d |
-| [Reedsy](https://jobs.ashbyhq.com/reedsy) | [Senior SEO/GEO Specialist - Remote](https://jobs.ashbyhq.com/reedsy/d05ed43f-5776-4ef7-9b94-219ec9bb3993) | Senior | United Kingdom +9 |  | 43d |
-| [Omnea](https://jobs.ashbyhq.com/omnea) | [Growth Marketing Manager](https://jobs.ashbyhq.com/Omnea/580a458f-dd69-41fb-bf2a-7ac3608dff84) | Senior | London +1 |  | 43d |
-| [Perk](https://jobs.ashbyhq.com/perk) | [Director of Field and Events Marketing](https://jobs.ashbyhq.com/Perk/7fce8426-1b05-49b3-b396-6c8e483b7c9d) | Senior | London +1 |  | 44d |
-| [dmg events](https://job-boards.greenhouse.io/dmgevents) | [Marketing Automation Specialist (Emarsys)](https://job-boards.greenhouse.io/dmgevents/jobs/8398547) |  | Kensington, London +1 |  | 44d |
-| [Carwow](https://jobs.ashbyhq.com/Carwow) | [PR Lead](https://jobs.ashbyhq.com/carwow/c001d5a1-754c-4c33-9d1f-aa3ad17ebaf2) | Senior | London +1 |  | 44d |
-| [Datatonic](https://jobs.ashbyhq.com/datatonic) | [Marketing Manager](https://jobs.ashbyhq.com/datatonic/a01f4b1b-a651-4e22-b4b0-730f2ca25fed) | Senior | London +1 |  | 45d |
-| [Axelera AI](https://jobs.ashbyhq.com/axelera) | [Vice President of Marketing (Global)](https://jobs.ashbyhq.com/axelera/160b96ec-84ee-44df-a30b-c52099559217) | Senior | UK (remote) +4 |  | 45d |
-| [AKQA](https://job-boards.greenhouse.io/akqa) | [Communications Manager](https://www.akqa.com/jobs/8385277/?gh_jid=8385277) | Senior | London, England, United Kingdom +1 |  | 45d |
-| [AKQA](https://job-boards.greenhouse.io/akqa) | [Communications Manager](https://www.akqa.com/jobs/8385280/?gh_jid=8385280) | Senior | London, England, United Kingdom +1 |  | 45d |
-| [Roku](https://job-boards.greenhouse.io/roku) | [Director, Content Distribution, United Kingdom](https://www.weareroku.com/jobs/8355490?gh_jid=8355490) | Senior | London, United Kingdom +1 |  | 46d |
-| [Modulr](https://job-boards.greenhouse.io/modulrfinance) | [Events Marketing Coordinator](https://boards.greenhouse.io/modulrfinance/jobs/8944475002?gh_jid=8944475002) |  | London +1 |  | 46d |
-| [Carwow](https://jobs.ashbyhq.com/Carwow) | [Senior Organic Growth Manager (12m FTC)](https://jobs.ashbyhq.com/carwow/2d31d4a9-d752-4afa-b5dc-cbb2fd59380f) | Senior | London +1 |  | 46d |
-| [Allica Bank](https://jobs.ashbyhq.com/allica-bank) | [Performance Marketing Manager](https://jobs.ashbyhq.com/allica-bank/2d09a792-9acf-44d3-8047-dde0c8b1fa0b) | Senior | London Office +1 |  | 49d |
-| [Multiverse](https://jobs.ashbyhq.com/multiverse) | [Internal Communications Manager](https://jobs.ashbyhq.com/multiverse/46e691c0-3042-4118-8d2e-9a80f615f802) | Senior | London +1 |  | 50d |
-| [Carwow](https://jobs.ashbyhq.com/Carwow) | [Marketing Manager (12-18 month FTC)](https://jobs.ashbyhq.com/carwow/ca3934b7-98ad-4527-8164-889519ecebe1) | Senior | London +1 |  | 50d |
-| [Quantexa](https://jobs.ashbyhq.com/quantexa) | [Sr. Content Marketing Manager](https://jobs.ashbyhq.com/quantexa/e3b4c07b-3599-4bbf-9e2b-63bdb0b71a3b) | Senior | London +1 |  | 51d |
-| [MongoDB](https://job-boards.greenhouse.io/mongodb) | [Startup and Venture Marketing Lead (EMEA)](https://www.mongodb.com/careers/job/?gh_jid=8367108) | Senior | Dublin, Ireland; Great Britain; Ireland; +1 |  | 51d |
-| [AKQA](https://job-boards.greenhouse.io/akqa) | [Communications Manager](https://www.akqa.com/jobs/8378066/?gh_jid=8378066) | Senior | London +1 |  | 51d |
-| [Trilitech](https://jobs.ashbyhq.com/trilitech) | [Marketing Coordinator](https://jobs.ashbyhq.com/trilitech/b76c728d-1300-4a61-a36a-4c202973f089) |  | London +1 |  | 52d |
-| [Collibra](https://job-boards.greenhouse.io/collibra) | [Senior Field Marketing Manager](https://www.collibra.com/us/en/company/careers/job-listing/?gh_jid=8346641) | Senior | London, United Kingdom +1 |  | 52d |
-| [Financial Times](https://job-boards.greenhouse.io/financialtimes33) | [Marketing Automation Journey Manager](https://job-boards.eu.greenhouse.io/financialtimes33/jobs/5029112101) | Senior | London |  | 53d |
-| [Coder](https://jobs.ashbyhq.com/coder) | [Event Marketing Manager (EMEA)](https://jobs.ashbyhq.com/coder/54798964-b529-49ff-a6e1-c4a4a1f0535e) | Senior | London +1 |  | 55d |
-| [Reedsy](https://jobs.ashbyhq.com/reedsy) | [Growth Marketing Intern (Discovery) - Remote](https://jobs.ashbyhq.com/reedsy/5ae9e48e-1b22-431a-baac-1250b37de581) | Junior/grad | United Kingdom +7 |  | 57d |
-| [Crunchyroll, LLC](https://job-boards.greenhouse.io/crunchyroll) | [Director of Corporate Communications](https://boards.greenhouse.io/crunchyroll/jobs/8354058?gh_jid=8354058) | Senior | London, England, United Kingdom |  | 57d |
-| [Prezzee](https://job-boards.greenhouse.io/prezzee) | [Digital Marketing Manager](https://job-boards.greenhouse.io/prezzee/jobs/4719620006) | Senior | Sydney, New South Wales, Australia +1 |  | 58d |
-| [MongoDB](https://job-boards.greenhouse.io/mongodb) | [Regional Director, Enterprise, Growth](https://www.mongodb.com/careers/job/?gh_jid=8279464) | Senior | London +1 |  | 58d |
-| [Centuro Global](https://jobs.ashbyhq.com/centuro-global-careers) | [Content Marketing Manager](https://jobs.ashbyhq.com/centuro-global-careers/38f8ec5a-e0c1-4310-bed9-9ecd4b925f7d) | Senior | London +1 |  | 58d |
-| [Geordie AI](https://jobs.ashbyhq.com/geordieai) | [Growth Marketing Associate](https://jobs.ashbyhq.com/geordieai/80a5ac9e-c799-44b3-ae81-5e94f621c35c) | Junior/grad | London Hybrid +1 |  | 59d |
+| [Kraken](https://jobs.ashbyhq.com/kraken.com) | [Performance Marketing Lead - Krak](https://jobs.ashbyhq.com/kraken.com/70a3dbfe-1f52-478b-b4c2-394ed6aa5429) | Senior | United Kingdom +7 |  | 🆕 2d |
+| [Ultralytics](https://jobs.ashbyhq.com/ultralytics) | [Marketing Operations Manager](https://jobs.ashbyhq.com/ultralytics/e438ecb8-fdf8-4cca-b41e-22e4251540fe) | Senior | London +1 |  | 🆕 4d |
+| [Omnea](https://jobs.ashbyhq.com/omnea) | [Partner Marketing Manager](https://jobs.ashbyhq.com/Omnea/6989194f-a1f4-4d87-bdd1-17c39c126bd2) | Senior | London +1 |  | 🆕 6d |
+| [Beauhurst](https://job-boards.greenhouse.io/beauhurst) | [Marketing Associate](https://job-boards.greenhouse.io/beauhurst/jobs/8999622002) | Junior/grad | London +1 |  | 9d |
+| [Axle Energy](https://jobs.ashbyhq.com/axle-careers) | [Growth Marketing](https://jobs.ashbyhq.com/axle-careers/80e9d5b7-4e75-4649-bb4d-5962efbf048e) |  | London +1 |  | 10d |
+| [Avetta, LLC](https://job-boards.greenhouse.io/avetta) | [Field Marketing Specialist](https://www.avetta.com/careers/job?gh_jid=8242796003) |  | Maidenhead, England, United Kingdom |  | 10d |
+| [ZURU](https://jobs.ashbyhq.com/zuru) | [Social & Content Director (relocation to New Zealand)](https://jobs.ashbyhq.com/zuru/0c20bd7c-6bb5-4ca9-86a5-927db1ecf699) | Senior | London \| United Kingdom +1 |  | 11d |
+| [Gymshark](https://job-boards.greenhouse.io/gymshark) | [Midweight Copywriter](https://job-boards.eu.greenhouse.io/gymshark/jobs/5087110101) |  | Solihull, England, United Kingdom; Solih +1 |  | 11d |
+| [TRM Labs](https://jobs.ashbyhq.com/trm-labs) | [VP of Communications](https://jobs.ashbyhq.com/trm-labs/990968db-cc8d-4658-b0cd-1c4387953c97) | Senior | London, United Kingdom +1 |  | 12d |
+| [Reformation](https://job-boards.greenhouse.io/reformation) | [International Digital Growth Manager](https://job-boards.greenhouse.io/reformation/jobs/8414991) | Senior | London +1 |  | 12d |
+| [Qube Research & Technologies](https://job-boards.greenhouse.io/quberesearchandtechnologies) | [Content & Brand Officer - External Communications](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8964687002) |  | London +1 |  | 12d |
+| [iwoca](https://jobs.ashbyhq.com/iwoca.co.uk) | [Acquisition Marketing Manager, iwocaPay](https://jobs.ashbyhq.com/iwoca.co.uk/68d8ef5f-308d-4f41-b13d-df161af34401) | Senior | London +1 |  | 12d |
+| [Appian Corporation](https://job-boards.greenhouse.io/appian) | [Director, Field Marketing](https://job-boards.greenhouse.io/appian/jobs/8505981) | Senior | London, United Kingdom +1 |  | 12d |
+| [TRM Labs](https://jobs.ashbyhq.com/trm-labs) | [Content Marketing Lead, Insights](https://jobs.ashbyhq.com/trm-labs/f2300b8e-f935-447c-94f1-eb578e077f17) | Senior | London, United Kingdom +1 |  | 15d |
+| [Supercell](https://jobs.ashbyhq.com/supercell) | [Games and Brand Communications Lead](https://jobs.ashbyhq.com/supercell/1c784550-6c75-446d-b9d2-427a6ac54750) | Senior | London +2 |  | 15d |
+| [Sigma Computing](https://job-boards.greenhouse.io/sigmacomputing) | [Marketing Manager, EMEA](https://job-boards.greenhouse.io/sigmacomputing/jobs/8238350003) | Senior | London,UK +1 |  | 15d |
+| [Seon](https://jobs.ashbyhq.com/seon) | [Field Marketing Manager (Maternity Cover, Fixed Term)](https://jobs.ashbyhq.com/seon/299bb3c7-a264-4f64-94b6-7228c1b4acf1) | Senior | London +1 |  | 15d |
+| [Perk](https://jobs.ashbyhq.com/perk) | [Senior Field Marketing Manager](https://jobs.ashbyhq.com/Perk/97787d11-6bec-476b-97b8-4f739497d4b5) | Senior | London +1 |  | 15d |
+| [Perk](https://jobs.ashbyhq.com/perk) | [Senior Email Marketing Manager](https://jobs.ashbyhq.com/Perk/ee085ef5-0800-4960-bd9f-15bdbbaac670) | Senior | London +1 |  | 15d |
+| [ZoomInfo Technologies LLC](https://job-boards.greenhouse.io/zoominfo) | [SEO Content Writer](https://www.zoominfo.com/careers?gh_jid=8948639002) |  | London, United Kingdom +1 |  | 16d |
+| [SharkNinja](https://job-boards.greenhouse.io/sharkninjaoperatingllc) | [PR Manager (12 Month Maternity Cover)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4732452006) | Senior | London, United Kingdom |  | 16d |
+| [Figma](https://job-boards.greenhouse.io/figma) | [International Communications Manager (London, United Kingdom)](https://boards.greenhouse.io/figma/jobs/6293029004?gh_jid=6293029004) | Senior | London, England +1 |  | 16d |
+| [Synthesia](https://jobs.ashbyhq.com/synthesia) | [Senior Performance Copywriter, Web](https://jobs.ashbyhq.com/synthesia/31d9c45c-d1e6-44aa-8266-c7fb683a04d9) | Senior | London +1 |  | 17d |
+| [Financial Times](https://job-boards.greenhouse.io/financialtimes33) | [Junior Social Media Editor](https://job-boards.eu.greenhouse.io/financialtimes33/jobs/5082041101) | Junior/grad | London |  | 17d |
+| [ZoomInfo Technologies LLC](https://job-boards.greenhouse.io/zoominfo) | [Graduate Content Producer, Organic Social](https://www.zoominfo.com/careers?gh_jid=8986753002) | Junior/grad | London, United Kingdom +1 |  | 18d |
+| [Reddit](https://job-boards.greenhouse.io/reddit) | [Senior Marketing Science Partner, App Dev - EMEA](https://job-boards.greenhouse.io/reddit/jobs/8487714) | Senior | Amsterdam, Netherlands; London, United K +1 |  | 18d |
+| [Reddit](https://job-boards.greenhouse.io/reddit) | [Senior Marketing Science Partner - EMEA](https://job-boards.greenhouse.io/reddit/jobs/8487219) | Senior | Amsterdam, Netherlands; London, United K +1 |  | 18d |
+| [Instructure, Inc.](https://jobs.ashbyhq.com/instructure) | [Marketing Manager (Maternity Cover)](https://jobs.ashbyhq.com/instructure/ceb9bb0f-1197-4c54-bed0-b7423b317f60) | Senior | United Kingdom |  | 18d |
+| [Freetrade](https://jobs.ashbyhq.com/freetrade) | [Director of Marketing & Growth](https://jobs.ashbyhq.com/freetrade/e1fe31f8-0751-4e6d-83d4-d23ac0b7b211) | Senior | London +1 |  | 18d |
+| [Financial Times](https://job-boards.greenhouse.io/financialtimes33) | [Assistant Opinion Editor](https://job-boards.eu.greenhouse.io/financialtimes33/jobs/5079117101) |  | London |  | 18d |
+| [dmg events](https://job-boards.greenhouse.io/dmgevents) | [Marketing Executive](https://job-boards.greenhouse.io/dmgevents/jobs/8487443) |  | London |  | 18d |
+| [Anduril Industries](https://job-boards.greenhouse.io/andurilindustries) | [Director, European Communications](https://boards.greenhouse.io/andurilindustries/jobs/5327842007?gh_jid=5327842007) | Senior | London, England, United Kingdom +1 |  | 18d |
+| [Ruggable](https://job-boards.greenhouse.io/ruggable) | [Senior Manager, Lifecycle Marketing, EU & UK](https://job-boards.greenhouse.io/ruggable/jobs/8234680003) | Senior | London, England, United Kingdom |  | 19d |
+| [Multiverse](https://jobs.ashbyhq.com/multiverse) | [Senior Manager, Enterprise Content Marketing](https://jobs.ashbyhq.com/multiverse/6377de8d-acb9-436b-9938-0f13a653604b) | Senior | London +1 |  | 19d |
+| [Crunchyroll, LLC](https://job-boards.greenhouse.io/crunchyroll) | [Director, Theatrical Marketing - Europe](https://boards.greenhouse.io/crunchyroll/jobs/8471631?gh_jid=8471631) | Senior | London, England, United Kingdom |  | 19d |
+| [Carwow](https://jobs.ashbyhq.com/Carwow) | [Marketing Executive](https://jobs.ashbyhq.com/carwow/f9b1019e-5660-4965-a5b4-e4965539f0b0) |  | London +1 |  | 19d |
+| [Artefact](https://job-boards.greenhouse.io/artefact) | [Technical SEO Manager](https://job-boards.greenhouse.io/artefact/jobs/8985490002) | Senior | 17th Floor, 5 Aldermanbury Square, Londo |  | 19d |
+| [Preply](https://jobs.ashbyhq.com/preply) | [Senior B2B Performance Marketing Manager](https://jobs.ashbyhq.com/preply/6bc47559-3fe3-46a0-869f-e503caae2687) | Senior | London +1 |  | 22d |
+| [Conga](https://job-boards.greenhouse.io/conga) | [Director, Marketing EMEA](https://job-boards.greenhouse.io/conga/jobs/5322265007) | Senior | United Kingdom +1 |  | 22d |
+| [Zscaler](https://job-boards.greenhouse.io/zscaler) | [Marketing Specialist](https://job-boards.greenhouse.io/zscaler/jobs/5279594007) |  | City of London Corporation, GBR +1 |  | 23d |
+| [Zscaler](https://job-boards.greenhouse.io/zscaler) | [Marketing Specialist Channel](https://job-boards.greenhouse.io/zscaler/jobs/5279596007) |  | City of London Corporation, GBR +1 |  | 23d |
+| [SharkNinja](https://job-boards.greenhouse.io/sharkninjaoperatingllc) | [Social Media Manager, Emerging Markets](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4730472006) | Senior | London, United Kingdom |  | 23d |
+| [Databricks](https://job-boards.greenhouse.io/databricks) | [Senior Marketing Campaigns Manager, Digital Natives & Startups (DNB) – EMEA](https://databricks.com/company/careers/open-positions/job?gh_jid=8972943002) | Senior | London, United Kingdom |  | 23d |
+| [Anthropic](https://job-boards.greenhouse.io/anthropic) | [EMEA Communications Associate](https://job-boards.greenhouse.io/anthropic/jobs/5506393008) | Junior/grad | London, UK +1 |  | 23d |
+| [Anthropic](https://job-boards.greenhouse.io/anthropic) | [UK & Nordics Communications Lead](https://job-boards.greenhouse.io/anthropic/jobs/5506389008) | Senior | London, UK +1 |  | 23d |
+| [WPP Media](https://job-boards.greenhouse.io/wppmedia) | [Digital PR Senior Associate, Search, UK](https://job-boards.greenhouse.io/wppmedia/jobs/5506216008) | Senior | Manchester, United Kingdom +1 |  | 24d |
+| [Merge Money Ltd.](https://jobs.ashbyhq.com/mergemoney) | [Marketing Associate](https://jobs.ashbyhq.com/mergemoney/f4aeaef4-b675-4cfc-a460-ce5e74beff10) | Junior/grad | London +1 |  | 24d |
+| [Merge Money Ltd.](https://jobs.ashbyhq.com/mergemoney) | [Research and Content Marketing](https://jobs.ashbyhq.com/mergemoney/541dfb77-aaca-4e5f-bba6-d79925acd607) |  | London +1 |  | 24d |
+| [Financial Times](https://job-boards.greenhouse.io/financialtimes33) | [Marketing Technology Manager](https://job-boards.eu.greenhouse.io/financialtimes33/jobs/5058068101) | Senior | London |  | 24d |
+| [Proton](https://job-boards.greenhouse.io/proton) | [Head of Marketing Technology](https://job-boards.eu.greenhouse.io/proton/jobs/5072342101) | Senior | London, UK +1 |  | 25d |
+| [Kraken](https://jobs.ashbyhq.com/kraken.com) | [Sr. Copywriter - Kraken Pro](https://jobs.ashbyhq.com/kraken.com/6064492d-3fe8-449a-8013-fb196853409c) | Senior | United Kingdom +5 |  | 25d |
+| [Euphoric Global](https://jobs.ashbyhq.com/euphoric) | [Head of Growth Marketing](https://jobs.ashbyhq.com/euphoric/250618a0-d732-4f13-8a60-499b95eb57e2) | Senior | London +1 |  | 25d |
+| [KnowBe4](https://job-boards.greenhouse.io/knowbe4) | [Marketing Intern (Demand Generation) (Located in London)](https://job-boards.greenhouse.io/knowbe4/jobs/8970698002) | Junior/grad | London, England, United Kingdom |  | 26d |
+| [Chainalysis](https://jobs.ashbyhq.com/chainalysis-careers) | [Regional Growth Marketing Leader, EMEA](https://jobs.ashbyhq.com/chainalysis-careers/68201a84-36f8-4ac8-94fa-62d2677978a7) |  | London +1 |  | 29d |
+| [Figma](https://job-boards.greenhouse.io/figma) | [Director, Marketing (London, United Kingdom)](https://boards.greenhouse.io/figma/jobs/6274152004?gh_jid=6274152004) | Senior | London, England +1 |  | 30d |
+| [AvePoint](https://job-boards.greenhouse.io/avepoint) | [Partner Marketing Manager](https://www.avepoint.com/careers/job-detail?gh_jid=8445026) | Senior | Sydney, New South Wales, Australia +1 |  | 30d |
+| [AvePoint](https://job-boards.greenhouse.io/avepoint) | [Partner Marketing Manager](https://www.avepoint.com/careers/job-detail?gh_jid=8439752) | Senior | Sydney, New South Wales, Australia +1 |  | 30d |
+| [Perk](https://jobs.ashbyhq.com/perk) | [Global Brand Media Strategist & Planner](https://jobs.ashbyhq.com/Perk/7050e7eb-6f0f-4687-941e-77967799dc00) |  | London +1 |  | 31d |
+| [Flagstone](https://jobs.ashbyhq.com/flagstone) | [Brand Marketing Lead - 12 month FTC](https://jobs.ashbyhq.com/flagstone/94bb40a7-077a-4afa-9056-7de6fec443f6) | Senior | London Office +1 |  | 31d |
+| [Airwallex](https://jobs.ashbyhq.com/airwallex) | [Content Marketing Manager, EMEA](https://jobs.ashbyhq.com/airwallex/bbb19a34-34a9-40ec-8cd8-bd58fc14bb0c) | Senior | UK - London +1 |  | 31d |
+| [Funding Circle](https://jobs.ashbyhq.com/fundingcircle) | [Growth Marketing Manager - Leads Segment (Email, Direct Mail, Digital)](https://jobs.ashbyhq.com/fundingcircle/80f8c1c4-dc87-4137-99ff-7981b79d23f9) | Senior | London +1 |  | 33d |
+| [Flo Health](https://job-boards.greenhouse.io/flohealth) | [Marketing Copywriter](https://job-boards.greenhouse.io/flohealth/jobs/8217502003) |  | London +1 |  | 33d |
+| [Inizio](https://job-boards.greenhouse.io/inizio) | [Director, Marketing Events](https://job-boards.greenhouse.io/inizio/jobs/8420454) | Senior | Ashby, United Kingdom; London, United Ki +1 |  | 36d |
+| [Supercell](https://jobs.ashbyhq.com/supercell) | [Marketing Tech Lead](https://jobs.ashbyhq.com/supercell/06fdce28-a00d-4b3b-8f7c-00dcd54f5cc7) | Senior | London +2 |  | 37d |
+| [Sonarsource](https://jobs.lever.co/sonarsource) | [Director / VP, Online Growth](https://jobs.lever.co/sonarsource/aee8026f-8bc8-4286-a545-f2385a096df8) | Senior | London +2 |  | 37d |
+| [Appier](https://job-boards.greenhouse.io/appier) | [Digital & Content Creator, EMEA](https://job-boards.greenhouse.io/appier/jobs/8418530) |  | Amsterdam, North Holland, Netherlands; B +3 |  | 38d |
+| [Allica Bank](https://jobs.ashbyhq.com/allica-bank) | [Senior Growth Marketing Executive](https://jobs.ashbyhq.com/allica-bank/9ada8d92-c979-454d-8680-139043f002bc) | Senior | London Office +1 |  | 38d |
+| [AIOS](https://jobs.ashbyhq.com/aios) | [Video Editor at AIOS — Remote, $3,000-$4,000/month (contract)](https://jobs.ashbyhq.com/aios/184e0d4c-d575-47ab-9145-cd3345242b7a) |  | Remote (UK hours) +1 |  | 38d |
+| [WPP Media](https://job-boards.greenhouse.io/wppmedia) | [SEO Associate Director - Organic Search, UK](https://job-boards.greenhouse.io/wppmedia/jobs/5486415008) | Senior | Manchester, United Kingdom +1 |  | 39d |
+| [Tessl AI](https://jobs.ashbyhq.com/tesslcareers) | [Junior Video Editor & Camera Operator](https://jobs.ashbyhq.com/tesslcareers/fae3b315-9c87-406c-a142-9ec63c798154) | Junior/grad | London Office +1 |  | 39d |
+| [Mirakl](https://job-boards.greenhouse.io/mirakl) | [Senior Marketing Manager, Mirakl Ads](https://job-boards.greenhouse.io/mirakl/jobs/6269954004) | Senior | London, England, United Kingdom +1 |  | 39d |
+| [Mirakl](https://job-boards.greenhouse.io/mirakl) | [Senior Marketing Manager, Mirakl Ads](https://job-boards.greenhouse.io/mirakl/jobs/6263860004) | Senior | London, England, United Kingdom +1 |  | 39d |
+| [Five9](https://job-boards.greenhouse.io/five9) | [Field Marketing Manager - UK & Ireland](https://www.five9.com/about/careers/job-detail?gh_jid=6269989004) | Senior | Remote, United Kingdom +1 |  | 39d |
+| [Cloudflare](https://job-boards.greenhouse.io/cloudflare) | [Marketing Manager, ANZ](https://boards.greenhouse.io/cloudflare/jobs/8410750?gh_jid=8410750) | Senior | Sydney, New South Wales, Australia +1 |  | 39d |
+| [Back Market](https://jobs.ashbyhq.com/backmarket) | [Director of Global Communications](https://jobs.ashbyhq.com/backmarket/1a51a66b-f0b4-41c4-a293-071751938f55) | Senior | London +2 |  | 39d |
+| [ZoomInfo Technologies LLC](https://job-boards.greenhouse.io/zoominfo) | [Demand Generation Content Producer](https://www.zoominfo.com/careers?gh_jid=8948633002) |  | London, United Kingdom +1 |  | 40d |
+| [WPP Media](https://job-boards.greenhouse.io/wppmedia) | [Digital PR Associate Director, Search, UK](https://job-boards.greenhouse.io/wppmedia/jobs/5486452008) | Senior | Manchester, United Kingdom +1 |  | 40d |
+| [Pigment](https://jobs.lever.co/pigment) | [Field Marketing Coordinator](https://jobs.lever.co/pigment/90938fa8-e23d-414f-8598-6c4bb7f609bf) |  | London +1 |  | 40d |
+| [Neuphonic](https://jobs.ashbyhq.com/neuphonic) | [Marketing Associate](https://jobs.ashbyhq.com/neuphonic/f855902c-b4d2-4336-a986-07cbd459881d) | Junior/grad | London +1 |  | 40d |
+| [Fospha](https://job-boards.greenhouse.io/fosphamarketing) | [Click Z - Graduate Content & Audience Strategist](https://job-boards.greenhouse.io/fosphamarketing/jobs/8411417) | Junior/grad | London, UK +1 |  | 40d |
+| [Allica Bank](https://jobs.ashbyhq.com/allica-bank) | [Senior Performance Marketing Executive](https://jobs.ashbyhq.com/allica-bank/bb139ac7-a2ee-4df4-8e1c-0e7368f87626) | Senior | London Office +1 |  | 40d |
+| [ZURU](https://jobs.ashbyhq.com/zuru) | [Shopper and Brand Activation Manager (relocation to New Zealand)](https://jobs.ashbyhq.com/zuru/f738015b-7b91-49d6-a2a6-b42065adc8e0) | Senior | London \| United Kingdom +1 |  | 41d |
+| [Gymshark](https://job-boards.greenhouse.io/gymshark) | [Head of Influencer Marketing](https://job-boards.eu.greenhouse.io/gymshark/jobs/5044086101) | Senior | Solihull, England, United Kingdom |  | 41d |
+| [Zwift](https://job-boards.greenhouse.io/zwift) | [Video Content Capture Manager](https://zwift.com/careers?gh_jid=8950638002) | Senior | London Bridge, UK +1 |  | 43d |
+| [VaynerMedia LLC](https://job-boards.greenhouse.io/vaynermedia) | [Social Content Creator / Sheditor](https://vaynermedia.com/careers?gh_jid=8406584) |  | UK- London, England +1 |  | 43d |
+| [PubMatic](https://job-boards.greenhouse.io/pubmatic) | [Marketing Coordinator](https://pubmatic.com/job/?gh_jid=5489346008) |  | London, GB +1 |  | 43d |
+| [Neuphonic](https://jobs.ashbyhq.com/neuphonic) | [Marketing Generalist](https://jobs.ashbyhq.com/neuphonic/13ae9dee-c4b8-470d-a9d9-89cb34c22cbd) |  | London +1 |  | 43d |
+| [Reedsy](https://jobs.ashbyhq.com/reedsy) | [Senior SEO/GEO Specialist - Remote](https://jobs.ashbyhq.com/reedsy/d05ed43f-5776-4ef7-9b94-219ec9bb3993) | Senior | United Kingdom +9 |  | 44d |
+| [Omnea](https://jobs.ashbyhq.com/omnea) | [Growth Marketing Manager](https://jobs.ashbyhq.com/Omnea/580a458f-dd69-41fb-bf2a-7ac3608dff84) | Senior | London +1 |  | 44d |
+| [Perk](https://jobs.ashbyhq.com/perk) | [Director of Field and Events Marketing](https://jobs.ashbyhq.com/Perk/7fce8426-1b05-49b3-b396-6c8e483b7c9d) | Senior | London +1 |  | 45d |
+| [dmg events](https://job-boards.greenhouse.io/dmgevents) | [Marketing Automation Specialist (Emarsys)](https://job-boards.greenhouse.io/dmgevents/jobs/8398547) |  | Kensington, London +1 |  | 45d |
+| [Carwow](https://jobs.ashbyhq.com/Carwow) | [PR Lead](https://jobs.ashbyhq.com/carwow/c001d5a1-754c-4c33-9d1f-aa3ad17ebaf2) | Senior | London +1 |  | 45d |
+| [Datatonic](https://jobs.ashbyhq.com/datatonic) | [Marketing Manager](https://jobs.ashbyhq.com/datatonic/a01f4b1b-a651-4e22-b4b0-730f2ca25fed) | Senior | London +1 |  | 46d |
+| [Axelera AI](https://jobs.ashbyhq.com/axelera) | [Vice President of Marketing (Global)](https://jobs.ashbyhq.com/axelera/160b96ec-84ee-44df-a30b-c52099559217) | Senior | UK (remote) +4 |  | 46d |
+| [AKQA](https://job-boards.greenhouse.io/akqa) | [Communications Manager](https://www.akqa.com/jobs/8385277/?gh_jid=8385277) | Senior | London, England, United Kingdom +1 |  | 46d |
+| [AKQA](https://job-boards.greenhouse.io/akqa) | [Communications Manager](https://www.akqa.com/jobs/8385280/?gh_jid=8385280) | Senior | London, England, United Kingdom +1 |  | 46d |
+| [Roku](https://job-boards.greenhouse.io/roku) | [Director, Content Distribution, United Kingdom](https://www.weareroku.com/jobs/8355490?gh_jid=8355490) | Senior | London, United Kingdom +1 |  | 47d |
+| [Modulr](https://job-boards.greenhouse.io/modulrfinance) | [Events Marketing Coordinator](https://boards.greenhouse.io/modulrfinance/jobs/8944475002?gh_jid=8944475002) |  | London +1 |  | 47d |
+| [Carwow](https://jobs.ashbyhq.com/Carwow) | [Senior Organic Growth Manager (12m FTC)](https://jobs.ashbyhq.com/carwow/2d31d4a9-d752-4afa-b5dc-cbb2fd59380f) | Senior | London +1 |  | 47d |
+| [Allica Bank](https://jobs.ashbyhq.com/allica-bank) | [Performance Marketing Manager](https://jobs.ashbyhq.com/allica-bank/2d09a792-9acf-44d3-8047-dde0c8b1fa0b) | Senior | London Office +1 |  | 50d |
+| [Multiverse](https://jobs.ashbyhq.com/multiverse) | [Internal Communications Manager](https://jobs.ashbyhq.com/multiverse/46e691c0-3042-4118-8d2e-9a80f615f802) | Senior | London +1 |  | 51d |
+| [Carwow](https://jobs.ashbyhq.com/Carwow) | [Marketing Manager (12-18 month FTC)](https://jobs.ashbyhq.com/carwow/ca3934b7-98ad-4527-8164-889519ecebe1) | Senior | London +1 |  | 51d |
+| [Quantexa](https://jobs.ashbyhq.com/quantexa) | [Sr. Content Marketing Manager](https://jobs.ashbyhq.com/quantexa/e3b4c07b-3599-4bbf-9e2b-63bdb0b71a3b) | Senior | London +1 |  | 52d |
+| [MongoDB](https://job-boards.greenhouse.io/mongodb) | [Startup and Venture Marketing Lead (EMEA)](https://www.mongodb.com/careers/job/?gh_jid=8367108) | Senior | Dublin, Ireland; Great Britain; Ireland; +1 |  | 52d |
+| [AKQA](https://job-boards.greenhouse.io/akqa) | [Communications Manager](https://www.akqa.com/jobs/8378066/?gh_jid=8378066) | Senior | London +1 |  | 52d |
+| [Trilitech](https://jobs.ashbyhq.com/trilitech) | [Marketing Coordinator](https://jobs.ashbyhq.com/trilitech/b76c728d-1300-4a61-a36a-4c202973f089) |  | London +1 |  | 53d |
+| [Collibra](https://job-boards.greenhouse.io/collibra) | [Senior Field Marketing Manager](https://www.collibra.com/us/en/company/careers/job-listing/?gh_jid=8346641) | Senior | London, United Kingdom +1 |  | 53d |
+| [Financial Times](https://job-boards.greenhouse.io/financialtimes33) | [Marketing Automation Journey Manager](https://job-boards.eu.greenhouse.io/financialtimes33/jobs/5029112101) | Senior | London |  | 54d |
+| [Coder](https://jobs.ashbyhq.com/coder) | [Event Marketing Manager (EMEA)](https://jobs.ashbyhq.com/coder/54798964-b529-49ff-a6e1-c4a4a1f0535e) | Senior | London +1 |  | 56d |
+| [Reedsy](https://jobs.ashbyhq.com/reedsy) | [Growth Marketing Intern (Discovery) - Remote](https://jobs.ashbyhq.com/reedsy/5ae9e48e-1b22-431a-baac-1250b37de581) | Junior/grad | United Kingdom +7 |  | 58d |
+| [Crunchyroll, LLC](https://job-boards.greenhouse.io/crunchyroll) | [Director of Corporate Communications](https://boards.greenhouse.io/crunchyroll/jobs/8354058?gh_jid=8354058) | Senior | London, England, United Kingdom |  | 58d |
+| [Prezzee](https://job-boards.greenhouse.io/prezzee) | [Digital Marketing Manager](https://job-boards.greenhouse.io/prezzee/jobs/4719620006) | Senior | Sydney, New South Wales, Australia +1 |  | 59d |
+| [MongoDB](https://job-boards.greenhouse.io/mongodb) | [Regional Director, Enterprise, Growth](https://www.mongodb.com/careers/job/?gh_jid=8279464) | Senior | London +1 |  | 59d |
+| [Centuro Global](https://jobs.ashbyhq.com/centuro-global-careers) | [Content Marketing Manager](https://jobs.ashbyhq.com/centuro-global-careers/38f8ec5a-e0c1-4310-bed9-9ecd4b925f7d) | Senior | London +1 |  | 59d |
+| [Geordie AI](https://jobs.ashbyhq.com/geordieai) | [Growth Marketing Associate](https://jobs.ashbyhq.com/geordieai/80a5ac9e-c799-44b3-ae81-5e94f621c35c) | Junior/grad | London Hybrid +1 |  | 2mo |
 | [Attio](https://jobs.ashbyhq.com/attio) | [Communications Lead](https://jobs.ashbyhq.com/attio/20ac9446-220e-41d6-a522-30ee3482b779) | Senior | London +1 |  | 2mo |
 | [Attio](https://jobs.ashbyhq.com/attio) | [Communications Lead](https://jobs.ashbyhq.com/attio/7ee083a1-4d1d-4a1f-ad9b-fc6f4d392192) | Senior | London +1 |  | 2mo |
 | [BeyondMath](https://jobs.ashbyhq.com/beyondmath) | [Marketing Manager](https://jobs.ashbyhq.com/beyondmath/344b4206-6386-47f1-8900-ef9bb5b5895c) | Senior | London +1 |  | 2mo |
@@ -153,7 +153,7 @@ Updated 2027-01-01. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [Genius Sports](https://job-boards.greenhouse.io/geniussports) | [Principal Technical SEO Specialist (Legend)](https://boards.greenhouse.io/geniussports/jobs/7995726003?gh_jid=7995726003) | Senior | London, England, United Kingdom |  | 3mo |
 | [Airbnb](https://job-boards.greenhouse.io/airbnb) | [Senior Business Operations and Growth Lead, Northern Europe](https://careers.airbnb.com/positions/8207342?gh_jid=8207342) | Senior | London, United Kingdom |  | 3mo |
 | [Ideals](https://jobs.ashbyhq.com/ideals) | [VP of Marketing](https://jobs.ashbyhq.com/ideals/f649490a-9766-4aa5-a1cc-bf974adb1916) | Senior | United Kingdom +3 |  | 3mo |
-| [Preply](https://jobs.ashbyhq.com/preply) | [Senior Manager, Tutor Brand](https://jobs.ashbyhq.com/preply/1eb77040-a99d-4e16-8603-defc917eece8) | Senior | London +1 |  | 3mo |
+| [Preply](https://jobs.ashbyhq.com/preply) | [Senior Manager, Tutor Brand](https://jobs.ashbyhq.com/preply/1eb77040-a99d-4e16-8603-defc917eece8) | Senior | London +1 |  | 4mo |
 | [Funding Circle](https://jobs.ashbyhq.com/fundingcircle) | [Marketing Technology Manager](https://jobs.ashbyhq.com/fundingcircle/7d43e2f7-079a-4a1b-b00d-e5116b6d79e2) | Senior | London +1 |  | 4mo |
 | [Reddit](https://job-boards.greenhouse.io/reddit) | [Growth Manager (Contract)](https://job-boards.greenhouse.io/reddit/jobs/8143702) | Senior | Remote - United Kingdom +1 |  | 4mo |
 | [Typeform](https://job-boards.greenhouse.io/typeform) | [Senior Paid Marketing Strategist](https://job-boards.greenhouse.io/typeform/jobs/8134637) | Senior | Germany (Remote) ; Ireland (Remote); Net +2 |  | 4mo |
@@ -166,7 +166,7 @@ Updated 2027-01-01. Newest first. Being a licensed sponsor doesn't guarantee a r
 | [Synthesia](https://jobs.ashbyhq.com/synthesia) | [SEO Manager](https://jobs.ashbyhq.com/synthesia/9dca0702-4f87-4b20-942f-369695629590) | Senior | London +1 |  | 6mo |
 | [Reedsy](https://jobs.ashbyhq.com/reedsy) | [Senior Copywriter - Remote](https://jobs.ashbyhq.com/reedsy/be792840-f670-40f7-9c69-fc5927bf3df5) | Senior | United Kingdom +3 |  | 7mo |
 | [Limbic](https://jobs.ashbyhq.com/limbic) | [ABM & Marketing Executive](https://jobs.ashbyhq.com/limbic/80e2a43d-163c-4300-99bc-174cccd9e9c7) |  | UK +1 |  | 7mo |
-| [Crunchyroll, LLC](https://job-boards.greenhouse.io/crunchyroll) | [Senior Manager, CRM Marketing, Europe](https://boards.greenhouse.io/crunchyroll/jobs/7687574?gh_jid=7687574) | Senior | London, England, United Kingdom |  | 7mo |
+| [Crunchyroll, LLC](https://job-boards.greenhouse.io/crunchyroll) | [Senior Manager, CRM Marketing, Europe](https://boards.greenhouse.io/crunchyroll/jobs/7687574?gh_jid=7687574) | Senior | London, England, United Kingdom |  | 8mo |
 | [Verkada](https://job-boards.greenhouse.io/verkada) | [Marketing Development Representative, Southern Europe](https://job-boards.greenhouse.io/verkada/jobs/5070433007) |  | London +1 |  | 10mo |
 | [Reedsy](https://jobs.ashbyhq.com/reedsy) | [Growth Marketing Intern - Remote](https://jobs.ashbyhq.com/reedsy/d5782c4c-0f9a-43a1-8666-2331dcfc317c) | Junior/grad | United Kingdom +7 |  | 16mo |
 | [Reedsy](https://jobs.ashbyhq.com/reedsy) | [Content Marketing Intern - Remote](https://jobs.ashbyhq.com/reedsy/5c83076a-45f3-4aab-bc19-841ac0aefb9c) | Junior/grad | United Kingdom +5 |  | 16mo |
